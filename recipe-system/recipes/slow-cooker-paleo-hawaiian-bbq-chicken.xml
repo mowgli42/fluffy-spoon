@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-paleo-hawaiian-bbq-chicken">
+
+  <title>Slow Cooker Paleo Hawaiian BBQ Chicken</title>
+
+  <description>
+    <summary>Paleo Hawaiian BBQ chicken with pineapple, peppers and coconut aminos; can be frozen ahead.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>pineapple</tag>
+      <tag>bbq</tag>
+      <tag>paleo</tag>
+      <tag>freezer-meal</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>8 hours</cookTime>
+    <totalTime>8 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.stockpilingmoms.com/2016/05/slow-cooker-paleo-hawaiian-bbq-chicken/">Stockpiling Moms</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient>4-6 whole Boneless Chicken Breasts or Boneless Skinless Chicken Thighs (I used 2 lbs.)</ingredient>
+    <ingredient quantity="3" unit="TBSP">coconut aminos</ingredient>
+    <ingredient quantity="20" unit="oz">fresh pineapple with any juice</ingredient>
+    <ingredient quantity="1" unit="whole">green pepper sliced</ingredient>
+    <ingredient quantity="1/2" unit="cup">onion sliced thin</ingredient>
+    <ingredient quantity="1" unit="tsp">dried ginger</ingredient>
+    <ingredient quantity="2" unit="whole">fresh garlic cloves, crushed and minced</ingredient>
+    <ingredient quantity="1" unit="cup">no sugar added BBQ sauce (I used Tessemae's BBQ Sauce)</ingredient>
+    <ingredient quantity="1" unit="TBSP">raw honey</ingredient>
+    <ingredient quantity="1/4" unit="cup">olive oil</ingredient>
+    <ingredient quantity="1/4" unit="tsp">salt and pepper (optional)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Combine all ingredients except BBQ sauce and freeze.</step>
+    <step number="2">When ready to cook thaw the ingredients in the refrigerator overnight.</step>
+    <step number="3">Place into a slow cooker and add BBQ sauce and cook on low for 8 hours.</step>
+    <step number="4">Remove and shred chicken with two forks and serve.</step>
+    <step number="5">Salt and pepper if desired.</step>
+  </preparation>
+
+</recipe>

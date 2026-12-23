@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crock-pot-brown-sugar-pineapple-ham">
+
+  <title>Crock Pot Brown Sugar Pineapple Ham</title>
+
+  <description>
+    <summary>Spiral ham slow-cooked with brown sugar, honey and pineapple.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>ham</tag>
+      <tag>pork</tag>
+      <tag>pineapple</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <source url="http://myincrediblerecipes.com/crock-pot-brown-sugar-pineapple-ham/">My Incredible Recipes</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">Ham (pre-cooked, spiral cut - bone-in or boneless, either will work)</ingredient>
+    <ingredient quantity="3 1/2" unit="cups">brown sugar</ingredient>
+    <ingredient quantity="1/2" unit="cup">Raw natural Honey</ingredient>
+    <ingredient quantity="1">20 oz can pineapple tidbits or chunks - do not drain</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a large crock pot, over 6-quarts or larger, cover the bottom with only 2 cups of the brown sugar</step>
+    <step number="2">Place ham on top of the brown sugar, open the slices slightly with your hands</step>
+    <step number="3">Pour the Honey over the ham, evenly</step>
+    <step number="4">Add the pineapple around the sides (with the juice) and some on top</step>
+    <step number="5">Top with the remaining 1 1/2 cups of brown sugar, making sure it is evenly distributed over the entire top of the ham</step>
+    <step number="6">Cover and cook on low for 3 1/2 - 4 hours.</step>
+    <step number="7">ENJOY!</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="mediterranean-lentil-soup">
+
+  <title>Mediterranean Lentil Soup</title>
+
+  <description>
+    <summary>Mediterranean lentil soup with carrots, celery, potatoes and spinach.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>vegan</tag>
+      <tag>vegetarian</tag>
+      <tag>lentil</tag>
+      <tag>potato</tag>
+      <tag>beans</tag>
+      <tag>mediterranean</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>45 minutes</cookTime>
+    <totalTime>55 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://iheartvegetables.com/mediterranean-lentil-soup/">I Heart Vegetables</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="1">yellow onion, diced</ingredient>
+    <ingredient quantity="3">large carrots, chopped</ingredient>
+    <ingredient quantity="3">celery stalks, chopped</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic minced</ingredient>
+    <ingredient quantity="½" unit="teaspoon">cumin</ingredient>
+    <ingredient quantity="½" unit="teaspoon">dried thyme</ingredient>
+    <ingredient quantity="1">bay leaf</ingredient>
+    <ingredient quantity="6" unit="cups">vegetable broth</ingredient>
+    <ingredient quantity="1" unit="cup">brown lentils, rinsed</ingredient>
+    <ingredient quantity="1" unit="lb">red potatoes, chopped into 1” pieces</ingredient>
+    <ingredient quantity="1" unit="cup">baby spinach</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a large pot, add the olive oil, onion, carrots, and celery and sauté over medium heat for 10-12 minutes, stirring frequently.</step>
+    <step number="2">Add garlic and cumin and continue to cook for 1 minute.</step>
+    <step number="3">Add the bay leaf, thyme, vegetable broth, lentils, and red potatoes.</step>
+    <step number="4">Bring to a boil then reduce heat and simmer for 30-35 minutes until the lentils are softened.</step>
+    <step number="5">Just before serving, stir in spinach until wilted.</step>
+    <step number="6">Add salt and pepper to taste and serve immediately</step>
+  </preparation>
+
+</recipe>

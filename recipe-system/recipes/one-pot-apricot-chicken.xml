@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="one-pot-apricot-chicken">
+
+  <title>One Pot Apricot Chicken</title>
+
+  <description>
+    <summary>One-pot apricot chicken with onion, ginger, soy sauce and Dijon.</summary>
+    <tags>
+      <tag>chicken</tag>
+      <tag>apricot</tag>
+      <tag>one-pot</tag>
+      <tag>weeknight</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>20 minutes</cookTime>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://onepotrecipes.com/apricot-chicken-recipe/">One Pot Recipes</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tbsp">Oil</ingredient>
+    <ingredient quantity="2" unit="pounds">Chicken breasts (Boneless, Cut into 1-2 inch cubes)</ingredient>
+    <ingredient quantity="1/2" unit="cup">Onion (Finely chopped)</ingredient>
+    <ingredient quantity="1" unit="tbsp">Garlic (Finely minced)</ingredient>
+    <ingredient quantity="1" unit="tsp">Ginger (Finely minced)</ingredient>
+    <ingredient quantity="1" unit="cup">Apricot preserves (Or jam)</ingredient>
+    <ingredient quantity="2" unit="tbsp">Soy sauce</ingredient>
+    <ingredient quantity="1" unit="tbsp">Dijon mustard</ingredient>
+    <ingredient>Salt (To taste)</ingredient>
+    <ingredient>Pepper (To taste)</ingredient>
+    <ingredient quantity="1/4" unit="tsp">Red chili flakes (Optional)</ingredient>
+    <ingredient quantity="1/4" unit="cup">Chicken broth (Low sodium, Or water)</ingredient>
+    <ingredient quantity="1" unit="tbsp">Parsley (For garnish)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat oil in a nonstick pot over medium high heat.</step>
+    <step number="2">Add chicken and saute until golden brown.</step>
+    <step number="3">Add onions, garlic, ginger, and saute for a few more minutes until onion is softened (About 5 minutes).</step>
+    <step number="4">Add apricot preserves, soy sauce, mustard, salt, pepper, red chili flakes, broth and mix everything together.</step>
+    <step number="5">Cover and cook for about 8-10 minutes.</step>
+    <step number="6">Uncover and cook for a few more minutes until liquid is released and sauces thickens.</step>
+    <step number="7">Garnish with parsley and enjoy!</step>
+  </preparation>
+
+</recipe>

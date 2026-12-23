@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="black-bean-butternut-squash-stew">
+
+  <title>Black Bean Butternut Squash Stew</title>
+
+  <description>
+    <summary>Vegan black bean and butternut squash stew with coconut milk and greens.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>vegan</tag>
+      <tag>vegetarian</tag>
+      <tag>black-bean</tag>
+      <tag>butternut-squash</tag>
+      <tag>beans</tag>
+      <tag>stew</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>25 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://healthiersteps.com/recipe/black-bean-butternut-squash-stew/">Healthier Steps</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="tablespoon">coconut oil</ingredient>
+    <ingredient quantity="1">medium onion (chopped)</ingredient>
+    <ingredient quantity="1/2">medium red bell pepper (diced)</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic (minced)</ingredient>
+    <ingredient quantity="2">green onions (chopped)</ingredient>
+    <ingredient quantity="2" unit="cups">butternut squash (peeled, and cut into 1/2 inch cubes)</ingredient>
+    <ingredient quantity="1">15-ounce can black beans, drained and rinsed</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">Italian seasoning</ingredient>
+    <ingredient quantity="2" unit="sprigs">thyme</ingredient>
+    <ingredient quantity="1" unit="cup">coconut milk</ingredient>
+    <ingredient quantity="1" unit="cup">vegetable broth</ingredient>
+    <ingredient quantity="1">vegan bouillon ((I used Edward &amp; Son’s Not-Chick’n Bouillon Cubes))</ingredient>
+    <ingredient quantity="1" unit="cup">tender collard greens (or kale or spinach, chopped (optional))</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">Cayenne pepper</ingredient>
+    <ingredient>Pinch of allspice ((optional))</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat oil in a large pot over medium-high heat. Add onions and bell peppers cook and cook until onions are soft, about 3 minutes. Stir in garlic and spring onion and cook for 1 minute</step>
+    <step number="2">Add butternut squash, black beans, Italian Seasoning, thyme and stir to coat. Stir in coconut milk, vegetable broth. bouillon cube, allspice, cayenne pepper and bring to a boil, then reduce heat to simmer for 20 minutes.</step>
+    <step number="3">Stir in leafy greens and cook for about 4 minutes, delicious served with brown rice and avocado.</step>
+  </preparation>
+
+</recipe>

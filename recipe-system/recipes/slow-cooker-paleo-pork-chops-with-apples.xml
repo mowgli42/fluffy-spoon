@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-paleo-pork-chops-with-apples">
+
+  <title>Slow Cooker Paleo Pork Chops with Apples</title>
+
+  <description>
+    <summary>Paleo pork chops slow-cooked with apples, applesauce, honey and warm spices; can be frozen ahead.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>apple</tag>
+      <tag>paleo</tag>
+      <tag>freezer-meal</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>8 hours</cookTime>
+    <totalTime>8 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.stockpilingmoms.com/slow-cooker-paleo-pork-chops-with-apples/">Stockpiling Moms</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="whole">Apples, peeled and chopped (I like Fuji or Granny Smith)</ingredient>
+    <ingredient>4-6 whole Thick Cut Pork Chops (2 lbs.)</ingredient>
+    <ingredient quantity="1/4" unit="cup">olive oil</ingredient>
+    <ingredient quantity="2" unit="TBSP">fresh lemon juice</ingredient>
+    <ingredient quantity="1" unit="tsp">ground cinnamon</ingredient>
+    <ingredient quantity="1/2" unit="tsp">ground nutmeg</ingredient>
+    <ingredient quantity="1" unit="TBSP">raw honey</ingredient>
+    <ingredient quantity="1/2" unit="cup">unsweetened applesauce, no sugar added</ingredient>
+    <ingredient quantity="1/2" unit="tsp">ground cloves</ingredient>
+    <ingredient quantity="1/2" unit="cup">chicken broth</ingredient>
+    <ingredient quantity="1" unit="dash">salt and pepper, optional</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Combine all ingredients into a freezer safe bag except chicken broth.</step>
+    <step number="2">Freeze.</step>
+    <step number="3">When ready to cook thaw in the refrigerator overnight.</step>
+    <step number="4">Empty bag into a slow cooker and add 1/2 cup chicken broth.</step>
+    <step number="5">Look on low for 6-8 hours.</step>
+    <step number="6">Drain apples from broth and serve pork chops with apples on top.</step>
+    <step number="7">Add salt and pepper if desired before serving.</step>
+    <step number="8">Optional - If desired you can thicken with arrow root powder to create a gravy. I served without gravy and it was delicious.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-kalua-pig">
+
+  <title>Slow Cooker Kalua Pig</title>
+
+  <description>
+    <summary>Hawaiian-style slow cooker kalua pig with salt, bacon and garlic.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>hawaiian</tag>
+      <tag>paleo</tag>
+      <tag>main-course</tag>
+      <tag>weekend-batch</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>12 hours</cookTime>
+    <totalTime>12 hours 15 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://nomnompaleo.com/post/10031990774/slow-cooker-kalua-pig">Nom Nom Paleo</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="3">bacon slices</ingredient>
+    <ingredient quantity="5" unit="pounds">Pork shoulder roast (bone-in or bone-out)</ingredient>
+    <ingredient>1½ tablespoons Alaea Red Hawaiian Coarse Sea Salt (or ~1 tablespoon Alaea Red Hawaiian Fine Sea Salt )</ingredient>
+    <ingredient quantity="5">peeled garlic cloves (optional)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Line a slow cooker with 3 slices of bacon. If desired, use a knife to remove the skin from the roast.</step>
+    <step number="2">If you aren't using a 5-pound pork roast, weigh the pork so you can estimate how much salt to use. Follow Chef Judy Rodger's rule: use ~¾ teaspoon of medium-coarse salt for every 1 pound of meat. (Using fine salt? Use about half that amount.)</step>
+    <step number="3">Then, cut some slits into the meat and tucked in the garlic cloves. Salt the pork all over, and then place the roast on top of the bacon in the slow cooker, skin-side up.</step>
+    <step number="4">Cover with the lid and cook the roast on low for about 16 hours. (Note: newer slow cookers are hotter and may only require 9-12 hours on the low setting.) Don’t add any liquid!</step>
+    <step number="5">When the pork is finished cooking, remove the meat and shred it with two forks. Check the pork for seasoning and adjust with the cooking liquid that remains at the bottom of the pot. Don’t just shred the meat in the cooking liquid—it’ll be too salty.</step>
+    <step number="6">Serve!</step>
+  </preparation>
+
+</recipe>

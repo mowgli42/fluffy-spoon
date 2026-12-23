@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-apple-chicken-5-ingredients">
+
+  <title>Slow Cooker Apple Chicken (5-Ingredients!)</title>
+
+  <description>
+    <summary>Slow cooker apple cider pulled chicken with onions, served with an optional apple cabbage slaw.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>apple</tag>
+      <tag>paleo</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <totalTime>3 hours 5 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://realfoodwholelife.com/recipes/5-ingredient-slow-cooker-apple-cider-pulled-chicken-recipe/">Real Food Whole Life</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2">medium medium sweet, crisp apples (such as Honeycrisp or Fuji, or Gala), cored and diced</ingredient>
+    <ingredient quantity="1">medium yellow onion, very thinly sliced</ingredient>
+    <ingredient quantity="1" unit="teaspoon">kosher salt</ingredient>
+    <ingredient quantity="1" unit="teaspoon">granulated garlic</ingredient>
+    <ingredient quantity="¾" unit="cup">apple cider (see notes)</ingredient>
+    <ingredient quantity="2" unit="pounds">boneless skinless chicken breasts (or thighs)</ingredient>
+    <ingredient quantity="6" unit="cups">finely shredded green cabbage</ingredient>
+    <ingredient quantity="1">medium medium sweet, crisp apples (such as Honeycrisp or Fuji, or Gala), shredded for finely chopped</ingredient>
+    <ingredient quantity="2" unit="tablespoons">apple cider vinegar</ingredient>
+    <ingredient quantity="1" unit="tablespoon">extra virgin olive oil</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">kosher salt</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">freshly ground pepper</ingredient>
+    <ingredient quantity="2" unit="tablespoons">finely chopped fresh leaf parsley</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">[Make the Apple Chicken] Sprinkle both sides of the chicken with an ½ teaspoon salt and the granulated garlic.</step>
+    <step number="2">Place the apples and onions in the base of a 6-quart slow cooker. Sprinkle with ½ teaspoon salt, tossing to combine. Pour over ½ cup apple cider.</step>
+    <step number="3">Nestle the chicken into the onion and apple mixture. Cover and cook on high for 3-4 hours or low for 5-6, or until the chicken very tender and cooked through.</step>
+    <step number="4">Remove the chicken to a cutting board. Shred with two forks or dice, then place back into the slow cooker. Add the remaining ¼ cup apple cider, stirring to combine. Taste and add additional salt or apple cider to taste.</step>
+    <step number="5">Serve the apple chicken topped with the optional Quick Apple Slaw in buns or in bowls.</step>
+    <step number="6">[Apple Slaw (Optional)] Combine the cabbage, apple, vinegar, oil, salt, pepper and parsley in a large bowl, tossing to combine. Let sit for at least 10 minutes for the flavors to combine. Serve on top of the Apple Chicken in buns or bowls.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crockpot-shredded-chicken">
+
+  <title>Crockpot Shredded Chicken</title>
+
+  <description>
+    <summary>Basic crockpot shredded chicken with broth, salt and pepper, for tacos, bowls and meal prep.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>meal-prep</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>2 minutes</prepTime>
+    <cookTime>3 hours</cookTime>
+    <totalTime>3 hours 2 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://easydinnerideas.com/crockpot-shredded-chicken/">Easy Dinner Ideas</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="pounds">boneless skinless chicken breast (or boneless chicken thighs)</ingredient>
+    <ingredient quantity="½" unit="cup">chicken broth (or water)</ingredient>
+    <ingredient quantity="½" unit="teaspoon">salt</ingredient>
+    <ingredient quantity="½" unit="teaspoon">pepper</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add chicken broth (or water) to the bottom of the crockpot.</step>
+    <step number="2">Place chicken breast in the water and season the chicken with salt and pepper.</step>
+    <step number="3">Cook on low for 6 to 8 hours, or high 3 to 4 hours, until chicken is cooked through and easily shredded.</step>
+    <step number="4">Shred chicken with two forks (or in a stand mixer or with a hand mixer) in the crockpot. Serve or use as desired.</step>
+  </preparation>
+
+</recipe>

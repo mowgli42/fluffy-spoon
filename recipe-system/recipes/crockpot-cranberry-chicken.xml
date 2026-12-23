@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crockpot-cranberry-chicken">
+
+  <title>Crockpot Cranberry Chicken</title>
+
+  <description>
+    <summary>Chicken breasts slow-cooked and finished with a cranberry sauce, Catalina dressing and onion soup mix sauce.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>cranberry</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>3 hours 30 minutes</cookTime>
+    <totalTime>3 hours 35 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://thefrugalgirls.com/2009/08/crockpot-cranberry-chicken.html">The Frugal Girls</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="3" unit="pounds">Boneless Skinless Chicken Breasts (fresh or thawed)</ingredient>
+    <ingredient quantity="14" unit="ounces">Whole Berry Cranberry Sauce ((1 can))</ingredient>
+    <ingredient quantity="1" unit="ounce">Dry Onion Soup ((1 packet))</ingredient>
+    <ingredient quantity="8" unit="ounces">Catalina Dressing ((Russian Dressing can be substituted))</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Gather your crockpot cranberry chicken ingredients.</step>
+    <step number="2">Cook chicken in Crockpot on HIGH for 3 hours or LOW for 6 hours (covered).</step>
+    <step number="3">After 3 hours on HIGH or 6 hours on LOW, drain off the juices in the Crock Pot. That way your sauce stays thick and doesn't get diluted.</step>
+    <step number="4">Mix together Catalina Dressing, Cranberry Sauce and Dry Onion Soup Mix.</step>
+    <step number="5">Pour mixture over chicken, and cook on HIGH for 30 more minutes (covered), or until done.</step>
+  </preparation>
+
+</recipe>
