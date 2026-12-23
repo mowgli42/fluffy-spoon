@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crockpot-salsa-chicken">
+
+  <title>Crockpot Salsa Chicken</title>
+
+  <description>
+    <summary>Pin-card version (as saved on Toby's Optavia board): slow-cook chicken in salsa, then finish with cheese in the oven. 7 servings. Per serving: 1 Leaner &amp; 3 Condiments. Chicken line on card reads &quot;6 -9 ounce chicken breasts&quot; (breast size; count not stated). Note: the current jocooks.com page is a different crockpot-only recipe (4 servings, 2 lb chicken, 2 cups salsa, cheese melted in the slow cooker).</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>chicken</tag>
+      <tag>crockpot</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>7</servings>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.jocooks.com/recipes/crockpot-salsa-chicken/">Jo Cooks (pin card version; see summary for site differences)</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient>6 -9 ounce chicken breasts</ingredient>
+    <ingredient quantity="1 ⅓" unit="cups">salsa</ingredient>
+    <ingredient quantity="1" unit="cup">shredded cheese, Mexican blend</ingredient>
+    <ingredient>cooking spray</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place whole chicken breasts in crockpot and pour the salsa over it. Cook anywhere from 1½-2 hours on high, you don't want to cook it longer because it will start falling apart.</step>
+    <step number="2">Preheat oven to 425.</step>
+    <step number="3">Take an 8x8 baking dish or 9x13, depends how big your chicken breasts are, spray with cooking spray and carefully place the chicken in the dish. Spoon some of the leftover salsa (from the crockpot) over the chicken and sprinkle evenly with the cheese.</step>
+    <step number="4">Bake for 15 minutes or until it's nice and golden brown, and you'll see the sauce and cheese bubbling.</step>
+  </preparation>
+
+</recipe>

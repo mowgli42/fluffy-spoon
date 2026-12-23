@@ -90,6 +90,108 @@
       "image": null
     },
     {
+      "id": "bacon-cheeseburger-bites",
+      "title": "Bacon Cheeseburger Bites",
+      "summary": "Optavia Lean & Green\u2013style appetizer bites. Serves 4 (6 bites per serving). Per serving: 1 Lean, 1 Green, 3 Condiments. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "beef",
+        "appetizer"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212456/"
+      },
+      "ingredients": [
+        {
+          "text": "lean ground beef (93% fat free)",
+          "quantity": "1",
+          "unit": "lb."
+        },
+        {
+          "text": "finely chopped yellow onion",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        },
+        {
+          "text": "garlic, minced",
+          "quantity": "1",
+          "unit": "clove"
+        },
+        {
+          "text": "yellow mustard",
+          "quantity": "1",
+          "unit": "Tbsp."
+        },
+        {
+          "text": "Worcestershire sauce",
+          "quantity": "1",
+          "unit": "Tbsp."
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "cooking spray",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "ultra-thin slices cheddar cheese, each cut into 6 evenly-sized rectangular pieces",
+          "quantity": "4",
+          "unit": ""
+        },
+        {
+          "text": "turkey bacon, cooked according to package directions, each cut into 8 evenly-sized rectangular pieces",
+          "quantity": "3",
+          "unit": "pieces"
+        },
+        {
+          "text": "dill pickle chips",
+          "quantity": "24",
+          "unit": ""
+        },
+        {
+          "text": "large green leaf lettuce leaves, torn into 24 (total) small square-shaped pieces",
+          "quantity": "4-6",
+          "unit": ""
+        },
+        {
+          "text": "cherry tomatoes, sliced in half",
+          "quantity": "12",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Preheat oven to 400\u00b0F."
+        },
+        {
+          "number": 2,
+          "text": "Combine the beef, onion, garlic, Worcestershire sauce, and salt in a medium-sized bowl, and mix well. Form mixture into 24 small meatballs (about one tablespoon mixture per). Place meatballs onto a foil-lined baking sheet, and bake until cooked through, about 15 minutes. Leave oven on."
+        },
+        {
+          "number": 3,
+          "text": "Top each meatball with a piece of cheese, then return to the oven until cheese melts, about 2 to 3 minutes. Let meatballs cool."
+        },
+        {
+          "number": 4,
+          "text": "To assemble bites: on a toothpick layer a cheese-covered meatball, piece of bacon, pickle chip, piece of lettuce, and tomato half, in that order."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "baked-chicken-breasts",
       "title": "Baked Chicken Breasts",
       "summary": "Tender, juicy baked chicken breasts seasoned with a simple five-ingredient pantry rub and roasted at high heat. Five minutes of prep and under 20 minutes in the oven for an easy weeknight dinner.",
@@ -371,6 +473,210 @@
         {
           "number": 7,
           "text": "Serve immediately with additional lime wedges and your favorite salsa."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cheeseburger-soup",
+      "title": "Cheeseburger Soup",
+      "summary": "Lean beef cheeseburger-style soup with spinach. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments; 400 calories, 44g protein, 11g carbohydrate, 20g fat. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "beef",
+        "soup"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617227163/"
+      },
+      "ingredients": [
+        {
+          "text": "90% lean ground beef",
+          "quantity": "1",
+          "unit": "lb"
+        },
+        {
+          "text": "chopped onion",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        },
+        {
+          "text": "diced celery",
+          "quantity": "\u00be",
+          "unit": "cup"
+        },
+        {
+          "text": "diced tomatoes",
+          "quantity": "1",
+          "unit": "14.5-oz can"
+        },
+        {
+          "text": "low sodium chicken broth",
+          "quantity": "3",
+          "unit": "cups"
+        },
+        {
+          "text": "Worcestershire sauce",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "dried parsley",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "ground pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "baby spinach",
+          "quantity": "7",
+          "unit": "cups"
+        },
+        {
+          "text": "reduced-fat shredded cheddar cheese",
+          "quantity": "4",
+          "unit": "oz"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "In a large soup pot, cook the beef until brown. Add the onion and celery; saut\u00e9 until tender. Remove from heat, and drain any excess liquid."
+        },
+        {
+          "number": 2,
+          "text": "Stir in the tomatoes, broth, Worcestershire sauce, parsley, salt, and pepper. Cover, and simmer on low for 20 minutes."
+        },
+        {
+          "number": 3,
+          "text": "Add the spinach, and cook until wilted, about 1 to 3 minutes. Top each serving with one ounce of cheese."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "chicken-parmesan-meatballs",
+      "title": "Chicken Parmesan Meatballs",
+      "summary": "Handwritten Optavia-style chicken parmesan meatballs. 3 servings. Per serving: 1 Lean, 1 green, 2.6 condiments. Prep/cook/total times not stated on card (bake 25 minutes; broil until cheese melts).",
+      "tags": [
+        "optavia",
+        "chicken",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "3",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "",
+        "difficulty": "medium"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212420/"
+      },
+      "ingredients": [
+        {
+          "text": "93% ground lean chicken",
+          "quantity": "1",
+          "unit": "lb"
+        },
+        {
+          "text": "parmesan cheese",
+          "quantity": "1/4",
+          "unit": "cup"
+        },
+        {
+          "text": "pepper",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "garlic salt",
+          "quantity": "1/2",
+          "unit": "tsp"
+        },
+        {
+          "text": "italian seasoning",
+          "quantity": "1/2",
+          "unit": "tsp"
+        },
+        {
+          "text": "onion powder",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "reduced fat mozzarella cheese, divided",
+          "quantity": "3/4",
+          "unit": "cup"
+        },
+        {
+          "text": "great value italian diced tomatoes, divided",
+          "quantity": "1 1/2",
+          "unit": "cup"
+        },
+        {
+          "text": "cooking spray",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Preheat oven to 350\u00b0"
+        },
+        {
+          "number": 2,
+          "text": "Lightly spray 13x9 baking pan with cooking spray"
+        },
+        {
+          "number": 3,
+          "text": "Blend diced tomatoes in blender/chopper to resemble tomato sauce"
+        },
+        {
+          "number": 4,
+          "text": "Combine chicken, parmesan cheese, & spices. Add 1/2 mozzarella cheese (1/4 cup + 2 tbsp)"
+        },
+        {
+          "number": 5,
+          "text": "Add in 3 tbsp of tomato sauce to mixture until completely combined."
+        },
+        {
+          "number": 6,
+          "text": "Form into 21 meatballs, evenly"
+        },
+        {
+          "number": 7,
+          "text": "Place them in prepared baking dish and bake for 25 minutes."
+        },
+        {
+          "number": 8,
+          "text": "Spread remaining tomato sauce over meatballs & Sprinkle with left over mozzarella cheese."
+        },
+        {
+          "number": 9,
+          "text": "Broil until cheese is melted."
+        },
+        {
+          "number": 10,
+          "text": "Divide into 3 servings."
         }
       ],
       "image": null
@@ -896,6 +1202,94 @@
       "image": null
     },
     {
+      "id": "creamy-mashed-cauliflower-gravy",
+      "title": "Creamy Mashed Cauliflower & Gravy",
+      "summary": "Mashed cauliflower with brown or mushroom gravy mix. 4 servings. Per serving: 2 Green, 1 Healthy Fat, 3 Condiments. Total time 20 minutes. Gravy: prepare according to package directions.",
+      "tags": [
+        "optavia",
+        "cauliflower",
+        "side-dish"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "20 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212397/"
+      },
+      "ingredients": [
+        {
+          "text": "cauliflower florets",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "light cream cheese, softened",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        },
+        {
+          "text": "unsalted butter, melted",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "garlic",
+          "quantity": "1",
+          "unit": "clove"
+        },
+        {
+          "text": "fresh rosemary",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "For gravy",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "McCormick\u00ae 30% Less Sodium Brown Gravy Mix or Mushroom Gravy Mix",
+          "quantity": "3",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "cold water",
+          "quantity": "\u00be",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Bring a large saucepot or stockpot of water to a boil. Boil cauliflower until easily pierced with a fork, about 10 minutes. Drain, and then let cool slightly."
+        },
+        {
+          "number": 2,
+          "text": "Add cooked cauliflower and remaining ingredients to a blender or food processor, and blend until smooth."
+        },
+        {
+          "number": 3,
+          "text": "Prepare gravy according to package directions."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "crockpot-creamy-chicken-rice",
       "title": "Crockpot Creamy Chicken + Rice",
       "summary": "Nutritious crockpot comfort food \u2014 seared chicken with brown rice, veggies, and a creamy Greek yogurt\u2013Dijon finish. Convenient clean-eating dinner with leftovers for meal prep.",
@@ -1196,6 +1590,69 @@
       "image": null
     },
     {
+      "id": "crockpot-salsa-chicken",
+      "title": "Crockpot Salsa Chicken",
+      "summary": "Pin-card version (as saved on Toby's Optavia board): slow-cook chicken in salsa, then finish with cheese in the oven. 7 servings. Per serving: 1 Leaner & 3 Condiments. Chicken line on card reads \"6 -9 ounce chicken breasts\" (breast size; count not stated). Note: the current jocooks.com page is a different crockpot-only recipe (4 servings, 2 lb chicken, 2 cups salsa, cheese melted in the slow cooker).",
+      "tags": [
+        "optavia",
+        "chicken",
+        "crockpot",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "7",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Jo Cooks (pin card version; see summary for site differences)",
+        "url": "https://www.jocooks.com/recipes/crockpot-salsa-chicken/"
+      },
+      "ingredients": [
+        {
+          "text": "6 -9 ounce chicken breasts",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "salsa",
+          "quantity": "1 \u2153",
+          "unit": "cups"
+        },
+        {
+          "text": "shredded cheese, Mexican blend",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "cooking spray",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Place whole chicken breasts in crockpot and pour the salsa over it. Cook anywhere from 1\u00bd-2 hours on high, you don't want to cook it longer because it will start falling apart."
+        },
+        {
+          "number": 2,
+          "text": "Preheat oven to 425."
+        },
+        {
+          "number": 3,
+          "text": "Take an 8x8 baking dish or 9x13, depends how big your chicken breasts are, spray with cooking spray and carefully place the chicken in the dish. Spoon some of the leftover salsa (from the crockpot) over the chicken and sprinkle evenly with the cheese."
+        },
+        {
+          "number": 4,
+          "text": "Bake for 15 minutes or until it's nice and golden brown, and you'll see the sauce and cheese bubbling."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "crockpot-southwest-2-bean-chicken",
       "title": "Southwest Chicken Crockpot Recipe",
       "summary": "Wholesome shredded chicken with black beans, pinto beans, corn, and tomatoes \u2014 easy clean-eating slow cooker dinner.",
@@ -1399,6 +1856,142 @@
         {
           "number": 11,
           "text": "Notes: A full batch will not fit in a 4-quart slow cooker; halve the recipe for that size. Cottage cheese or cream cheese can stand in for the ricotta, and asiago can replace the mozzarella. Browned Italian sausage can be added for a meatier version. Leftovers keep 4-5 days in an airtight container in the fridge."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "egg-muffins-three-ways",
+      "title": "Egg Muffins Three Ways",
+      "summary": "Basic egg muffin base with three add-in variations (spinach/mushroom/brie, kale/red pepper/goat cheese, cauliflower/tomato/mozzarella). Choose one variation; step 2's \"cheese\" and step 3's \"vegetables\" refer to that choice. 4 servings, 5\u20136 muffins per serving. Per serving: 1 Leaner, 1 Healthy Fat, 3 Green, 1 Condiment. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "breakfast",
+        "eggs"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212504/"
+      },
+      "ingredients": [
+        {
+          "text": "Basic egg muffin",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "eggs",
+          "quantity": "9",
+          "unit": ""
+        },
+        {
+          "text": "liquid egg whites",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "plain, low-fat Greek yogurt",
+          "quantity": "\u00be",
+          "unit": "cup"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "cooking spray",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "Spinach, mushroom, & brie",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "brie",
+          "quantity": "2",
+          "unit": "oz."
+        },
+        {
+          "text": "frozen, chopped spinach, thawed and patted dry",
+          "quantity": "1",
+          "unit": "10-oz. package"
+        },
+        {
+          "text": "mushrooms, chopped",
+          "quantity": "2",
+          "unit": "cups (5 oz.)"
+        },
+        {
+          "text": "Kale, red pepper, & goat cheese",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "goat cheese",
+          "quantity": "2",
+          "unit": "oz."
+        },
+        {
+          "text": "frozen, chopped kale, thawed and patted dry",
+          "quantity": "1",
+          "unit": "10-oz. package"
+        },
+        {
+          "text": "red bell peppers, chopped",
+          "quantity": "2",
+          "unit": "medium"
+        },
+        {
+          "text": "Cauliflower, tomato, & mozzarella",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "part-skim mozzarella cheese",
+          "quantity": "2",
+          "unit": "oz."
+        },
+        {
+          "text": "frozen, riced cauliflower, cooked per package directions and patted dry",
+          "quantity": "1",
+          "unit": "12-oz. package"
+        },
+        {
+          "text": "chopped cherry tomatoes",
+          "quantity": "2",
+          "unit": "cups"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Preheat oven to 375\u00b0F."
+        },
+        {
+          "number": 2,
+          "text": "Whisk together the eggs, egg whites, Greek yogurt, salt, and cheese in a large bowl until well mixed."
+        },
+        {
+          "number": 3,
+          "text": "Stir in vegetables."
+        },
+        {
+          "number": 4,
+          "text": "Divide mixture evenly among 20 to 24 slots of two, standard-size, lightly greased muffin tins."
+        },
+        {
+          "number": 5,
+          "text": "Bake for 20 to 25 minutes, until set in the middle and knife inserted into the center comes out clean."
         }
       ],
       "image": null
@@ -1683,6 +2276,229 @@
       "image": null
     },
     {
+      "id": "grilled-fajita-bowl",
+      "title": "Grilled Fajita Bowl",
+      "summary": "Complete Lean & Green grilled flank steak fajita bowls. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments; 290 calories, 13g fat, 12g carbohydrate, 32g protein. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "beef",
+        "grilled",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212458/"
+      },
+      "ingredients": [
+        {
+          "text": "flank steak",
+          "quantity": "1\u00bc",
+          "unit": "lb."
+        },
+        {
+          "text": "ground cumin",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "chili powder",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "salt & pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp or less of each"
+        },
+        {
+          "text": "scallions",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "lime, cut in half",
+          "quantity": "1",
+          "unit": "small"
+        },
+        {
+          "text": "lettuce",
+          "quantity": "8",
+          "unit": "cups"
+        },
+        {
+          "text": "bell pepper, orange or yellow, sliced",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "diced tomatoes",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "jalapeno, sliced",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "cilantro, chopped",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "light sour cream",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Pre-heat grill."
+        },
+        {
+          "number": 2,
+          "text": "Combine cumin, chili powder, salt, and pepper in a small bowl. Season beef with spice mixture."
+        },
+        {
+          "number": 3,
+          "text": "Grill beef on both sides until internal temperature reaches 145\u00b0F. Remove from heat and allow to rest."
+        },
+        {
+          "number": 4,
+          "text": "Grill whole scallions, about 1 minute per side, and lime halves (cut-side down) for 1 to 2 minutes."
+        },
+        {
+          "number": 5,
+          "text": "Slice beef into thin pieces, and roughly chop the scallions. Squeeze lime halves over beef and scallions, and toss to coat."
+        },
+        {
+          "number": 6,
+          "text": "To assemble bowls: add two cups of lettuce to each bowl and top with an equal amount of sliced bell pepper, tomatoes, jalapeno, and cilantro. Add 5 ounces of cooked beef, a sprinkle of scallions, and one tablespoon of sour cream to each bowl."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-bbq-pulled-pork-greek-yogurt-slaw",
+      "title": "Instant Pot BBQ Pulled Pork with Greek Yogurt Slaw",
+      "summary": "Diet root beer\u2013braised pork tenderloin with Greek yogurt slaw and sugar-free BBQ sauce. Serves 4. Per serving: 1 Fueling (optional), 1 Lean, 3 Green, 3 Condiments. Total time 75 minutes. \"Pinch stevia\" as printed (no numeric amount).",
+      "tags": [
+        "optavia",
+        "pork",
+        "instant-pot",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "75 minutes",
+        "difficulty": "medium"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212383/"
+      },
+      "ingredients": [
+        {
+          "text": "pork tenderloin, cut in half",
+          "quantity": "1",
+          "unit": "1\u00bd lb"
+        },
+        {
+          "text": "cooking spray",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "diet root beer",
+          "quantity": "1",
+          "unit": "12 oz. can"
+        },
+        {
+          "text": "shredded green cabbage",
+          "quantity": "3",
+          "unit": "cups"
+        },
+        {
+          "text": "shredded red cabbage",
+          "quantity": "3",
+          "unit": "cups"
+        },
+        {
+          "text": "plain low-fat Greek yogurt",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "apple cider vinegar",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "lemon juice",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "Dijon mustard",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "celery salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "Pinch stevia",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "sugar-free barbecue sauce",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "Optional: 4 sachets OPTAVIA Buttermilk Cheddar Herb Biscuit",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Spray inside of Instant Pot with cooking spray. Set to high saut\u00e9 setting, and brown pork pieces on all sides, about 3 minutes per side."
+        },
+        {
+          "number": 2,
+          "text": "Add diet root beer, secure lid and close pressure valve. Set to 60 minutes at high pressure. Allow pressure to release naturally before opening."
+        },
+        {
+          "number": 3,
+          "text": "Meanwhile, prepare slaw. In a medium-sized bowl, combine the next eight ingredients."
+        },
+        {
+          "number": 4,
+          "text": "Discard liquid from Instant Pot, transfer pork to a bowl, and shred. Add barbecue sauce and toss to combine."
+        },
+        {
+          "number": 5,
+          "text": "Optional: Bake Buttermilk Cheddar Herb Biscuits according to package directions. Serve pulled pork and slaw atop biscuits or serve without biscuit."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "instant-pot-cheesy-cauliflower-potato-soup",
       "title": "Instant Pot Cheesy Cauliflower Potato Soup",
       "summary": "Easy gluten-free one-pot Instant Pot dinner \u2014 creamy potato, cheese, and bacon with cauliflower for fiber and a lighter bowl.",
@@ -1905,6 +2721,120 @@
       "image": null
     },
     {
+      "id": "instant-pot-chicken-tikka-masala",
+      "title": "Instant Pot Chicken Tikka Masala",
+      "summary": "Instant Pot chicken tikka masala over riced cauliflower. 4 servings. Per serving: 1 Leaner, 1 Healthy Fat, 3 Green, 3 Condiments. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "chicken",
+        "instant-pot",
+        "indian",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "medium"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212361/"
+      },
+      "ingredients": [
+        {
+          "text": "diced tomatoes",
+          "quantity": "1",
+          "unit": "14.5 oz. can"
+        },
+        {
+          "text": "full-fat canned coconut milk",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "garam masala",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "cumin",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "grated fresh ginger",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "onion powder",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "garlic powder",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "smoked paprika",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "turmeric",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "cayenne",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "boneless skinless chicken thighs, cubed",
+          "quantity": "1\u00bd",
+          "unit": "lbs"
+        },
+        {
+          "text": "frozen riced cauliflower",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "chopped fresh cilantro",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Combine first 11 ingredients in a medium-sized bowl."
+        },
+        {
+          "number": 2,
+          "text": "Place chicken in Instant Pot, and pour sauce over top. Secure lid and close pressure valve. Set to 20 minutes at high pressure. Allow pressure to release naturally before opening."
+        },
+        {
+          "number": 3,
+          "text": "Meanwhile, microwave riced cauliflower according to package directions."
+        },
+        {
+          "number": 4,
+          "text": "To serve: Divide riced cauliflower and chicken evenly amongst four bowls. Garnish with cilantro."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "instant-pot-panera-mac-and-cheese",
       "title": "Instant Pot Panera Mac and Cheese",
       "summary": "Easy Instant Pot copycat of Panera's mac and cheese \u2014 creamy white cheddar and American cheese with a touch of Dijon, ready in under 20 minutes.",
@@ -2005,6 +2935,74 @@
         {
           "number": 5,
           "text": "Use Warm to melt cheese if needed. For less creamy, start with 1/2 cup milk. Serve."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "italian-chicken-sausage-zoodles-light-alfredo",
+      "title": "Italian Chicken Sausage with Zoodles & Light Alfredo",
+      "summary": "From a Facebook group post (no printed title or steps on the pin). Verbatim post: \"My yummy Lean and Green today! 1 link of Trader Joes spicy Italian chicken sausage and 1 link of Trader Joes sweet Italian chicken sausage (1 Lean). 1 cup zucchini noodles and 1/2 cup broccoli (3 Greens). 1/4 cup Bertolli light alfredo sauce (2 Condiments) and 1 tsp grated parmesan cheese (1/3 Condiment). What are you having today?\" Steps below are simple prep inferred from the ingredient list (not on the source image).",
+      "tags": [
+        "optavia",
+        "chicken-sausage",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "1",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board (Facebook screenshot)",
+        "url": "https://www.pinterest.com/pin/436849232617212449/"
+      },
+      "ingredients": [
+        {
+          "text": "Trader Joes spicy Italian chicken sausage",
+          "quantity": "1",
+          "unit": "link"
+        },
+        {
+          "text": "Trader Joes sweet Italian chicken sausage",
+          "quantity": "1",
+          "unit": "link"
+        },
+        {
+          "text": "zucchini noodles",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "broccoli",
+          "quantity": "1/2",
+          "unit": "cup"
+        },
+        {
+          "text": "Bertolli light alfredo sauce",
+          "quantity": "1/4",
+          "unit": "cup"
+        },
+        {
+          "text": "grated parmesan cheese",
+          "quantity": "1",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Cook the chicken sausage links according to package directions until heated through; slice if desired."
+        },
+        {
+          "number": 2,
+          "text": "Saut\u00e9 or steam the zucchini noodles and broccoli until tender."
+        },
+        {
+          "number": 3,
+          "text": "Toss the zoodles and broccoli with the light alfredo sauce; top with parmesan. Serve with the sausage."
         }
       ],
       "image": null
@@ -2232,6 +3230,203 @@
       "image": null
     },
     {
+      "id": "optavia-italian-wedding-soup",
+      "title": "Italian Wedding Soup",
+      "summary": "Optavia Lean & Green Italian wedding soup with beef meatballs and riced cauliflower. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments. Total time 20 minutes.",
+      "tags": [
+        "optavia",
+        "soup",
+        "beef"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "20 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212405/"
+      },
+      "ingredients": [
+        {
+          "text": "chicken broth",
+          "quantity": "6",
+          "unit": "cups"
+        },
+        {
+          "text": "93% lean ground beef",
+          "quantity": "1\u00bc",
+          "unit": "lbs"
+        },
+        {
+          "text": "egg",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "grated parmesan cheese, divided",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        },
+        {
+          "text": "Italian seasoning, divided",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "riced cauliflower",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "raw spinach",
+          "quantity": "4",
+          "unit": "cups"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Bring half of broth to a boil in a large pot."
+        },
+        {
+          "number": 2,
+          "text": "Meanwhile, combine beef, egg, half of parmesan cheese, half of Italian seasoning, and salt in a medium-sized bowl. Form mixture into small meatballs, about \u00bd-inch in diameter."
+        },
+        {
+          "number": 3,
+          "text": "Add meatballs to broth, and simmer until meatballs are cooked through, about 5 minutes."
+        },
+        {
+          "number": 4,
+          "text": "Add remaining broth and Italian seasoning, and bring to a boil. Add cauliflower rice, and simmer until tender, about 5 minutes."
+        },
+        {
+          "number": 5,
+          "text": "Add spinach, and stir until wilted, about 2 minutes."
+        },
+        {
+          "number": 6,
+          "text": "Serve soup topped with remaining parmesan."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "optavia-turkey-chili",
+      "title": "Turkey Chili",
+      "summary": "Optavia Lean & Green turkey chili with fire-roasted tomatoes, avocado, and cheese. 4 servings. Per serving: 1 Leaner, 3 Green, 1 Healthy Fat, 3 Condiments; 380 calories, 34g protein, 18g carbohydrate, 20g fat. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "turkey",
+        "soup"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212388/"
+      },
+      "ingredients": [
+        {
+          "text": "oil",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "scallions, white and green parts separated, diced",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "bell pepper (any color), diced",
+          "quantity": "1",
+          "unit": "large"
+        },
+        {
+          "text": "jalapeno pepper, diced",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "garlic, minced",
+          "quantity": "2",
+          "unit": "cloves"
+        },
+        {
+          "text": "93% lean ground turkey",
+          "quantity": "1\u00bc",
+          "unit": "lb."
+        },
+        {
+          "text": "diced fire-roasted tomatoes",
+          "quantity": "1",
+          "unit": "(28-oz.) can"
+        },
+        {
+          "text": "ground cumin",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "chili powder",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "Toppings",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "sliced avocado",
+          "quantity": "4",
+          "unit": "oz."
+        },
+        {
+          "text": "reduced-fat, shredded cheddar cheese",
+          "quantity": "2",
+          "unit": "oz."
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Heat oil in a large soup pot over medium-high heat, and cook the white part of the scallions with the peppers and salt for 2 to 3 minutes. Add the garlic, and cook until fragrant, about 1 minute."
+        },
+        {
+          "number": 2,
+          "text": "Add the turkey, breaking it up into small pieces with a wooden spoon, and continue to cook until it is cooked through."
+        },
+        {
+          "number": 3,
+          "text": "Pour in the tomatoes, cumin, and chili powder; stir to combine. Cover, and simmer on low for 10 to 15 minutes."
+        },
+        {
+          "number": 4,
+          "text": "Ladle into bowls and top each with an ounce of avocado and \u00bd ounce of cheese. Sprinkle green part of scallions on top."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "pasta-carbonara",
       "title": "Pasta Carbonara",
       "summary": "An authentic Italian pasta dish with a creamy egg sauce, crispy pancetta, and Pecorino Romano cheese. This classic Roman recipe is simple yet elegant, featuring minimal ingredients combined perfectly.",
@@ -2317,6 +3512,139 @@
         {
           "number": 8,
           "text": "Serve immediately topped with additional Pecorino Romano and cracked black pepper."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "roasted-turkey-mashed-cauliflower-green-beans",
+      "title": "Roasted Turkey with Mashed Cauliflower & Steamed Green Beans",
+      "summary": "Whole roasted turkey with mashed cauliflower and steamed green beans. 8 servings. Per serving (with 4 oz skinless white meat and 2 oz skinless dark meat): 1 Leaner, 3 Green, 1 Healthy Fat, 2 Condiments; 350 calories, 51g protein, 12g carbohydrate, 12g fat. Total time 4 hours.",
+      "tags": [
+        "optavia",
+        "turkey",
+        "holiday",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "4 hours",
+        "difficulty": "hard"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212408/"
+      },
+      "ingredients": [
+        {
+          "text": "Roasted turkey",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "whole turkey, thawed if frozen",
+          "quantity": "1",
+          "unit": "12 lb."
+        },
+        {
+          "text": "olive oil",
+          "quantity": "2",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "dried sage",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "dried thyme",
+          "quantity": "2",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "pepper",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "Steamed green beans",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "green beans",
+          "quantity": "6",
+          "unit": "cups"
+        },
+        {
+          "text": "salt",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "ground pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "Mashed cauliflower",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "cauliflower florets",
+          "quantity": "6",
+          "unit": "cups"
+        },
+        {
+          "text": "low sodium chicken broth",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "low-fat cream cheese",
+          "quantity": "4",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "garlic, minced",
+          "quantity": "1",
+          "unit": "clove"
+        },
+        {
+          "text": "ground pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp"
+        },
+        {
+          "text": "fresh chopped chives (optional)",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Prepare the turkey: Position your oven rack in the bottom third of the oven, and preheat oven to 450\u00b0F. Remove any packaging in the body and neck cavities of the turkey. Let it sit breast-side up on a roasting rack. Whisk together the olive oil, sage, thyme, salt, and pepper in a small bowl. Make a slit in the skin of the turkey, and rub mixture all over turkey meat. Pour two cups of water into the roasting pan, and turn down the heat to 350\u00b0F. Roast turkey for one hour uncovered. When turkey begins to turn golden brown, shield breast with foil. Continue to roast for 2 hours and 30 minutes or until minimum internal temperature reaches 165\u00b0F. Transfer turkey to cutting board and tent with aluminum foil; let rest for about 15 minutes before carving. Remove skin and carve when cool enough to handle."
+        },
+        {
+          "number": 2,
+          "text": "Prepare the green beans: When you take the turkey out of the oven to rest, steam the green beans. Bring a large pot of water to a boil, and place green beans in a steamer basket over water. Cover and steam until bright green and tender, 8 to 10 minutes; drain off any excess water."
+        },
+        {
+          "number": 3,
+          "text": "Prepare the mashed cauliflower: While the green beans are steaming, prepare the mashed cauliflower by placing the cauliflower florets and two tablespoons of water in a large microwave-safe dish. Microwave for about 8 to 12 minutes, or until tender; drain any liquid. Using an immersion blender, potato masher, or food processor, blend the cooked cauliflower with the chicken broth, cream cheese, garlic, and pepper to the consistency of mashed potatoes. Garnish with chives."
+        },
+        {
+          "number": 4,
+          "text": "To serve: Measure out 4 ounces of skinless white meat and 2 ounces of skinless dark meat per serving. Serve green beans and mashed cauliflower on the side."
         }
       ],
       "image": null
@@ -2474,6 +3802,104 @@
         {
           "number": 4,
           "text": "Toss pasta with sauce, adding pasta water to loosen."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "shredded-beef-stew-ropa-vieja",
+      "title": "Shredded Beef Stew: Ropa Vieja",
+      "summary": "Instant Pot (or slow cooker) shredded flank steak ropa vieja served over riced cauliflower. 4 servings. Per serving: 1 Lean, 3 Green, 2 Condiments; 330 calories, 38g protein, 14g carbohydrate, 13g fat. Total time 45 minutes (Instant Pot).",
+      "tags": [
+        "optavia",
+        "beef",
+        "instant-pot",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "45 minutes",
+        "difficulty": "medium"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212520/"
+      },
+      "ingredients": [
+        {
+          "text": "flank steak",
+          "quantity": "1\u00bd",
+          "unit": "lb."
+        },
+        {
+          "text": "garlic, minced",
+          "quantity": "2",
+          "unit": "cloves"
+        },
+        {
+          "text": "dried oregano",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "ground cumin",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "smoked paprika",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "bay leaf",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "diced tomatoes",
+          "quantity": "1",
+          "unit": "14.5-oz. can"
+        },
+        {
+          "text": "salt & pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp or less of each"
+        },
+        {
+          "text": "bell pepper (any color), seeded and sliced thin",
+          "quantity": "1",
+          "unit": "small"
+        },
+        {
+          "text": "pitted green olives, halved",
+          "quantity": "4",
+          "unit": ""
+        },
+        {
+          "text": "riced cauliflower",
+          "quantity": "4",
+          "unit": "cups"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Add all of the ingredients except the bell peppers, olives, and riced cauliflower to an Instant Pot. Secure lid, push meat mode, and adjust time for 30 minutes at high pressure. When Instant Pot beeps, naturally release pressure. Open the lid, remove beef and shred with 2 forks."
+        },
+        {
+          "number": 2,
+          "text": "Return shredded beef to Instant Pot, and stir in bell peppers and olives. Place cauliflower in steamer basket and insert into Instant Pot. Push steam mode and cook for 5 minutes."
+        },
+        {
+          "number": 3,
+          "text": "Serve beef stew over riced cauliflower in a bowl."
+        },
+        {
+          "number": 4,
+          "text": "Slow Cooker Method: Add all of the ingredients except the bell peppers, olives, and cauliflower rice to a slow cooker. Cover with lid, and cook about 6 hours on low or until beef is tender. Remove and shred beef with 2 forks. Return shredded beef to slow cooker, and stir in bell peppers and olives. Cook for one hour on low. Steam cauliflower rice in the microwave with 2 tablespoons water or on stovetop in a steamer basket over boiling water. Serve shredded beef stew over steamed cauliflower rice."
         }
       ],
       "image": null
@@ -2758,6 +4184,93 @@
       "image": null
     },
     {
+      "id": "spaghetti-squash-gratin",
+      "title": "Spaghetti Squash Gratin",
+      "summary": "Cheesy baked spaghetti squash gratin. Serves 2. Per serving: 1 Lean, 3 Green, 3 Condiments. Total time 60\u201375 minutes.",
+      "tags": [
+        "optavia",
+        "side-dish",
+        "spaghetti-squash"
+      ],
+      "metadata": {
+        "servings": "2",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "60-75 minutes",
+        "difficulty": "medium"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617212357/"
+      },
+      "ingredients": [
+        {
+          "text": "spaghetti squash (to yield about 3 cups of spaghetti squash)",
+          "quantity": "1",
+          "unit": "2\u00bd lb"
+        },
+        {
+          "text": "eggs",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "reduced-fat, shredded cheddar cheese",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "plain low-fat Greek yogurt",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "garlic, minced",
+          "quantity": "2",
+          "unit": "cloves"
+        },
+        {
+          "text": "fresh thyme",
+          "quantity": "\u00bd",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "salt & pepper",
+          "quantity": "\u00bc",
+          "unit": "tsp each"
+        },
+        {
+          "text": "reduced-fat, grated parmesan cheese",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        },
+        {
+          "text": "cooking spray",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Preheat oven to 400\u00b0F."
+        },
+        {
+          "number": 2,
+          "text": "Halve the squash and scoop out the seeds. Bake face down on a baking sheet lined with parchment paper until squash is easily pierced with fork, about 30 minutes. Allow to cool, then scoop out spaghetti strands and place in a large bowl."
+        },
+        {
+          "number": 3,
+          "text": "Meanwhile, in a medium-sized bowl, mix remaining ingredients except for the parmesan cheese. Stir mixture into the spaghetti squash strands."
+        },
+        {
+          "number": 4,
+          "text": "Spread into a lightly greased casserole dish. Top with parmesan, and press down to moisten. Bake uncovered for 30 minutes."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "tomato-soup",
       "title": "tomato soup",
       "summary": "good soup",
@@ -2788,6 +4301,168 @@
         {
           "number": 2,
           "text": "heat on stove"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "turkey-meatball-squash-noodle-soup",
+      "title": "Turkey Meatball & Squash Noodle Soup",
+      "summary": "Light turkey meatball soup with zucchini or summer squash noodles. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments; 400 calories, 42g protein, 15g carbohydrate, 19g fat. Total time 30 minutes.",
+      "tags": [
+        "optavia",
+        "turkey",
+        "soup"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "30 minutes",
+        "difficulty": "medium"
+      },
+      "source": {
+        "name": "Optavia Pinterest board",
+        "url": "https://www.pinterest.com/pin/436849232617421838/"
+      },
+      "ingredients": [
+        {
+          "text": "93% lean ground turkey",
+          "quantity": "1\u00bd",
+          "unit": "lbs."
+        },
+        {
+          "text": "low-fat grated parmesan cheese",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "scallions, trimmed and minced",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "black pepper",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "chicken stock",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "non-perell capers",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "text": "zucchini and/or yellow summer squash \"noodles\"",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "halved cherry tomatoes",
+          "quantity": "2",
+          "unit": "cups"
+        },
+        {
+          "text": "coarsely chopped fresh basil",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Combine the ground turkey with the cheese, scallions, salt and pepper; mix well and shape into 12, small (2 ounce) meatballs."
+        },
+        {
+          "number": 2,
+          "text": "Bring the chicken stock to a boil in a medium to large pot, add the capers and turkey meatballs, and simmer gently for about 12 -14 minutes."
+        },
+        {
+          "number": 3,
+          "text": "Remove the meatballs from the chicken stock and plate into four individual soup bowls; keep warm."
+        },
+        {
+          "number": 4,
+          "text": "Bring the chicken stock back to a boil and add the squash noodles; simmer for about 2 minutes. Using tongs, arrange a quarter of the squash noodles on top of the turkey meatballs in each bowl."
+        },
+        {
+          "number": 5,
+          "text": "Add the cherry tomatoes to the broth and simmer for one minute. Stir in the basil leaves."
+        },
+        {
+          "number": 6,
+          "text": "Using a slotted spoon, remove the cherry tomatoes from the pot and arrange an equal amount over the meatballs in each bowl. Pour the remaining broth over top. Serve hot."
+        },
+        {
+          "number": 7,
+          "text": "Tip: You can make squash \"noodles\" with a spiralizer, vegetable peeler, or by thinly slicing the squash into noodle-shape pieces with a knife. Alternatively, look for pre-cut squash noodles in the fresh and frozen departments at your local grocery store."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "turkey-sausage-marinara-spaghetti-squash",
+      "title": "Turkey Sausage, Marinara & Spaghetti Squash",
+      "summary": "From Sandy Gonzales Bass Facebook post (pin 12). Verbatim: \"One of my favorite Lean and Greens! 3 ounces Jennie-O Sweet Italian Turkey Sausage (1/2 Lean), 1/4 cup Rao's Marinara Sauce (1 Green), 1 cup Spaghetti Squash (2 Greens) and 1 tbsp grated parmesan cheese (1 Condiment)! I am having my other half Lean later in the day when I have the plain Greek yogurt mixed with the brownie fueling later! A TIP: Divide your Rao's marinara sauce into 1/4 cup servings in silicone cups and freeze! After they are frozen, peel off the silicone cups and transfer them to a large Ziploc bag. Stick them back in the freezer. Perfectly portioned out and no more waste!\" Duplicate pin 13 lists 6 oz Jennie-O sausage instead of 3 oz. Steps below are simple prep inferred from the ingredient list (not on the source image).",
+      "tags": [
+        "optavia",
+        "turkey",
+        "main-course"
+      ],
+      "metadata": {
+        "servings": "1",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Optavia Pinterest board (Facebook screenshot)",
+        "url": "https://www.pinterest.com/pin/436849232617212439/"
+      },
+      "ingredients": [
+        {
+          "text": "Jennie-O Sweet Italian Turkey Sausage",
+          "quantity": "3",
+          "unit": "ounces"
+        },
+        {
+          "text": "Rao's Marinara Sauce",
+          "quantity": "1/4",
+          "unit": "cup"
+        },
+        {
+          "text": "Spaghetti Squash",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "grated parmesan cheese",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Cook the turkey sausage according to package directions until browned and cooked through."
+        },
+        {
+          "number": 2,
+          "text": "Warm the spaghetti squash and marinara (reheat cooked squash if needed; warm sauce in a small pan or microwave)."
+        },
+        {
+          "number": 3,
+          "text": "Serve the sausage over spaghetti squash, top with marinara and parmesan."
         }
       ],
       "image": null
@@ -2994,8 +4669,8 @@
           "day": "Wednesday",
           "date": "2025-12-31",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -3010,8 +4685,8 @@
           "day": "Friday",
           "date": "2026-01-02",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -3082,8 +4757,8 @@
           "day": "Wednesday",
           "date": "2026-01-07",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -3098,8 +4773,8 @@
           "day": "Friday",
           "date": "2026-01-09",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -3154,8 +4829,8 @@
           "day": "Monday",
           "date": "2026-01-12",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -3170,8 +4845,8 @@
           "day": "Wednesday",
           "date": "2026-01-14",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -3186,8 +4861,8 @@
           "day": "Friday",
           "date": "2026-01-16",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -3242,8 +4917,8 @@
           "day": "Monday",
           "date": "2026-01-19",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -3258,8 +4933,8 @@
           "day": "Wednesday",
           "date": "2026-01-21",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -3274,8 +4949,8 @@
           "day": "Friday",
           "date": "2026-01-23",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -3330,8 +5005,8 @@
           "day": "Monday",
           "date": "2026-01-26",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -3346,8 +5021,8 @@
           "day": "Wednesday",
           "date": "2026-01-28",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -3362,8 +5037,8 @@
           "day": "Friday",
           "date": "2026-01-30",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -3418,8 +5093,8 @@
           "day": "Monday",
           "date": "2026-02-02",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -3434,8 +5109,8 @@
           "day": "Wednesday",
           "date": "2026-02-04",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -3450,8 +5125,8 @@
           "day": "Friday",
           "date": "2026-02-06",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -3506,8 +5181,8 @@
           "day": "Monday",
           "date": "2026-02-09",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -3522,8 +5197,8 @@
           "day": "Wednesday",
           "date": "2026-02-11",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -3538,8 +5213,8 @@
           "day": "Friday",
           "date": "2026-02-13",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -3594,8 +5269,8 @@
           "day": "Monday",
           "date": "2026-02-16",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -3610,8 +5285,8 @@
           "day": "Wednesday",
           "date": "2026-02-18",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -3626,8 +5301,8 @@
           "day": "Friday",
           "date": "2026-02-20",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -3682,8 +5357,8 @@
           "day": "Monday",
           "date": "2026-02-23",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -3698,8 +5373,8 @@
           "day": "Wednesday",
           "date": "2026-02-25",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -3714,8 +5389,8 @@
           "day": "Friday",
           "date": "2026-02-27",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -3770,8 +5445,8 @@
           "day": "Monday",
           "date": "2026-03-02",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -3786,8 +5461,8 @@
           "day": "Wednesday",
           "date": "2026-03-04",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -3802,8 +5477,8 @@
           "day": "Friday",
           "date": "2026-03-06",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -3858,8 +5533,8 @@
           "day": "Monday",
           "date": "2026-03-09",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -3874,8 +5549,8 @@
           "day": "Wednesday",
           "date": "2026-03-11",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -3890,8 +5565,8 @@
           "day": "Friday",
           "date": "2026-03-13",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -3946,8 +5621,8 @@
           "day": "Monday",
           "date": "2026-03-16",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -3962,8 +5637,8 @@
           "day": "Wednesday",
           "date": "2026-03-18",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -3978,8 +5653,8 @@
           "day": "Friday",
           "date": "2026-03-20",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -4034,8 +5709,8 @@
           "day": "Monday",
           "date": "2026-03-23",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -4050,8 +5725,8 @@
           "day": "Wednesday",
           "date": "2026-03-25",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -4066,8 +5741,8 @@
           "day": "Friday",
           "date": "2026-03-27",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -4122,8 +5797,8 @@
           "day": "Monday",
           "date": "2026-03-30",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -4138,8 +5813,8 @@
           "day": "Wednesday",
           "date": "2026-04-01",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -4154,8 +5829,8 @@
           "day": "Friday",
           "date": "2026-04-03",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -4210,8 +5885,8 @@
           "day": "Monday",
           "date": "2026-04-06",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -4226,8 +5901,8 @@
           "day": "Wednesday",
           "date": "2026-04-08",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -4242,8 +5917,8 @@
           "day": "Friday",
           "date": "2026-04-10",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -4298,8 +5973,8 @@
           "day": "Monday",
           "date": "2026-04-13",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -4314,8 +5989,8 @@
           "day": "Wednesday",
           "date": "2026-04-15",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -4330,8 +6005,8 @@
           "day": "Friday",
           "date": "2026-04-17",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -4386,8 +6061,8 @@
           "day": "Monday",
           "date": "2026-04-20",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -4402,8 +6077,8 @@
           "day": "Wednesday",
           "date": "2026-04-22",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -4418,8 +6093,8 @@
           "day": "Friday",
           "date": "2026-04-24",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -4474,8 +6149,8 @@
           "day": "Monday",
           "date": "2026-04-27",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -4490,8 +6165,8 @@
           "day": "Wednesday",
           "date": "2026-04-29",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -4506,8 +6181,8 @@
           "day": "Friday",
           "date": "2026-05-01",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -4562,8 +6237,8 @@
           "day": "Monday",
           "date": "2026-05-04",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -4578,8 +6253,8 @@
           "day": "Wednesday",
           "date": "2026-05-06",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -4594,8 +6269,8 @@
           "day": "Friday",
           "date": "2026-05-08",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -4650,8 +6325,8 @@
           "day": "Monday",
           "date": "2026-05-11",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -4666,8 +6341,8 @@
           "day": "Wednesday",
           "date": "2026-05-13",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -4682,8 +6357,8 @@
           "day": "Friday",
           "date": "2026-05-15",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -4738,8 +6413,8 @@
           "day": "Monday",
           "date": "2026-05-18",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -4754,8 +6429,8 @@
           "day": "Wednesday",
           "date": "2026-05-20",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -4770,8 +6445,8 @@
           "day": "Friday",
           "date": "2026-05-22",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -4826,8 +6501,8 @@
           "day": "Monday",
           "date": "2026-05-25",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -4842,8 +6517,8 @@
           "day": "Wednesday",
           "date": "2026-05-27",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -4858,8 +6533,8 @@
           "day": "Friday",
           "date": "2026-05-29",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -4914,8 +6589,8 @@
           "day": "Monday",
           "date": "2026-06-01",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -4930,8 +6605,8 @@
           "day": "Wednesday",
           "date": "2026-06-03",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -4946,8 +6621,8 @@
           "day": "Friday",
           "date": "2026-06-05",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -5002,8 +6677,8 @@
           "day": "Monday",
           "date": "2026-06-08",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -5018,8 +6693,8 @@
           "day": "Wednesday",
           "date": "2026-06-10",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -5034,8 +6709,8 @@
           "day": "Friday",
           "date": "2026-06-12",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -5090,8 +6765,8 @@
           "day": "Monday",
           "date": "2026-06-15",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -5106,8 +6781,8 @@
           "day": "Wednesday",
           "date": "2026-06-17",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -5122,8 +6797,8 @@
           "day": "Friday",
           "date": "2026-06-19",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -5178,8 +6853,8 @@
           "day": "Monday",
           "date": "2026-06-22",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -5194,8 +6869,8 @@
           "day": "Wednesday",
           "date": "2026-06-24",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -5210,8 +6885,8 @@
           "day": "Friday",
           "date": "2026-06-26",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -5266,8 +6941,8 @@
           "day": "Monday",
           "date": "2026-06-29",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -5282,8 +6957,8 @@
           "day": "Wednesday",
           "date": "2026-07-01",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -5298,8 +6973,8 @@
           "day": "Friday",
           "date": "2026-07-03",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -5354,8 +7029,8 @@
           "day": "Monday",
           "date": "2026-07-06",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -5370,8 +7045,8 @@
           "day": "Wednesday",
           "date": "2026-07-08",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -5386,8 +7061,8 @@
           "day": "Friday",
           "date": "2026-07-10",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -5442,8 +7117,8 @@
           "day": "Monday",
           "date": "2026-07-13",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -5458,8 +7133,8 @@
           "day": "Wednesday",
           "date": "2026-07-15",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -5474,8 +7149,8 @@
           "day": "Friday",
           "date": "2026-07-17",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -5530,8 +7205,8 @@
           "day": "Monday",
           "date": "2026-07-20",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -5546,8 +7221,8 @@
           "day": "Wednesday",
           "date": "2026-07-22",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -5562,8 +7237,8 @@
           "day": "Friday",
           "date": "2026-07-24",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -5618,8 +7293,8 @@
           "day": "Monday",
           "date": "2026-07-27",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -5634,8 +7309,8 @@
           "day": "Wednesday",
           "date": "2026-07-29",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -5650,8 +7325,8 @@
           "day": "Friday",
           "date": "2026-07-31",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -5706,8 +7381,8 @@
           "day": "Monday",
           "date": "2026-08-03",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -5722,8 +7397,8 @@
           "day": "Wednesday",
           "date": "2026-08-05",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -5738,8 +7413,8 @@
           "day": "Friday",
           "date": "2026-08-07",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -5794,8 +7469,8 @@
           "day": "Monday",
           "date": "2026-08-10",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -5810,8 +7485,8 @@
           "day": "Wednesday",
           "date": "2026-08-12",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -5826,8 +7501,8 @@
           "day": "Friday",
           "date": "2026-08-14",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -5882,8 +7557,8 @@
           "day": "Monday",
           "date": "2026-08-17",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -5898,8 +7573,8 @@
           "day": "Wednesday",
           "date": "2026-08-19",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -5914,8 +7589,8 @@
           "day": "Friday",
           "date": "2026-08-21",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -5970,8 +7645,8 @@
           "day": "Monday",
           "date": "2026-08-24",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -5986,8 +7661,8 @@
           "day": "Wednesday",
           "date": "2026-08-26",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -6002,8 +7677,8 @@
           "day": "Friday",
           "date": "2026-08-28",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -6058,8 +7733,8 @@
           "day": "Monday",
           "date": "2026-08-31",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -6074,8 +7749,8 @@
           "day": "Wednesday",
           "date": "2026-09-02",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -6090,8 +7765,8 @@
           "day": "Friday",
           "date": "2026-09-04",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -6146,8 +7821,8 @@
           "day": "Monday",
           "date": "2026-09-07",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -6162,8 +7837,8 @@
           "day": "Wednesday",
           "date": "2026-09-09",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -6178,8 +7853,8 @@
           "day": "Friday",
           "date": "2026-09-11",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -6234,8 +7909,8 @@
           "day": "Monday",
           "date": "2026-09-14",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -6250,8 +7925,8 @@
           "day": "Wednesday",
           "date": "2026-09-16",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -6266,8 +7941,8 @@
           "day": "Friday",
           "date": "2026-09-18",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -6322,8 +7997,8 @@
           "day": "Monday",
           "date": "2026-09-21",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -6338,8 +8013,8 @@
           "day": "Wednesday",
           "date": "2026-09-23",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -6354,8 +8029,8 @@
           "day": "Friday",
           "date": "2026-09-25",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -6410,8 +8085,8 @@
           "day": "Monday",
           "date": "2026-09-28",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -6426,8 +8101,8 @@
           "day": "Wednesday",
           "date": "2026-09-30",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -6442,8 +8117,8 @@
           "day": "Friday",
           "date": "2026-10-02",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -6498,8 +8173,8 @@
           "day": "Monday",
           "date": "2026-10-05",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -6514,8 +8189,8 @@
           "day": "Wednesday",
           "date": "2026-10-07",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -6530,8 +8205,8 @@
           "day": "Friday",
           "date": "2026-10-09",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -6586,8 +8261,8 @@
           "day": "Monday",
           "date": "2026-10-12",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -6602,8 +8277,8 @@
           "day": "Wednesday",
           "date": "2026-10-14",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -6618,8 +8293,8 @@
           "day": "Friday",
           "date": "2026-10-16",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -6674,8 +8349,8 @@
           "day": "Monday",
           "date": "2026-10-19",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -6690,8 +8365,8 @@
           "day": "Wednesday",
           "date": "2026-10-21",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -6706,8 +8381,8 @@
           "day": "Friday",
           "date": "2026-10-23",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -6762,8 +8437,8 @@
           "day": "Monday",
           "date": "2026-10-26",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -6778,8 +8453,8 @@
           "day": "Wednesday",
           "date": "2026-10-28",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -6794,8 +8469,8 @@
           "day": "Friday",
           "date": "2026-10-30",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -6850,8 +8525,8 @@
           "day": "Monday",
           "date": "2026-11-02",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -6866,8 +8541,8 @@
           "day": "Wednesday",
           "date": "2026-11-04",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -6882,8 +8557,8 @@
           "day": "Friday",
           "date": "2026-11-06",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -6938,8 +8613,8 @@
           "day": "Monday",
           "date": "2026-11-09",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -6954,8 +8629,8 @@
           "day": "Wednesday",
           "date": "2026-11-11",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -6970,8 +8645,8 @@
           "day": "Friday",
           "date": "2026-11-13",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -7026,8 +8701,8 @@
           "day": "Monday",
           "date": "2026-11-16",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -7042,8 +8717,8 @@
           "day": "Wednesday",
           "date": "2026-11-18",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -7058,8 +8733,8 @@
           "day": "Friday",
           "date": "2026-11-20",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -7114,8 +8789,8 @@
           "day": "Monday",
           "date": "2026-11-23",
           "theme": "Crockpot",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -7130,8 +8805,8 @@
           "day": "Wednesday",
           "date": "2026-11-25",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -7146,8 +8821,8 @@
           "day": "Friday",
           "date": "2026-11-27",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -7202,8 +8877,8 @@
           "day": "Monday",
           "date": "2026-11-30",
           "theme": "Crockpot",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -7218,8 +8893,8 @@
           "day": "Wednesday",
           "date": "2026-12-02",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -7234,8 +8909,8 @@
           "day": "Friday",
           "date": "2026-12-04",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -7290,8 +8965,8 @@
           "day": "Monday",
           "date": "2026-12-07",
           "theme": "Crockpot",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -7306,8 +8981,8 @@
           "day": "Wednesday",
           "date": "2026-12-09",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -7322,8 +8997,8 @@
           "day": "Friday",
           "date": "2026-12-11",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -7378,8 +9053,8 @@
           "day": "Monday",
           "date": "2026-12-14",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -7394,8 +9069,8 @@
           "day": "Wednesday",
           "date": "2026-12-16",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "crockpot-salsa-chicken",
+          "recipeTitle": "Crockpot Salsa Chicken",
           "notes": ""
         },
         {
@@ -7410,8 +9085,8 @@
           "day": "Friday",
           "date": "2026-12-18",
           "theme": "Crockpot",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -7466,8 +9141,8 @@
           "day": "Monday",
           "date": "2026-12-21",
           "theme": "Crockpot",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -7482,8 +9157,8 @@
           "day": "Wednesday",
           "date": "2026-12-23",
           "theme": "Crockpot",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -7498,8 +9173,8 @@
           "day": "Friday",
           "date": "2026-12-25",
           "theme": "Crockpot",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": "Christmas \u2014 ham or special main, festive sides"
         },
         {

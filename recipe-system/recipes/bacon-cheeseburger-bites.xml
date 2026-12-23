@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="bacon-cheeseburger-bites">
+
+  <title>Bacon Cheeseburger Bites</title>
+
+  <description>
+    <summary>Optavia Lean &amp; Green–style appetizer bites. Serves 4 (6 bites per serving). Per serving: 1 Lean, 1 Green, 3 Condiments. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>beef</tag>
+      <tag>appetizer</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212456/">Optavia Pinterest board</source>
+
+  <category>appetizer</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="lb.">lean ground beef (93% fat free)</ingredient>
+    <ingredient quantity="¼" unit="cup">finely chopped yellow onion</ingredient>
+    <ingredient quantity="1" unit="clove">garlic, minced</ingredient>
+    <ingredient quantity="1" unit="Tbsp.">yellow mustard</ingredient>
+    <ingredient quantity="1" unit="Tbsp.">Worcestershire sauce</ingredient>
+    <ingredient quantity="½" unit="tsp">salt</ingredient>
+    <ingredient>cooking spray</ingredient>
+    <ingredient quantity="4">ultra-thin slices cheddar cheese, each cut into 6 evenly-sized rectangular pieces</ingredient>
+    <ingredient quantity="3" unit="pieces">turkey bacon, cooked according to package directions, each cut into 8 evenly-sized rectangular pieces</ingredient>
+    <ingredient quantity="24">dill pickle chips</ingredient>
+    <ingredient quantity="4-6">large green leaf lettuce leaves, torn into 24 (total) small square-shaped pieces</ingredient>
+    <ingredient quantity="12">cherry tomatoes, sliced in half</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Preheat oven to 400°F.</step>
+    <step number="2">Combine the beef, onion, garlic, Worcestershire sauce, and salt in a medium-sized bowl, and mix well. Form mixture into 24 small meatballs (about one tablespoon mixture per). Place meatballs onto a foil-lined baking sheet, and bake until cooked through, about 15 minutes. Leave oven on.</step>
+    <step number="3">Top each meatball with a piece of cheese, then return to the oven until cheese melts, about 2 to 3 minutes. Let meatballs cool.</step>
+    <step number="4">To assemble bites: on a toothpick layer a cheese-covered meatball, piece of bacon, pickle chip, piece of lettuce, and tomato half, in that order.</step>
+  </preparation>
+
+</recipe>

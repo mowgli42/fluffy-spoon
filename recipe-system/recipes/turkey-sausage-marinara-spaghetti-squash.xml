@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="turkey-sausage-marinara-spaghetti-squash">
+
+  <title>Turkey Sausage, Marinara &amp; Spaghetti Squash</title>
+
+  <description>
+    <summary>From Sandy Gonzales Bass Facebook post (pin 12). Verbatim: &quot;One of my favorite Lean and Greens! 3 ounces Jennie-O Sweet Italian Turkey Sausage (1/2 Lean), 1/4 cup Rao's Marinara Sauce (1 Green), 1 cup Spaghetti Squash (2 Greens) and 1 tbsp grated parmesan cheese (1 Condiment)! I am having my other half Lean later in the day when I have the plain Greek yogurt mixed with the brownie fueling later! A TIP: Divide your Rao's marinara sauce into 1/4 cup servings in silicone cups and freeze! After they are frozen, peel off the silicone cups and transfer them to a large Ziploc bag. Stick them back in the freezer. Perfectly portioned out and no more waste!&quot; Duplicate pin 13 lists 6 oz Jennie-O sausage instead of 3 oz. Steps below are simple prep inferred from the ingredient list (not on the source image).</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>turkey</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>1</servings>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212439/">Optavia Pinterest board (Facebook screenshot)</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="3" unit="ounces">Jennie-O Sweet Italian Turkey Sausage</ingredient>
+    <ingredient quantity="1/4" unit="cup">Rao's Marinara Sauce</ingredient>
+    <ingredient quantity="1" unit="cup">Spaghetti Squash</ingredient>
+    <ingredient quantity="1" unit="tbsp">grated parmesan cheese</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Cook the turkey sausage according to package directions until browned and cooked through.</step>
+    <step number="2">Warm the spaghetti squash and marinara (reheat cooked squash if needed; warm sauce in a small pan or microwave).</step>
+    <step number="3">Serve the sausage over spaghetti squash, top with marinara and parmesan.</step>
+  </preparation>
+
+</recipe>

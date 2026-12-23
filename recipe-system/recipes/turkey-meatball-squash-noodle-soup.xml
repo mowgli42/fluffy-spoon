@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="turkey-meatball-squash-noodle-soup">
+
+  <title>Turkey Meatball &amp; Squash Noodle Soup</title>
+
+  <description>
+    <summary>Light turkey meatball soup with zucchini or summer squash noodles. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments; 400 calories, 42g protein, 15g carbohydrate, 19g fat. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>turkey</tag>
+      <tag>soup</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>medium</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617421838/">Optavia Pinterest board</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1½" unit="lbs.">93% lean ground turkey</ingredient>
+    <ingredient quantity="½" unit="cup">low-fat grated parmesan cheese</ingredient>
+    <ingredient quantity="2">scallions, trimmed and minced</ingredient>
+    <ingredient quantity="1" unit="tsp">salt</ingredient>
+    <ingredient quantity="½" unit="tsp">black pepper</ingredient>
+    <ingredient quantity="4" unit="cups">chicken stock</ingredient>
+    <ingredient quantity="2" unit="tbsp">non-perell capers</ingredient>
+    <ingredient quantity="4" unit="cups">zucchini and/or yellow summer squash &quot;noodles&quot;</ingredient>
+    <ingredient quantity="2" unit="cups">halved cherry tomatoes</ingredient>
+    <ingredient quantity="1" unit="cup">coarsely chopped fresh basil</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Combine the ground turkey with the cheese, scallions, salt and pepper; mix well and shape into 12, small (2 ounce) meatballs.</step>
+    <step number="2">Bring the chicken stock to a boil in a medium to large pot, add the capers and turkey meatballs, and simmer gently for about 12 -14 minutes.</step>
+    <step number="3">Remove the meatballs from the chicken stock and plate into four individual soup bowls; keep warm.</step>
+    <step number="4">Bring the chicken stock back to a boil and add the squash noodles; simmer for about 2 minutes. Using tongs, arrange a quarter of the squash noodles on top of the turkey meatballs in each bowl.</step>
+    <step number="5">Add the cherry tomatoes to the broth and simmer for one minute. Stir in the basil leaves.</step>
+    <step number="6">Using a slotted spoon, remove the cherry tomatoes from the pot and arrange an equal amount over the meatballs in each bowl. Pour the remaining broth over top. Serve hot.</step>
+    <step number="7">Tip: You can make squash &quot;noodles&quot; with a spiralizer, vegetable peeler, or by thinly slicing the squash into noodle-shape pieces with a knife. Alternatively, look for pre-cut squash noodles in the fresh and frozen departments at your local grocery store.</step>
+  </preparation>
+
+</recipe>

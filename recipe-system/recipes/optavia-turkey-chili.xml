@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="optavia-turkey-chili">
+
+  <title>Turkey Chili</title>
+
+  <description>
+    <summary>Optavia Lean &amp; Green turkey chili with fire-roasted tomatoes, avocado, and cheese. 4 servings. Per serving: 1 Leaner, 3 Green, 1 Healthy Fat, 3 Condiments; 380 calories, 34g protein, 18g carbohydrate, 20g fat. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>turkey</tag>
+      <tag>soup</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212388/">Optavia Pinterest board</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="tsp">oil</ingredient>
+    <ingredient quantity="2">scallions, white and green parts separated, diced</ingredient>
+    <ingredient quantity="1" unit="large">bell pepper (any color), diced</ingredient>
+    <ingredient quantity="1">jalapeno pepper, diced</ingredient>
+    <ingredient quantity="¼" unit="tsp">salt</ingredient>
+    <ingredient quantity="2" unit="cloves">garlic, minced</ingredient>
+    <ingredient quantity="1¼" unit="lb.">93% lean ground turkey</ingredient>
+    <ingredient quantity="1" unit="(28-oz.) can">diced fire-roasted tomatoes</ingredient>
+    <ingredient quantity="2" unit="tsp">ground cumin</ingredient>
+    <ingredient quantity="2" unit="tsp">chili powder</ingredient>
+    <ingredient>Toppings</ingredient>
+    <ingredient quantity="4" unit="oz.">sliced avocado</ingredient>
+    <ingredient quantity="2" unit="oz.">reduced-fat, shredded cheddar cheese</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat oil in a large soup pot over medium-high heat, and cook the white part of the scallions with the peppers and salt for 2 to 3 minutes. Add the garlic, and cook until fragrant, about 1 minute.</step>
+    <step number="2">Add the turkey, breaking it up into small pieces with a wooden spoon, and continue to cook until it is cooked through.</step>
+    <step number="3">Pour in the tomatoes, cumin, and chili powder; stir to combine. Cover, and simmer on low for 10 to 15 minutes.</step>
+    <step number="4">Ladle into bowls and top each with an ounce of avocado and ½ ounce of cheese. Sprinkle green part of scallions on top.</step>
+  </preparation>
+
+</recipe>
