@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="shredded-beef-stew-ropa-vieja">
+
+  <title>Shredded Beef Stew: Ropa Vieja</title>
+
+  <description>
+    <summary>Instant Pot (or slow cooker) shredded flank steak ropa vieja served over riced cauliflower. 4 servings. Per serving: 1 Lean, 3 Green, 2 Condiments; 330 calories, 38g protein, 14g carbohydrate, 13g fat. Total time 45 minutes (Instant Pot).</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>beef</tag>
+      <tag>instant-pot</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>45 minutes</totalTime>
+    <difficulty>medium</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212520/">Optavia Pinterest board</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1½" unit="lb.">flank steak</ingredient>
+    <ingredient quantity="2" unit="cloves">garlic, minced</ingredient>
+    <ingredient quantity="1" unit="tsp">dried oregano</ingredient>
+    <ingredient quantity="1" unit="tsp">ground cumin</ingredient>
+    <ingredient quantity="1" unit="tsp">smoked paprika</ingredient>
+    <ingredient quantity="1">bay leaf</ingredient>
+    <ingredient quantity="1" unit="14.5-oz. can">diced tomatoes</ingredient>
+    <ingredient quantity="¼" unit="tsp or less of each">salt &amp; pepper</ingredient>
+    <ingredient quantity="1" unit="small">bell pepper (any color), seeded and sliced thin</ingredient>
+    <ingredient quantity="4">pitted green olives, halved</ingredient>
+    <ingredient quantity="4" unit="cups">riced cauliflower</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add all of the ingredients except the bell peppers, olives, and riced cauliflower to an Instant Pot. Secure lid, push meat mode, and adjust time for 30 minutes at high pressure. When Instant Pot beeps, naturally release pressure. Open the lid, remove beef and shred with 2 forks.</step>
+    <step number="2">Return shredded beef to Instant Pot, and stir in bell peppers and olives. Place cauliflower in steamer basket and insert into Instant Pot. Push steam mode and cook for 5 minutes.</step>
+    <step number="3">Serve beef stew over riced cauliflower in a bowl.</step>
+    <step number="4">Slow Cooker Method: Add all of the ingredients except the bell peppers, olives, and cauliflower rice to a slow cooker. Cover with lid, and cook about 6 hours on low or until beef is tender. Remove and shred beef with 2 forks. Return shredded beef to slow cooker, and stir in bell peppers and olives. Cook for one hour on low. Steam cauliflower rice in the microwave with 2 tablespoons water or on stovetop in a steamer basket over boiling water. Serve shredded beef stew over steamed cauliflower rice.</step>
+  </preparation>
+
+</recipe>

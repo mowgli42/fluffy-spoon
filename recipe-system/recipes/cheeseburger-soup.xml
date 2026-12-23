@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="cheeseburger-soup">
+
+  <title>Cheeseburger Soup</title>
+
+  <description>
+    <summary>Lean beef cheeseburger-style soup with spinach. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments; 400 calories, 44g protein, 11g carbohydrate, 20g fat. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>beef</tag>
+      <tag>soup</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617227163/">Optavia Pinterest board</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="lb">90% lean ground beef</ingredient>
+    <ingredient quantity="¼" unit="cup">chopped onion</ingredient>
+    <ingredient quantity="¾" unit="cup">diced celery</ingredient>
+    <ingredient quantity="1" unit="14.5-oz can">diced tomatoes</ingredient>
+    <ingredient quantity="3" unit="cups">low sodium chicken broth</ingredient>
+    <ingredient quantity="2" unit="tsp">Worcestershire sauce</ingredient>
+    <ingredient quantity="1" unit="tsp">dried parsley</ingredient>
+    <ingredient quantity="¼" unit="tsp">salt</ingredient>
+    <ingredient quantity="¼" unit="tsp">ground pepper</ingredient>
+    <ingredient quantity="7" unit="cups">baby spinach</ingredient>
+    <ingredient quantity="4" unit="oz">reduced-fat shredded cheddar cheese</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a large soup pot, cook the beef until brown. Add the onion and celery; sauté until tender. Remove from heat, and drain any excess liquid.</step>
+    <step number="2">Stir in the tomatoes, broth, Worcestershire sauce, parsley, salt, and pepper. Cover, and simmer on low for 20 minutes.</step>
+    <step number="3">Add the spinach, and cook until wilted, about 1 to 3 minutes. Top each serving with one ounce of cheese.</step>
+  </preparation>
+
+</recipe>

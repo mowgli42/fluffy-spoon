@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="spaghetti-squash-gratin">
+
+  <title>Spaghetti Squash Gratin</title>
+
+  <description>
+    <summary>Cheesy baked spaghetti squash gratin. Serves 2. Per serving: 1 Lean, 3 Green, 3 Condiments. Total time 60–75 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>side-dish</tag>
+      <tag>spaghetti-squash</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>2</servings>
+    <totalTime>60-75 minutes</totalTime>
+    <difficulty>medium</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212357/">Optavia Pinterest board</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="2½ lb">spaghetti squash (to yield about 3 cups of spaghetti squash)</ingredient>
+    <ingredient quantity="2">eggs</ingredient>
+    <ingredient quantity="1" unit="cup">reduced-fat, shredded cheddar cheese</ingredient>
+    <ingredient quantity="½" unit="cup">plain low-fat Greek yogurt</ingredient>
+    <ingredient quantity="2" unit="cloves">garlic, minced</ingredient>
+    <ingredient quantity="½" unit="Tbsp">fresh thyme</ingredient>
+    <ingredient quantity="¼" unit="tsp each">salt &amp; pepper</ingredient>
+    <ingredient quantity="¼" unit="cup">reduced-fat, grated parmesan cheese</ingredient>
+    <ingredient>cooking spray</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Preheat oven to 400°F.</step>
+    <step number="2">Halve the squash and scoop out the seeds. Bake face down on a baking sheet lined with parchment paper until squash is easily pierced with fork, about 30 minutes. Allow to cool, then scoop out spaghetti strands and place in a large bowl.</step>
+    <step number="3">Meanwhile, in a medium-sized bowl, mix remaining ingredients except for the parmesan cheese. Stir mixture into the spaghetti squash strands.</step>
+    <step number="4">Spread into a lightly greased casserole dish. Top with parmesan, and press down to moisten. Bake uncovered for 30 minutes.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="grilled-fajita-bowl">
+
+  <title>Grilled Fajita Bowl</title>
+
+  <description>
+    <summary>Complete Lean &amp; Green grilled flank steak fajita bowls. 4 servings. Per serving: 1 Lean, 3 Green, 3 Condiments; 290 calories, 13g fat, 12g carbohydrate, 32g protein. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>beef</tag>
+      <tag>grilled</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212458/">Optavia Pinterest board</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1¼" unit="lb.">flank steak</ingredient>
+    <ingredient quantity="1" unit="tsp">ground cumin</ingredient>
+    <ingredient quantity="1" unit="tsp">chili powder</ingredient>
+    <ingredient quantity="¼" unit="tsp or less of each">salt &amp; pepper</ingredient>
+    <ingredient quantity="2">scallions</ingredient>
+    <ingredient quantity="1" unit="small">lime, cut in half</ingredient>
+    <ingredient quantity="8" unit="cups">lettuce</ingredient>
+    <ingredient quantity="1">bell pepper, orange or yellow, sliced</ingredient>
+    <ingredient quantity="1" unit="cup">diced tomatoes</ingredient>
+    <ingredient quantity="1">jalapeno, sliced</ingredient>
+    <ingredient quantity="1" unit="cup">cilantro, chopped</ingredient>
+    <ingredient quantity="¼" unit="cup">light sour cream</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Pre-heat grill.</step>
+    <step number="2">Combine cumin, chili powder, salt, and pepper in a small bowl. Season beef with spice mixture.</step>
+    <step number="3">Grill beef on both sides until internal temperature reaches 145°F. Remove from heat and allow to rest.</step>
+    <step number="4">Grill whole scallions, about 1 minute per side, and lime halves (cut-side down) for 1 to 2 minutes.</step>
+    <step number="5">Slice beef into thin pieces, and roughly chop the scallions. Squeeze lime halves over beef and scallions, and toss to coat.</step>
+    <step number="6">To assemble bowls: add two cups of lettuce to each bowl and top with an equal amount of sliced bell pepper, tomatoes, jalapeno, and cilantro. Add 5 ounces of cooked beef, a sprinkle of scallions, and one tablespoon of sour cream to each bowl.</step>
+  </preparation>
+
+</recipe>

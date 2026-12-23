@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="roasted-turkey-mashed-cauliflower-green-beans">
+
+  <title>Roasted Turkey with Mashed Cauliflower &amp; Steamed Green Beans</title>
+
+  <description>
+    <summary>Whole roasted turkey with mashed cauliflower and steamed green beans. 8 servings. Per serving (with 4 oz skinless white meat and 2 oz skinless dark meat): 1 Leaner, 3 Green, 1 Healthy Fat, 2 Condiments; 350 calories, 51g protein, 12g carbohydrate, 12g fat. Total time 4 hours.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>turkey</tag>
+      <tag>holiday</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <totalTime>4 hours</totalTime>
+    <difficulty>hard</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212408/">Optavia Pinterest board</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient>Roasted turkey</ingredient>
+    <ingredient quantity="1" unit="12 lb.">whole turkey, thawed if frozen</ingredient>
+    <ingredient quantity="2" unit="Tbsp">olive oil</ingredient>
+    <ingredient quantity="1" unit="Tbsp">dried sage</ingredient>
+    <ingredient quantity="2" unit="Tbsp">dried thyme</ingredient>
+    <ingredient quantity="½" unit="tsp">salt</ingredient>
+    <ingredient quantity="½" unit="tsp">pepper</ingredient>
+    <ingredient>Steamed green beans</ingredient>
+    <ingredient quantity="6" unit="cups">green beans</ingredient>
+    <ingredient quantity="¼" unit="tsp">salt</ingredient>
+    <ingredient quantity="¼" unit="tsp">ground pepper</ingredient>
+    <ingredient>Mashed cauliflower</ingredient>
+    <ingredient quantity="6" unit="cups">cauliflower florets</ingredient>
+    <ingredient quantity="1" unit="cup">low sodium chicken broth</ingredient>
+    <ingredient quantity="4" unit="Tbsp">low-fat cream cheese</ingredient>
+    <ingredient quantity="1" unit="clove">garlic, minced</ingredient>
+    <ingredient quantity="¼" unit="tsp">ground pepper</ingredient>
+    <ingredient quantity="¼" unit="cup">fresh chopped chives (optional)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Prepare the turkey: Position your oven rack in the bottom third of the oven, and preheat oven to 450°F. Remove any packaging in the body and neck cavities of the turkey. Let it sit breast-side up on a roasting rack. Whisk together the olive oil, sage, thyme, salt, and pepper in a small bowl. Make a slit in the skin of the turkey, and rub mixture all over turkey meat. Pour two cups of water into the roasting pan, and turn down the heat to 350°F. Roast turkey for one hour uncovered. When turkey begins to turn golden brown, shield breast with foil. Continue to roast for 2 hours and 30 minutes or until minimum internal temperature reaches 165°F. Transfer turkey to cutting board and tent with aluminum foil; let rest for about 15 minutes before carving. Remove skin and carve when cool enough to handle.</step>
+    <step number="2">Prepare the green beans: When you take the turkey out of the oven to rest, steam the green beans. Bring a large pot of water to a boil, and place green beans in a steamer basket over water. Cover and steam until bright green and tender, 8 to 10 minutes; drain off any excess water.</step>
+    <step number="3">Prepare the mashed cauliflower: While the green beans are steaming, prepare the mashed cauliflower by placing the cauliflower florets and two tablespoons of water in a large microwave-safe dish. Microwave for about 8 to 12 minutes, or until tender; drain any liquid. Using an immersion blender, potato masher, or food processor, blend the cooked cauliflower with the chicken broth, cream cheese, garlic, and pepper to the consistency of mashed potatoes. Garnish with chives.</step>
+    <step number="4">To serve: Measure out 4 ounces of skinless white meat and 2 ounces of skinless dark meat per serving. Serve green beans and mashed cauliflower on the side.</step>
+  </preparation>
+
+</recipe>

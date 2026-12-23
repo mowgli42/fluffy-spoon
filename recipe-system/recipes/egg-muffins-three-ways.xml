@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="egg-muffins-three-ways">
+
+  <title>Egg Muffins Three Ways</title>
+
+  <description>
+    <summary>Basic egg muffin base with three add-in variations (spinach/mushroom/brie, kale/red pepper/goat cheese, cauliflower/tomato/mozzarella). Choose one variation; step 2&apos;s &quot;cheese&quot; and step 3&apos;s &quot;vegetables&quot; refer to that choice. 4 servings, 5–6 muffins per serving. Per serving: 1 Leaner, 1 Healthy Fat, 3 Green, 1 Condiment. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>breakfast</tag>
+      <tag>eggs</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212504/">Optavia Pinterest board</source>
+
+  <category>breakfast</category>
+
+  <ingredients>
+    <ingredient>Basic egg muffin</ingredient>
+    <ingredient quantity="9">eggs</ingredient>
+    <ingredient quantity="1" unit="cup">liquid egg whites</ingredient>
+    <ingredient quantity="¾" unit="cup">plain, low-fat Greek yogurt</ingredient>
+    <ingredient quantity="¼" unit="tsp">salt</ingredient>
+    <ingredient>cooking spray</ingredient>
+    <ingredient>Spinach, mushroom, &amp; brie</ingredient>
+    <ingredient quantity="2" unit="oz.">brie</ingredient>
+    <ingredient quantity="1" unit="10-oz. package">frozen, chopped spinach, thawed and patted dry</ingredient>
+    <ingredient quantity="2" unit="cups (5 oz.)">mushrooms, chopped</ingredient>
+    <ingredient>Kale, red pepper, &amp; goat cheese</ingredient>
+    <ingredient quantity="2" unit="oz.">goat cheese</ingredient>
+    <ingredient quantity="1" unit="10-oz. package">frozen, chopped kale, thawed and patted dry</ingredient>
+    <ingredient quantity="2" unit="medium">red bell peppers, chopped</ingredient>
+    <ingredient>Cauliflower, tomato, &amp; mozzarella</ingredient>
+    <ingredient quantity="2" unit="oz.">part-skim mozzarella cheese</ingredient>
+    <ingredient quantity="1" unit="12-oz. package">frozen, riced cauliflower, cooked per package directions and patted dry</ingredient>
+    <ingredient quantity="2" unit="cups">chopped cherry tomatoes</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Preheat oven to 375°F.</step>
+    <step number="2">Whisk together the eggs, egg whites, Greek yogurt, salt, and cheese in a large bowl until well mixed.</step>
+    <step number="3">Stir in vegetables.</step>
+    <step number="4">Divide mixture evenly among 20 to 24 slots of two, standard-size, lightly greased muffin tins.</step>
+    <step number="5">Bake for 20 to 25 minutes, until set in the middle and knife inserted into the center comes out clean.</step>
+  </preparation>
+
+</recipe>
