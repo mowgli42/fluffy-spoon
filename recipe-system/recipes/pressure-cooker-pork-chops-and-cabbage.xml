@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="pressure-cooker-pork-chops-and-cabbage">
+
+  <title>Pressure Cooker Pork Chops and Cabbage</title>
+
+  <description>
+    <summary>Pressure cooker pork chops browned and cooked with cabbage, finished with a quick gravy from the pan juices.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>pork-chops</tag>
+      <tag>cabbage</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <cookTime>10 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://thebeardedhiker.com/pressure-cooker-pork-chops-cabbage/">The Bearded Hiker</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lbs">pork chops, any kind but not super thick</ingredient>
+    <ingredient quantity="1">medium cabbage, chopped</ingredient>
+    <ingredient>salt &amp; pepper</ingredient>
+    <ingredient quantity="3/4" unit="cup">chicken broth</ingredient>
+    <ingredient quantity="2" unit="tablespoons">flour</ingredient>
+    <ingredient>a little oil (for browning)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Salt and pepper your pork chops on both sides. Set your electric pressure cooker to brown/sauté and add a little bit of oil. When the oil is hot, brown the chops on one side only. When browned, remove to a plate. Continue browning in batches until they are all browned on one side.</step>
+    <step number="2">Add just a tad of broth to the pot and stir about to deglaze.</step>
+    <step number="3">Add the chopped cabbage and lay the chops on top, browned side up. Pour all the juices from the plate in as well. It is okay if the chops overlap. Pour the broth over the top. It may not look like enough liquid, but the cabbage will release a lot.</step>
+    <step number="4">Set your pressure cooker to 10 minutes on high. Let the pressure come down naturally. When the pressure has come down, carefully open the lid.</step>
+    <step number="5">Remove the chops and cabbage to another dish. Set your pressure cooker to simmer (or brown for faster heating).</step>
+    <step number="6">Slowly add the flour to the liquid and whisk. Once the flour is incorporated, simmer until it reaches your desired thickness. If the gravy is lumpy or has too many cabbage bits, blend it with an immersion blender.</step>
+    <step number="7">Pour the gravy over the chops and cabbage and enjoy!</step>
+  </preparation>
+
+</recipe>

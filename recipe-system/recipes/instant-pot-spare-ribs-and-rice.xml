@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-spare-ribs-and-rice">
+
+  <title>Instant Pot Spare Ribs and Rice</title>
+
+  <description>
+    <summary>Make Classic Chinese Comfort Food: Instant Pot Spare Ribs and Rice 豉汁排骨飯. Deliciously tender spare ribs with super flavorful rice soaked with black bean sauce. Super Easy One Pot Meal your whole family will enjoy!</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>pork-ribs</tag>
+      <tag>rice</tag>
+      <tag>chinese</tag>
+      <tag>asian</tag>
+      <tag>black-bean-sauce</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>35 minutes</cookTime>
+    <totalTime>40 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.pressurecookrecipes.com/instant-pot-spare-ribs-and-rice/">Pressure Cook Recipes (Amy + Jacky)</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="pound">(454g) pork spare ribs (cut into pieces)</ingredient>
+    <ingredient quantity="1" unit="tablespoon">(15ml) oil</ingredient>
+    <ingredient quantity="1½" unit="cup">(345g) Jasmine rice (rinsed)</ingredient>
+    <ingredient quantity="1½" unit="cup">(375ml) cold water</ingredient>
+    <ingredient quantity="1.5" unit="tablespoon">(22.5g) black bean sauce</ingredient>
+    <ingredient quantity="1" unit="tablespoon">(15ml) regular soy sauce</ingredient>
+    <ingredient quantity="1" unit="tablespoon">(15ml) Shaoxing wine or water</ingredient>
+    <ingredient quantity="1" unit="tablespoon">(15g) ginger (grated)</ingredient>
+    <ingredient quantity="3">(14g) garlic cloves (minced)</ingredient>
+    <ingredient quantity="1" unit="teaspoon">(5ml) sesame oil</ingredient>
+    <ingredient quantity="1" unit="teaspoon">(4g) sugar</ingredient>
+    <ingredient>A pinch white pepper</ingredient>
+    <ingredient quantity="1" unit="teaspoon">(5ml) fish sauce (optional)</ingredient>
+    <ingredient>Green onions (finely sliced)</ingredient>
+    <ingredient quantity="1">Thai chili (finely chopped (Optional))</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Marinate Spare Ribs: In a mixing bowl, marinate spare ribs with Black Bean Marinade for at least 30 minutes and up to overnight in the fridge.</step>
+    <step number="2">Pressure Cook Spare Ribs and Rice: Mix marinated ribs with 1 tbsp (15ml) oil, then place in Instant Pot. Try to fill the whole Instant Pot bottom with a single layer of spare ribs. Then, layer 1½ cup (345g) Jasmine rice on the spare ribs. Add 1½ cup (375ml) cold water. If the rice is rinsed, drain well and use 1 1/4 cup (310ml) cold water instead. Ensure all the rice are submerged in liquid. Pressure cook at High Pressure for 13 minutes, then 10 minutes Natural Release.*Pro Tip: Ensure spare ribs are at the bottom, then rice on top.</step>
+    <step number="3">Season and Serve Instant Pot Spare Ribs and Rice: Fluff and gently mix the spare ribs and rice. Taste and season with more salt or soy sauce if necessary. Garnish with finely sliced green onion. Add Thai chili to spice it up! Serve immediately. :)</step>
+  </preparation>
+
+</recipe>

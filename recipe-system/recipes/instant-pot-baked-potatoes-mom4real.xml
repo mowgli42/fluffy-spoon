@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-baked-potatoes-mom4real">
+
+  <title>How to Cook Easy Instant Pot Baked Potatoes</title>
+
+  <description>
+    <summary>Simple method for fluffy baked potatoes in the Instant Pot.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>baked-potatoes</tag>
+      <tag>side-dish</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <cookTime>20-30 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.mom4real.com/how-to-cook-easy-instant-pot-baked-potatoes/">mom4real</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="up to 6">baking potatoes</ingredient>
+    <ingredient quantity="1" unit="cup">water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Start by cleaning up to 6 baking potatoes.</step>
+    <step number="2">Poke several holes in each potato.</step>
+    <step number="3">Place the steaming rack in the Instant Pot.</step>
+    <step number="4">Pour 1 cup of water into the Instant Pot.</step>
+    <step number="5">Place the potatoes in the Instant Pot.</step>
+    <step number="6">Place the lid on the Instant Pot and lock it in place. Be sure the pressure valve is sealed.</step>
+    <step number="7">Press the Manual button and set the timer to 20 minutes for medium potatoes and 30 minutes for large potatoes.</step>
+    <step number="8">Set the pressure valve to quick release, standing back because the steam is very hot.</step>
+    <step number="9">Remove the potatoes and serve immediately.</step>
+  </preparation>
+
+</recipe>

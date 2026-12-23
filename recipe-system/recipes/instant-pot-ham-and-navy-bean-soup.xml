@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-ham-and-navy-bean-soup">
+
+  <title>Navy Bean Soup</title>
+
+  <description>
+    <summary>Navy Bean Soup is a delicious blend of ham and navy beans cooked together until the ham is falling off the bone and the navy beans are perfectly tender.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>soup</tag>
+      <tag>navy-beans</tag>
+      <tag>ham</tag>
+      <tag>high-fiber</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>105 minutes</cookTime>
+    <totalTime>110 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.homemadeinterest.com/instant-pot-navy-bean-soup/">Homemade Interest</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1">Ham Bone with meat on it</ingredient>
+    <ingredient quantity="12" unit="ounces">Ham (cubed (optional see notes))</ingredient>
+    <ingredient quantity="16" unit="ounces">Dried Navy beans</ingredient>
+    <ingredient quantity="8" unit="cups">Water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">[Instant Pot Instructions] Place beans, ham bone, cubed ham (if using), and water in the Instant Pot. Note: Make sure that the water does not go past the max fill line. The amount of water used may vary based on the size of the Instant Pot and the size of the ham bone.</step>
+    <step number="2">Lock lid into place and turn the valve to SEALING.</step>
+    <step number="3">Set to HIGH pressure 90 minutes.</step>
+    <step number="4">When the timer goes off press cancel and do a natural release for 15 minutes.</step>
+    <step number="5">Turn the valve to release the remaining pressure, remove lid, and remove the ham bone, pulling any excess meat off of the bone before disposing of it.</step>
+    <step number="6">Serve and enjoy!</step>
+  </preparation>
+
+</recipe>

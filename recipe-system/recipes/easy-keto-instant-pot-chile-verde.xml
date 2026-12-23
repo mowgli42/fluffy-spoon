@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="easy-keto-instant-pot-chile-verde">
+
+  <title>Easy Keto Instant Pot Chile Verde</title>
+
+  <description>
+    <summary>This Easy Keto Instant Pot Chile Verde is so simple to make with only a few ingredients and still has a wonderful slow-cooked flavor but in less than an hour in the Instant Pot. Low Carb, Keto, Paleo and Whole 30.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>chile-verde</tag>
+      <tag>pork</tag>
+      <tag>salsa-verde</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>40 minutes</cookTime>
+    <totalTime>55 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://beautyandthefoodie.com/easy-keto-instant-pot-chile-verde/">Beauty and the Foodie</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lbs">pork shoulder (cut into 6 pieces (or can use the pre-cut pork stew meat))</ingredient>
+    <ingredient quantity="1 ½" unit="tbsp">avocado oil (or olive oil)</ingredient>
+    <ingredient quantity="1" unit="tsp">sea salt</ingredient>
+    <ingredient quantity="½" unit="tsp">black pepper</ingredient>
+    <ingredient quantity="1 ½" unit="cup">salsa verde (I used Herdez brand (or can also use my homemade recipe))</ingredient>
+    <ingredient quantity="1" unit="cup">chicken broth</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Rub the pork pieces with salt and pepper. Select Saute and add the avocado oil to the inner pot of the Instant Pot.</step>
+    <step number="2">Once the Instant pot is hot, sear pork pieces on all sides until browned for about 3 to 4 minutes per side.</step>
+    <step number="3">In a large bowl combine salsa verde and chicken broth and stir. Pour the salsa with chicken broth over the pork in the Instant Pot.</step>
+    <step number="4">Close and lock the lid. Turn the pressure release handle to Sealing. Select Pressure Cook (Manual) on High Pressure and set the timer for 40 minutes using the + or - buttons.</step>
+    <step number="5">The Instant pot will take a while to start, then it will beep, and a countdown will begin.</step>
+    <step number="6">Once cooking time is complete, let the pressure Naturally Release for 10 minutes ( just let the pot sit for 10 minutes) and then Quick Release the remaining pressure (carefully use a wooden spoon to press the release handle to”Vent” while keeping your hands and face away from the steam).</step>
+    <step number="7">Once all pressure is released, remove the lid. Remove the pork from Instant Pot, place on a platter and shred the pork pieces with two forks (the meat should fall apart very easily).</step>
+    <step number="8">Add the shredded pork back to the sauce in the Instant Pot, stir to combine and serve.</step>
+  </preparation>
+
+</recipe>

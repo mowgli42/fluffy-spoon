@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-southern-black-eyed-peas">
+
+  <title>Instant Southern Pot Black Eyed Peas {Gluten-Free}</title>
+
+  <description>
+    <summary>This recipe for Instant Pot Southern Black Eyed Peas is a quick way to make flavorful black eyed peas with no soaking required! This recipe is naturally gluten-free and dairy-free.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>black-eyed-peas</tag>
+      <tag>beans</tag>
+      <tag>southern</tag>
+      <tag>high-fiber</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>10</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>40 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://thehelpfulgf.com/instant-pot-southern-black-eyed-peas-gluten-free/">The Helpful GF</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="lb">dried black eyed peas</ingredient>
+    <ingredient quantity="4" unit="slices">bacon (diced)</ingredient>
+    <ingredient quantity="1">onion (diced)</ingredient>
+    <ingredient quantity="6">garlic cloves (minced)</ingredient>
+    <ingredient quantity="1/4" unit="tsp">crushed red pepper flakes</ingredient>
+    <ingredient quantity="1">Ham Hock</ingredient>
+    <ingredient quantity="1" unit="tsp">dried thyme</ingredient>
+    <ingredient quantity="1/4" unit="tsp">pepper</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+    <ingredient quantity="8" unit="cups">chicken stock</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Rinse the beans under cool water and remove any stones.</step>
+    <step number="2">Put your Instant-Pot on the sauté setting to render bacon until it begins to get crispy and sweat onions until translucent.</step>
+    <step number="3">Add garlic and red pepper flakes and sauté for an additional minute. Press Cancel to stop sauté.</step>
+    <step number="4">Add remaining ingredients to the Instant-Pot. Place the lid on the Instant-Pot and lock into place. Cook on high pressure mode for 15 minutes.</step>
+    <step number="5">When the timer goes off, allow it to naturally release pressure for 10-15 minutes. (Vent any remaining steam by moving the vent to “Venting”, be sure to cover your hand with a towel or hot pad to avoid being burned by the steam)</step>
+    <step number="6">Carefully remove the lid; remove ham hock and bay leaves. If desired, remove meat from the bones; chop and return to beans.</step>
+    <step number="7">Stir beans to fluff them up; season to taste with salt and pepper to taste.</step>
+  </preparation>
+
+</recipe>
