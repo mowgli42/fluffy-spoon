@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-dill-pickle-shredded-chicken">
+
+  <title>Chicken Dicken (Instant Pot Dill Pickle Chicken)</title>
+
+  <description>
+    <summary>Two-ingredient shredded chicken cooked in dill pickle juice in the Instant Pot, great for salads and sandwiches.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>chicken</tag>
+      <tag>dill-pickle</tag>
+      <tag>meal-prep</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <cookTime>15 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.danimadekitchen.com/blog/2019/8/5/chickendicken">Dani Made</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="4">boneless chicken breasts</ingredient>
+    <ingredient quantity="1" unit="cup">dill pickle juice</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place the chicken breasts at the bottom of the Instant Pot.</step>
+    <step number="2">Pour the pickle juice over the chicken.</step>
+    <step number="3">Place the lid on the Instant Pot, lock it into place, and make sure the valve is on SEALING.</step>
+    <step number="4">Cook on high pressure for 15 minutes, then natural release for 5 minutes before quick releasing. Leave the chicken in all the juice created from cooking.</step>
+    <step number="5">Turn off the Instant Pot. Use an electric hand mixer directly in the Instant Pot to shred the chicken in the juice from cooking.</step>
+    <step number="6">Transfer all the shredded chicken and juice to a large bowl for storing, or let it cool and store it in the fridge.</step>
+    <step number="7">Use the chicken hot or cold in salads or sandwiches.</step>
+  </preparation>
+
+</recipe>

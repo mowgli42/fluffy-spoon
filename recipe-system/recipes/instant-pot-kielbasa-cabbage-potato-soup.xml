@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-kielbasa-cabbage-potato-soup">
+
+  <title>Instant Pot Kielbasa Cabbage Potato Soup</title>
+
+  <description>
+    <summary>This simple and rustic Instant Pot Kielbasa Cabbage Potato Soup has rich broth and chunky vegetables, which pair well with the smoky kielbasa.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>soup</tag>
+      <tag>kielbasa</tag>
+      <tag>cabbage</tag>
+      <tag>potatoes</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>14 minutes</cookTime>
+    <totalTime>57 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.simplyhappyfoodie.com/instant-pot-kielbasa-cabbage-potato-soup/">Simply Happy Foodie</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1 ¼" unit="lb">Smoked Kielbasa (cut in 1” pieces)</ingredient>
+    <ingredient quantity="1" unit="Tablespoon">Olive Oil</ingredient>
+    <ingredient quantity="1">Onion (chopped)</ingredient>
+    <ingredient quantity="4" unit="cloves">Garlic (pressed or minced)</ingredient>
+    <ingredient quantity="2">Carrots (chopped in ½” rounds)</ingredient>
+    <ingredient quantity="1½" unit="cups">Celery (chopped in ½” pieces)</ingredient>
+    <ingredient quantity="6" unit="cups">Chicken Broth (low sodium)</ingredient>
+    <ingredient quantity="1">large Bay Leaf</ingredient>
+    <ingredient quantity="¼" unit="teaspoon">Italian Seasoning</ingredient>
+    <ingredient quantity="½" unit="teaspoon">Thyme</ingredient>
+    <ingredient quantity="1" unit="teaspoon">Kosher Salt (or 1/2 tsp table salt)</ingredient>
+    <ingredient quantity="½" unit="teaspoon">Pepper</ingredient>
+    <ingredient quantity="1" unit="lb">Red Potatoes (cut in 2 1/2” pieces)</ingredient>
+    <ingredient quantity="1">small head Green Cabbage (about 1½ lbs, cut in 2-3” pieces)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Turn on the Sauté function. When display reads “Hot” add the kielbasa. Cook until lightly browned, stirring frequently. Remove from pot and set aside. Discard the fat.</step>
+    <step number="2">Add the olive oil and the onion. Stir well, scraping the bottom of the pan to get the browned bits up. If they are stubborn, just add a couple small splashes of the broth to loosen them up.</step>
+    <step number="3">Add the garlic, carrots, and celery. Cook for about 30 seconds, Stirring well.</step>
+    <step number="4">Add in the broth, bay leaf, Italian seasoning, thyme, salt, and pepper. Stir.</step>
+    <step number="5">Add the kielbasa back in.</step>
+    <step number="6">Add potatoes and cabbage. Stir to combine.</step>
+    <step number="7">Place the lid on the pot and set the Steam Release knob to Sealing (not on Ultra).</step>
+    <step number="8">Cancel the Sauté function.</step>
+    <step number="9">Press the Manual (or Pressure Cook) Button, or dial on Ultra. Set time to 4 minutes using the +/- buttons, or dial. High Pressure. It will take several minutes for the pressure to build.</step>
+    <step number="10">When cook cycle ends, let pot naturally release pressure for 15 minutes. Then manually release the remaining pressure by turning the knob to Venting (or push the button on the Ultra). You may want to do this in bursts at first to make sure no soup spews out with the steam!</step>
+    <step number="11">When the pin in the lid drops. Open and slowly stir the soup. Taste and adjust salt, if needed.</step>
+    <step number="12">Serve with some crusty bread.</step>
+  </preparation>
+
+</recipe>

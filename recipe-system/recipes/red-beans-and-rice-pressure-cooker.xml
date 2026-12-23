@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="red-beans-and-rice-pressure-cooker">
+
+  <title>Red Beans and Rice Pressure Cooker Recipe</title>
+
+  <description>
+    <summary>Make this classic Lousiana dish in a fraction of the time by using a pressure cooker like an Instant Pot. Kidney beans, ham, sausage, onions, pepper and celery make this great dish served on rice.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>red-beans-and-rice</tag>
+      <tag>beans</tag>
+      <tag>southern</tag>
+      <tag>high-fiber</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>120 minutes</cookTime>
+    <totalTime>135 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.theblackpeppercorn.com/2013/11/red-beans-and-rice-pressure-cooker-recipe/">The Black Peppercorn</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tbsp">oil</ingredient>
+    <ingredient quantity="1">onion (diced)</ingredient>
+    <ingredient quantity="1">pepper (diced)</ingredient>
+    <ingredient quantity="2-3">celery stalks (chopped)</ingredient>
+    <ingredient quantity="3">garlic cloves (minced)</ingredient>
+    <ingredient quantity="1 1/2" unit="pounds">ham (smoked sausage, tasso, cut into cubes)</ingredient>
+    <ingredient quantity="1" unit="pound">dry red kidney beans</ingredient>
+    <ingredient quantity="5 1/2" unit="cups">water</ingredient>
+    <ingredient quantity="1" unit="tsp">salt</ingredient>
+    <ingredient quantity="1/2" unit="tsp">black pepper</ingredient>
+    <ingredient quantity="1/4" unit="tsp">white pepper</ingredient>
+    <ingredient quantity="1/4" unit="tsp">cayenne pepper (or more if you want it spicier)</ingredient>
+    <ingredient quantity="1/2" unit="tsp">dried thyme</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat oil on medium high and add onion, pepper and celery. Cook until they start to get tender, about 5 minutes.</step>
+    <step number="2">Add garlic and chopped meat and cook for another 3-4 minutes, stirring often.</step>
+    <step number="3">Rinse the kidney beans and drain.</step>
+    <step number="4">Add all the ingredients (except the rice) to the pressure cooker. Close the lid and the vent.</step>
+    <step number="5">Set the pressure cooker to high and select 60 minutes cooking time.</step>
+    <step number="6">After the 50 minutes, let the pressure cooker release the pressure naturally. It should take 10-15 minutes.</step>
+    <step number="7">Remove the lid and use a wooden spoon or potato masher to mash about 1/3-1/2 of the beans.</step>
+    <step number="8">Stir thoroughly and the mashed beans should thicken the broth into a nice creamy gravy.</step>
+    <step number="9">Serve with rice.</step>
+  </preparation>
+
+</recipe>

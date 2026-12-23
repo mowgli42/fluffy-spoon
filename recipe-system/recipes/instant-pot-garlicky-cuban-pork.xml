@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-garlicky-cuban-pork">
+
+  <title>Instant Pot Garlicky Cuban Pork</title>
+
+  <description>
+    <summary>This Instant Pot Cuban Pork Recipe features tender shredded pork marinated in a garlic, cumin, and citrus marinade, then cooked to perfection in the Instant Pot.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>pork</tag>
+      <tag>cuban</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>10</servings>
+    <prepTime>20 minutes</prepTime>
+    <cookTime>80 minutes</cookTime>
+    <totalTime>160 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.skinnytaste.com/instant-pot-garlicky-cuban-pork/">Skinnytaste</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="3" unit="lb">boneless pork shoulder blade roast (lean, all fat removed)</ingredient>
+    <ingredient quantity="6" unit="cloves">garlic</ingredient>
+    <ingredient>juice of 1 grapefruit (about 2/3 cup)</ingredient>
+    <ingredient>juice of 1 lime</ingredient>
+    <ingredient quantity="1/2" unit="tablespoon">fresh oregano</ingredient>
+    <ingredient quantity="1/2" unit="tablespoon">cumin</ingredient>
+    <ingredient quantity="1" unit="tablespoon">kosher salt</ingredient>
+    <ingredient quantity="1">bay leaf</ingredient>
+    <ingredient>lime wedges (for serving)</ingredient>
+    <ingredient>chopped cilantro (for serving)</ingredient>
+    <ingredient>hot sauce (for serving)</ingredient>
+    <ingredient>tortillas (optional for serving)</ingredient>
+    <ingredient>salsa (optional for serving)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">PRESSURE COOKER: Cut the pork in 4 pieces and place in a bowl.</step>
+    <step number="2">In a small blender or mini food processor, combine garlic, grapefruit juice, lime juice, oregano, cumin and salt and blend until smooth.</step>
+    <step number="3">Pour the marinade over the pork and let it sit room temperature 1 hour or refrigerated as long as overnight.</step>
+    <step number="4">Transfer to the pressure cooker, add the bay leaf, cover and cook high pressure 80 minutes. Let the pressure release naturally.</step>
+    <step number="5">Remove pork and shred using two forks.</step>
+    <step number="6">Remove liquid from pressure cooker, reserving then place the pork back into pressure cooker. Add about 1 cup of the liquid (jus) back, adjust the salt as needed and keep warm until you're ready to eat.</step>
+  </preparation>
+
+</recipe>

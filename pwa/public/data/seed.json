@@ -3905,6 +3905,95 @@
       "image": null
     },
     {
+      "id": "easy-keto-instant-pot-chile-verde",
+      "title": "Easy Keto Instant Pot Chile Verde",
+      "summary": "This Easy Keto Instant Pot Chile Verde is so simple to make with only a few ingredients and still has a wonderful slow-cooked flavor but in less than an hour in the Instant Pot. Low Carb, Keto, Paleo and Whole 30.",
+      "tags": [
+        "instant-pot",
+        "chile-verde",
+        "pork",
+        "salsa-verde"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "10 minutes",
+        "cookTime": "40 minutes",
+        "totalTime": "55 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Beauty and the Foodie",
+        "url": "https://beautyandthefoodie.com/easy-keto-instant-pot-chile-verde/"
+      },
+      "ingredients": [
+        {
+          "text": "pork shoulder (cut into 6 pieces (or can use the pre-cut pork stew meat))",
+          "quantity": "2",
+          "unit": "lbs"
+        },
+        {
+          "text": "avocado oil (or olive oil)",
+          "quantity": "1 \u00bd",
+          "unit": "tbsp"
+        },
+        {
+          "text": "sea salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "black pepper",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "salsa verde (I used Herdez brand (or can also use my homemade recipe))",
+          "quantity": "1 \u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "chicken broth",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Rub the pork pieces with salt and pepper. Select Saute and add the avocado oil to the inner pot of the Instant Pot."
+        },
+        {
+          "number": 2,
+          "text": "Once the Instant pot is hot, sear pork pieces on all sides until browned for about 3 to 4 minutes per side."
+        },
+        {
+          "number": 3,
+          "text": "In a large bowl combine salsa verde and chicken broth and stir. Pour the salsa with chicken broth over the pork in the Instant Pot."
+        },
+        {
+          "number": 4,
+          "text": "Close and lock the lid. Turn the pressure release handle to Sealing. Select Pressure Cook (Manual) on High Pressure and set the timer for 40 minutes using the + or - buttons."
+        },
+        {
+          "number": 5,
+          "text": "The Instant pot will take a while to start, then it will beep, and a countdown will begin."
+        },
+        {
+          "number": 6,
+          "text": "Once cooking time is complete, let the pressure Naturally Release for 10 minutes ( just let the pot sit for 10 minutes) and then Quick Release the remaining pressure (carefully use a wooden spoon to press the release handle to\u201dVent\u201d while keeping your hands and face away from the steam)."
+        },
+        {
+          "number": 7,
+          "text": "Once all pressure is released, remove the lid. Remove the pork from Instant Pot, place on a platter and shred the pork pieces with two forks (the meat should fall apart very easily)."
+        },
+        {
+          "number": 8,
+          "text": "Add the shredded pork back to the sauce in the Instant Pot, stir to combine and serve."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "egg-muffins-three-ways",
       "title": "Egg Muffins Three Ways",
       "summary": "Basic egg muffin base with three add-in variations (spinach/mushroom/brie, kale/red pepper/goat cheese, cauliflower/tomato/mozzarella). Choose one variation; step 2's \"cheese\" and step 3's \"vegetables\" refer to that choice. 4 servings, 5\u20136 muffins per serving. Per serving: 1 Leaner, 1 Healthy Fat, 3 Green, 1 Condiment. Total time 30 minutes.",
@@ -4775,6 +4864,149 @@
       "image": null
     },
     {
+      "id": "instant-pot-baked-potatoes-mom4real",
+      "title": "How to Cook Easy Instant Pot Baked Potatoes",
+      "summary": "Simple method for fluffy baked potatoes in the Instant Pot.",
+      "tags": [
+        "instant-pot",
+        "baked-potatoes",
+        "side-dish"
+      ],
+      "metadata": {
+        "servings": "",
+        "prepTime": "",
+        "cookTime": "20-30 minutes",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "mom4real",
+        "url": "https://www.mom4real.com/how-to-cook-easy-instant-pot-baked-potatoes/"
+      },
+      "ingredients": [
+        {
+          "text": "baking potatoes",
+          "quantity": "up to 6",
+          "unit": ""
+        },
+        {
+          "text": "water",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Start by cleaning up to 6 baking potatoes."
+        },
+        {
+          "number": 2,
+          "text": "Poke several holes in each potato."
+        },
+        {
+          "number": 3,
+          "text": "Place the steaming rack in the Instant Pot."
+        },
+        {
+          "number": 4,
+          "text": "Pour 1 cup of water into the Instant Pot."
+        },
+        {
+          "number": 5,
+          "text": "Place the potatoes in the Instant Pot."
+        },
+        {
+          "number": 6,
+          "text": "Place the lid on the Instant Pot and lock it in place. Be sure the pressure valve is sealed."
+        },
+        {
+          "number": 7,
+          "text": "Press the Manual button and set the timer to 20 minutes for medium potatoes and 30 minutes for large potatoes."
+        },
+        {
+          "number": 8,
+          "text": "Set the pressure valve to quick release, standing back because the steam is very hot."
+        },
+        {
+          "number": 9,
+          "text": "Remove the potatoes and serve immediately."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-baked-potatoes",
+      "title": "Instant Pot Baked Potatoes",
+      "summary": "A foolproof recipe for easy Instant Pot Baked Potatoes. Learn how to cook perfect baked potatoes in your Instant Pot pressure cooker, plus how to make baked potatoes with crispy skins. Serve them as a side dish or load your baked potato up with toppings to make it a meal.",
+      "tags": [
+        "instant-pot",
+        "baked-potatoes",
+        "side-dish"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "5 minutes",
+        "cookTime": "20 minutes",
+        "totalTime": "43 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Kristine's Kitchen Blog",
+        "url": "https://kristineskitchenblog.com/instant-pot-baked-potatoes/"
+      },
+      "ingredients": [
+        {
+          "text": "russet potatoes (scrubbed)",
+          "quantity": "4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Pour 1 cup cold water into the bottom of the Instant Pot inner pot. Place the metal trivet in the pot."
+        },
+        {
+          "number": 2,
+          "text": "Prick the potatoes in a few spots with a fork."
+        },
+        {
+          "number": 3,
+          "text": "Place the potatoes on top of the trivet in the Instant Pot. It is ok if they are stacked on top of each other."
+        },
+        {
+          "number": 4,
+          "text": "Close the lid and move the steam release valve to the sealing position."
+        },
+        {
+          "number": 5,
+          "text": "Pressure cook on high pressure according to the size of the potatoes: 12 minutes for small potatoes (2 \u2013 2 1/4 inches wide), 16 minutes for medium potatoes (2 1/2 inches wide), 20 minutes for large potatoes (3 inches wide). The Instant Pot will take about 8-12 minutes to reach pressure and then the cook time will begin counting down."
+        },
+        {
+          "number": 6,
+          "text": "When the cook time ends, let the pressure release naturally for 10 minutes by leaving the Instant Pot alone. Then quick release any remaining pressure by carefully moving the steam release valve to the venting position using the handle of a long spoon."
+        },
+        {
+          "number": 7,
+          "text": "When the float valve drops down, open the Instant Pot lid."
+        },
+        {
+          "number": 8,
+          "text": "[To Get Crispy Skins (Optional)] Place the baked potatoes on baking sheet (line with foil if desired, but not parchment since you cannot place parchment paper under the broiler)."
+        },
+        {
+          "number": 9,
+          "text": "Rub/brush the potatoes with olive oil and sprinkle with Kosher salt."
+        },
+        {
+          "number": 10,
+          "text": "Place under the broiler in the oven for 3-7 minutes, until skins begin to get golden and crisp. Watch the potatoes closely so they don't burn."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "instant-pot-bbq-pulled-pork-greek-yogurt-slaw",
       "title": "Instant Pot BBQ Pulled Pork with Greek Yogurt Slaw",
       "summary": "Diet root beer\u2013braised pork tenderloin with Greek yogurt slaw and sugar-free BBQ sauce. Serves 4. Per serving: 1 Fueling (optional), 1 Lean, 3 Green, 3 Condiments. Total time 75 minutes. \"Pinch stevia\" as printed (no numeric amount).",
@@ -4882,6 +5114,246 @@
         {
           "number": 5,
           "text": "Optional: Bake Buttermilk Cheddar Herb Biscuits according to package directions. Serve pulled pork and slaw atop biscuits or serve without biscuit."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-carnitas-buns-in-my-oven",
+      "title": "Pressure Cooker Carnitas",
+      "summary": "Pressure cooker carnitas are ready in less than half the time it takes for the traditional stove top version!",
+      "tags": [
+        "instant-pot",
+        "carnitas",
+        "pork",
+        "mexican"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "5 minutes",
+        "cookTime": "45 minutes",
+        "totalTime": "50 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Buns In My Oven",
+        "url": "http://www.bunsinmyoven.com/2016/12/27/instant-pot-carnitas/"
+      },
+      "ingredients": [
+        {
+          "text": "boneless pork shoulder roast",
+          "quantity": "2 1/2",
+          "unit": "pounds"
+        },
+        {
+          "text": "brown sugar",
+          "quantity": "2",
+          "unit": "tablespoons"
+        },
+        {
+          "text": "ground cumin",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "onion powder",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "garlic powder",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "salt (divided)",
+          "quantity": "2",
+          "unit": "teaspoons"
+        },
+        {
+          "text": "orange juice",
+          "quantity": "1 1/2",
+          "unit": "cups"
+        },
+        {
+          "text": "lime",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "chopped cilantro",
+          "quantity": "2",
+          "unit": "tablespoons"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Cut the pork shoulder into 2 inch cubes and place in the pot of an electric pressure cooker."
+        },
+        {
+          "number": 2,
+          "text": "Sprinkle with the brown sugar, cumin, onion powder, garlic powder, and 1 teaspoon of salt. Stir to coat the meat."
+        },
+        {
+          "number": 3,
+          "text": "Pour in the orange juice."
+        },
+        {
+          "number": 4,
+          "text": "Place the lid on the pressure cook and set vent to sealing."
+        },
+        {
+          "number": 5,
+          "text": "Cook on high pressure for 27 minutes. Let pressure release naturally, about 15 minutes."
+        },
+        {
+          "number": 6,
+          "text": "Remove the pork from the liquid and shred with two forks."
+        },
+        {
+          "number": 7,
+          "text": "Place meat on a metal cookie sheet and squeeze lime juice over the top of the meat. Sprinkle with the remaining salt. Taste and add additional salt, if needed."
+        },
+        {
+          "number": 8,
+          "text": "Place under the broiler until meat is crisp on the edges, about 5 minutes, stirring occasionally."
+        },
+        {
+          "number": 9,
+          "text": "Sprinkle meat with cilantro and serve as a filling for tacos, in a burrito, or over rice."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-carnitas-little-sunny-kitchen",
+      "title": "Instant Pot Carnitas Recipe",
+      "summary": "Instant Pot Carnitas are an easy Mexican dish that is full of flavor. With only 5 minutes of prep and a few ingredients, these easy carnitas will become a new favorite.",
+      "tags": [
+        "instant-pot",
+        "carnitas",
+        "pork",
+        "mexican"
+      ],
+      "metadata": {
+        "servings": "10",
+        "prepTime": "5 minutes",
+        "cookTime": "100 minutes",
+        "totalTime": "105 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Little Sunny Kitchen",
+        "url": "https://littlesunnykitchen.com/instant-pot-carnitas/"
+      },
+      "ingredients": [
+        {
+          "text": "oil (olive or vegetable)",
+          "quantity": "1",
+          "unit": "Tablespoon"
+        },
+        {
+          "text": "ground cumin",
+          "quantity": "2",
+          "unit": "teaspoons"
+        },
+        {
+          "text": "dried oregano (Mexican or Italian)",
+          "quantity": "2",
+          "unit": "teaspoons"
+        },
+        {
+          "text": "salt",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "ground black pepper",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "pork shoulder ((also known as pork butt), boneless and skinless, washed and patted dry)",
+          "quantity": "3.5 - 4",
+          "unit": "pound"
+        },
+        {
+          "text": "medium yellow onion (chopped)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "garlic (minced)",
+          "quantity": "5",
+          "unit": "cloves"
+        },
+        {
+          "text": "jalape\u00f1os (minced)",
+          "quantity": "2 - 3",
+          "unit": ""
+        },
+        {
+          "text": "bay leaves",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "lime (juiced)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "orange (juiced)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "14.6-ounce can Mexican beer",
+          "quantity": "1",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "In a small bowl, combine the oil and dry spices to make an herb rub and completely cover the pork shoulder with the herb rub."
+        },
+        {
+          "number": 2,
+          "text": "Place the metal trivet in the bottom of the instant pot and set the meat on the trivet."
+        },
+        {
+          "number": 3,
+          "text": "Add the onion, garlic, jalapenos and bay leaves. Then add the lime juice, orange juice and the beer."
+        },
+        {
+          "number": 4,
+          "text": "Secure the lid and set the vent to SEALING. Select the PRESSURE COOK/MANUAL setting and set the cooking time for 85 minutes at high pressure. The Instant Pot will take around 10-15 minutes to come to pressure and start cooking. When the cooking program ends, allow the steam to release naturally for 15 minutes then do a quick release."
+        },
+        {
+          "number": 5,
+          "text": "Remove the meat and place on a cutting board or baking sheet and using two forks, shred the meat."
+        },
+        {
+          "number": 6,
+          "text": "Strain the juice and reserve a cup. You can also skim off the fat and discard it (optional but recommended)"
+        },
+        {
+          "number": 7,
+          "text": "[To crisp:] To crisp your carnitas under the broiler, turn on oven broiler to 500\u00b0F (260\u00b0C) and spread the meat on a baking sheet and spoon some juice over the meat."
+        },
+        {
+          "number": 8,
+          "text": "Place under the broiler for 5 minutes, then toss the meat and place back under the broiler for an additional 3 to 5 minutes until meat is crispy on top."
+        },
+        {
+          "number": 9,
+          "text": "To crisp your carnitas on the stove top, place 1 tablespoon of olive oil in a hot skillet. Working in batches, add the meat, spoon some juice over the meat, and cook for 5-7 minutes until the edges start to brown."
+        },
+        {
+          "number": 10,
+          "text": "Before serving drizzle with more juices, and stuff over nachos or stuffed in tacos with onion and cilantro."
         }
       ],
       "image": null
@@ -5224,6 +5696,87 @@
       "image": null
     },
     {
+      "id": "instant-pot-chicken-teriyaki",
+      "title": "Instant Pot Chicken Teriyaki",
+      "summary": "This Instant Pot chicken teriyaki is amazing! So easy to make and a true crowd pleaser! This one is going on your regular menu rotation for sure!",
+      "tags": [
+        "instant-pot",
+        "chicken",
+        "teriyaki",
+        "asian"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "30 minutes",
+        "totalTime": "30 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Melanie Cooks",
+        "url": "https://www.melaniecooks.com/instant-pot-chicken-teriyaki/17842/"
+      },
+      "ingredients": [
+        {
+          "text": "chicken breasts or thighs",
+          "quantity": "1",
+          "unit": "lb"
+        },
+        {
+          "text": "water",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "text": "soy sauce",
+          "quantity": "1/3",
+          "unit": "cup"
+        },
+        {
+          "text": "brown sugar",
+          "quantity": "1/4",
+          "unit": "cup"
+        },
+        {
+          "text": "cornstarch",
+          "quantity": "2",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Put water and chicken in the Instant Pot (you can use the trivet or put chicken directly in a water). Close the lid and turn the valve to a Sealing position. Press the \"Pressure Cook\" or \"Manual\" button and set the time for 8 minutes for chicken breasts (or 13 minutes for chicken thighs)."
+        },
+        {
+          "number": 2,
+          "text": "When it's done cooking, let the pressure release naturally (NR) for 5 minutes, then quick release (QR) the remaining steam."
+        },
+        {
+          "number": 3,
+          "text": "Take the chicken out of the pot and chop into pieces. Pour the water out of the pot, then put the inner pot back into the Instant Pot."
+        },
+        {
+          "number": 4,
+          "text": "Press the Saute button on the Instant Pot and leave the pot uncovered."
+        },
+        {
+          "number": 5,
+          "text": "In a cup, mix the oil, soy sauce, brown sugar and cornstarch."
+        },
+        {
+          "number": 6,
+          "text": "Add cooked chicken and the soy sauce mixture to the Instant Pot. Cook on a Saute setting, stirring every 30 seconds, until the sauce thickens (about 4 minutes)."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "instant-pot-chicken-tikka-masala",
       "title": "Instant Pot Chicken Tikka Masala",
       "summary": "Instant Pot chicken tikka masala over riced cauliflower. 4 servings. Per serving: 1 Leaner, 1 Healthy Fat, 3 Green, 3 Condiments. Total time 30 minutes.",
@@ -5338,6 +5891,745 @@
       "image": null
     },
     {
+      "id": "instant-pot-cranberry-sauce",
+      "title": "Crockpot Express Cranberry Sauce",
+      "summary": "The perfect combination of tart and sweet, Crockpot Express Cranberry Sauce is an easy side dish for Thanksgiving or Christmas that's ready in minutes.",
+      "tags": [
+        "instant-pot",
+        "cranberry-sauce",
+        "side-dish",
+        "holiday"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "5 minutes",
+        "cookTime": "3 minutes",
+        "totalTime": "8 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Simple and Seasonal",
+        "url": "https://simpleandseasonal.com/crockpot-express-cranberry-sauce/"
+      },
+      "ingredients": [
+        {
+          "text": "(12 oz) fresh cranberries",
+          "quantity": "1",
+          "unit": "bag"
+        },
+        {
+          "text": "orange juice (juice from one large orange)",
+          "quantity": "1/3",
+          "unit": "cup"
+        },
+        {
+          "text": "orange zest",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "cinnamon",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "nutmeg",
+          "quantity": "1/8",
+          "unit": "tsp"
+        },
+        {
+          "text": "sugar",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Add the cranberries, freshly squeezed orange juice, zest and spices to the inner pot. Stir to combine."
+        },
+        {
+          "number": 2,
+          "text": "Pour the sugar over the top of the berries. DO NOT STIR."
+        },
+        {
+          "number": 3,
+          "text": "Close and lock the lid, turning the steam release valve to closed. Press Steam and adjust time down to 3 minutes. (high pressure) Press Start/Stop."
+        },
+        {
+          "number": 4,
+          "text": "When cooking cycle is ended, allow 5 minutes of natural pressure release. Do not do a quick release right away, as the berries get foamy while cooking. After 5 minutes, carefully release the pressure in intermittent bursts to avoid a mess."
+        },
+        {
+          "number": 5,
+          "text": "Open the lid, stir and mash any large berries gently with a spatula. Taste to check for your preferred sweetness. If it's not sweet enough for you, stir in more sugar 1 tbsp at a time, tasting as you go. Remove to cool and store in the refrigerator until ready to serve. Garnish with fresh orange zest."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-dill-pickle-shredded-chicken",
+      "title": "Chicken Dicken (Instant Pot Dill Pickle Chicken)",
+      "summary": "Two-ingredient shredded chicken cooked in dill pickle juice in the Instant Pot, great for salads and sandwiches.",
+      "tags": [
+        "instant-pot",
+        "chicken",
+        "dill-pickle",
+        "meal-prep"
+      ],
+      "metadata": {
+        "servings": "",
+        "prepTime": "",
+        "cookTime": "15 minutes",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Dani Made",
+        "url": "https://www.danimadekitchen.com/blog/2019/8/5/chickendicken"
+      },
+      "ingredients": [
+        {
+          "text": "boneless chicken breasts",
+          "quantity": "4",
+          "unit": ""
+        },
+        {
+          "text": "dill pickle juice",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Place the chicken breasts at the bottom of the Instant Pot."
+        },
+        {
+          "number": 2,
+          "text": "Pour the pickle juice over the chicken."
+        },
+        {
+          "number": 3,
+          "text": "Place the lid on the Instant Pot, lock it into place, and make sure the valve is on SEALING."
+        },
+        {
+          "number": 4,
+          "text": "Cook on high pressure for 15 minutes, then natural release for 5 minutes before quick releasing. Leave the chicken in all the juice created from cooking."
+        },
+        {
+          "number": 5,
+          "text": "Turn off the Instant Pot. Use an electric hand mixer directly in the Instant Pot to shred the chicken in the juice from cooking."
+        },
+        {
+          "number": 6,
+          "text": "Transfer all the shredded chicken and juice to a large bowl for storing, or let it cool and store it in the fridge."
+        },
+        {
+          "number": 7,
+          "text": "Use the chicken hot or cold in salads or sandwiches."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-garlicky-cuban-pork",
+      "title": "Instant Pot Garlicky Cuban Pork",
+      "summary": "This Instant Pot Cuban Pork Recipe features tender shredded pork marinated in a garlic, cumin, and citrus marinade, then cooked to perfection in the Instant Pot.",
+      "tags": [
+        "instant-pot",
+        "pork",
+        "cuban"
+      ],
+      "metadata": {
+        "servings": "10",
+        "prepTime": "20 minutes",
+        "cookTime": "80 minutes",
+        "totalTime": "160 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Skinnytaste",
+        "url": "https://www.skinnytaste.com/instant-pot-garlicky-cuban-pork/"
+      },
+      "ingredients": [
+        {
+          "text": "boneless pork shoulder blade roast (lean, all fat removed)",
+          "quantity": "3",
+          "unit": "lb"
+        },
+        {
+          "text": "garlic",
+          "quantity": "6",
+          "unit": "cloves"
+        },
+        {
+          "text": "juice of 1 grapefruit (about 2/3 cup)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "juice of 1 lime",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "fresh oregano",
+          "quantity": "1/2",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "cumin",
+          "quantity": "1/2",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "kosher salt",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "bay leaf",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "lime wedges (for serving)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "chopped cilantro (for serving)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "hot sauce (for serving)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "tortillas (optional for serving)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "salsa (optional for serving)",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "PRESSURE COOKER: Cut the pork in 4 pieces and place in a bowl."
+        },
+        {
+          "number": 2,
+          "text": "In a small blender or mini food processor, combine garlic, grapefruit juice, lime juice, oregano, cumin and salt and blend until smooth."
+        },
+        {
+          "number": 3,
+          "text": "Pour the marinade over the pork and let it sit room temperature 1 hour or refrigerated as long as overnight."
+        },
+        {
+          "number": 4,
+          "text": "Transfer to the pressure cooker, add the bay leaf, cover and cook high pressure 80 minutes. Let the pressure release naturally."
+        },
+        {
+          "number": 5,
+          "text": "Remove pork and shred using two forks."
+        },
+        {
+          "number": 6,
+          "text": "Remove liquid from pressure cooker, reserving then place the pork back into pressure cooker. Add about 1 cup of the liquid (jus) back, adjust the salt as needed and keep warm until you're ready to eat."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-ham-and-navy-bean-soup",
+      "title": "Navy Bean Soup",
+      "summary": "Navy Bean Soup is a delicious blend of ham and navy beans cooked together until the ham is falling off the bone and the navy beans are perfectly tender.",
+      "tags": [
+        "instant-pot",
+        "soup",
+        "navy-beans",
+        "ham",
+        "high-fiber"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "5 minutes",
+        "cookTime": "105 minutes",
+        "totalTime": "110 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Homemade Interest",
+        "url": "https://www.homemadeinterest.com/instant-pot-navy-bean-soup/"
+      },
+      "ingredients": [
+        {
+          "text": "Ham Bone with meat on it",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "Ham (cubed (optional see notes))",
+          "quantity": "12",
+          "unit": "ounces"
+        },
+        {
+          "text": "Dried Navy beans",
+          "quantity": "16",
+          "unit": "ounces"
+        },
+        {
+          "text": "Water",
+          "quantity": "8",
+          "unit": "cups"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "[Instant Pot Instructions] Place beans, ham bone, cubed ham (if using), and water in the Instant Pot. Note: Make sure that the water does not go past the max fill line. The amount of water used may vary based on the size of the Instant Pot and the size of the ham bone."
+        },
+        {
+          "number": 2,
+          "text": "Lock lid into place and turn the valve to SEALING."
+        },
+        {
+          "number": 3,
+          "text": "Set to HIGH pressure 90 minutes."
+        },
+        {
+          "number": 4,
+          "text": "When the timer goes off press cancel and do a natural release for 15 minutes."
+        },
+        {
+          "number": 5,
+          "text": "Turn the valve to release the remaining pressure, remove lid, and remove the ham bone, pulling any excess meat off of the bone before disposing of it."
+        },
+        {
+          "number": 6,
+          "text": "Serve and enjoy!"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-kalua-pork",
+      "title": "Instant Pot Kalua Pork",
+      "summary": "Now you can make this tender and juicy Hawaiian Instant Pot Kalua Pork with cabbage at home, no imu (underground pit) required!",
+      "tags": [
+        "instant-pot",
+        "kalua-pork",
+        "pork",
+        "hawaiian",
+        "cabbage"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "10 minutes",
+        "cookTime": "90 minutes",
+        "totalTime": "100 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Cooking with Curls",
+        "url": "http://cookingwithcurls.com/2017/04/06/instant-pot-kalua-pork/"
+      },
+      "ingredients": [
+        {
+          "text": "pork butt (bone removed and cut into large chunks)",
+          "quantity": "5",
+          "unit": "pounds"
+        },
+        {
+          "text": "Red Alaea Hawaiian Sea Salt",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "smoked paprika (or substitute liquid smoke if preferred)",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "water",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "green cabbage (cut into wedges)",
+          "quantity": "1",
+          "unit": "head"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Remove the bone from pork butt/shoulder and cut pork into large chunks."
+        },
+        {
+          "number": 2,
+          "text": "Mix the Alaea sea salt and smoked paprika together in a small bowl."
+        },
+        {
+          "number": 3,
+          "text": "Sprinkle salt mixture over the pork and rub in to thoroughly coat."
+        },
+        {
+          "number": 4,
+          "text": "Place pork into the Instant Pot liner and add water."
+        },
+        {
+          "number": 5,
+          "text": "Secure the lid, select Manual and adjust time to 90 minutes. *it will take 15 to 20 minutes for the pressure cooker to build pressure and start cooking*"
+        },
+        {
+          "number": 6,
+          "text": "When Instant Pot beeps, push the cancel/keep warm button and allow pressure to release naturally."
+        },
+        {
+          "number": 7,
+          "text": "When the pressure is released move the pork to a bowl. Cover to keep warm."
+        },
+        {
+          "number": 8,
+          "text": "Add the cabbage wedges to the juices in the Instant Pot, stir to coat."
+        },
+        {
+          "number": 9,
+          "text": "Select Manual and adjust time to 3 minutes on high pressure."
+        },
+        {
+          "number": 10,
+          "text": "When the pot beeps, release the pressure manually."
+        },
+        {
+          "number": 11,
+          "text": "Add the cabbage to the pork and stir to combine."
+        },
+        {
+          "number": 12,
+          "text": "Serve on hamburger buns with rice and Hawaiian potato mac salad on the side."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-kielbasa-cabbage-potato-soup",
+      "title": "Instant Pot Kielbasa Cabbage Potato Soup",
+      "summary": "This simple and rustic Instant Pot Kielbasa Cabbage Potato Soup has rich broth and chunky vegetables, which pair well with the smoky kielbasa.",
+      "tags": [
+        "instant-pot",
+        "soup",
+        "kielbasa",
+        "cabbage",
+        "potatoes"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "15 minutes",
+        "cookTime": "14 minutes",
+        "totalTime": "57 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Simply Happy Foodie",
+        "url": "https://www.simplyhappyfoodie.com/instant-pot-kielbasa-cabbage-potato-soup/"
+      },
+      "ingredients": [
+        {
+          "text": "Smoked Kielbasa (cut in 1\u201d pieces)",
+          "quantity": "1 \u00bc",
+          "unit": "lb"
+        },
+        {
+          "text": "Olive Oil",
+          "quantity": "1",
+          "unit": "Tablespoon"
+        },
+        {
+          "text": "Onion (chopped)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "Garlic (pressed or minced)",
+          "quantity": "4",
+          "unit": "cloves"
+        },
+        {
+          "text": "Carrots (chopped in \u00bd\u201d rounds)",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "Celery (chopped in \u00bd\u201d pieces)",
+          "quantity": "1\u00bd",
+          "unit": "cups"
+        },
+        {
+          "text": "Chicken Broth (low sodium)",
+          "quantity": "6",
+          "unit": "cups"
+        },
+        {
+          "text": "large Bay Leaf",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "Italian Seasoning",
+          "quantity": "\u00bc",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "Thyme",
+          "quantity": "\u00bd",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "Kosher Salt (or 1/2 tsp table salt)",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "Pepper",
+          "quantity": "\u00bd",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "Red Potatoes (cut in 2 1/2\u201d pieces)",
+          "quantity": "1",
+          "unit": "lb"
+        },
+        {
+          "text": "small head Green Cabbage (about 1\u00bd lbs, cut in 2-3\u201d pieces)",
+          "quantity": "1",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Turn on the Saut\u00e9 function. When display reads \u201cHot\u201d add the kielbasa. Cook until lightly browned, stirring frequently. Remove from pot and set aside. Discard the fat."
+        },
+        {
+          "number": 2,
+          "text": "Add the olive oil and the onion. Stir well, scraping the bottom of the pan to get the browned bits up. If they are stubborn, just add a couple small splashes of the broth to loosen them up."
+        },
+        {
+          "number": 3,
+          "text": "Add the garlic, carrots, and celery. Cook for about 30 seconds, Stirring well."
+        },
+        {
+          "number": 4,
+          "text": "Add in the broth, bay leaf, Italian seasoning, thyme, salt, and pepper. Stir."
+        },
+        {
+          "number": 5,
+          "text": "Add the kielbasa back in."
+        },
+        {
+          "number": 6,
+          "text": "Add potatoes and cabbage. Stir to combine."
+        },
+        {
+          "number": 7,
+          "text": "Place the lid on the pot and set the Steam Release knob to Sealing (not on Ultra)."
+        },
+        {
+          "number": 8,
+          "text": "Cancel the Saut\u00e9 function."
+        },
+        {
+          "number": 9,
+          "text": "Press the Manual (or Pressure Cook) Button, or dial on Ultra. Set time to 4 minutes using the +/- buttons, or dial. High Pressure. It will take several minutes for the pressure to build."
+        },
+        {
+          "number": 10,
+          "text": "When cook cycle ends, let pot naturally release pressure for 15 minutes. Then manually release the remaining pressure by turning the knob to Venting (or push the button on the Ultra). You may want to do this in bursts at first to make sure no soup spews out with the steam!"
+        },
+        {
+          "number": 11,
+          "text": "When the pin in the lid drops. Open and slowly stir the soup. Taste and adjust salt, if needed."
+        },
+        {
+          "number": 12,
+          "text": "Serve with some crusty bread."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-maple-brown-sugar-spiral-ham",
+      "title": "Instant Pot Spiral Ham",
+      "summary": "A delicious sweet ham recipe for Easter or Christmas! This Instant Pot Spiral Ham is super easy to make and has unbelievable flavor",
+      "tags": [
+        "instant-pot",
+        "ham",
+        "pork",
+        "holiday"
+      ],
+      "metadata": {
+        "servings": "16",
+        "prepTime": "12 minutes",
+        "cookTime": "15 minutes",
+        "totalTime": "37 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Sugar Spice and Glitter",
+        "url": "https://sugarspiceandglitter.com/instant-pot-spiral-ham/"
+      },
+      "ingredients": [
+        {
+          "text": "Spiral ham",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "water, or as needed (or swap in apple juice or pineapple juice)",
+          "quantity": "1/2",
+          "unit": "cup"
+        },
+        {
+          "text": "maple syrup",
+          "quantity": "1/2",
+          "unit": "cup"
+        },
+        {
+          "text": "Brown sugar",
+          "quantity": "1/4",
+          "unit": "cup"
+        },
+        {
+          "text": "Dijon Mustard",
+          "quantity": "2",
+          "unit": "Tablespoons"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Place the maple syrup, brown sugar and dijon mustard in a saucepan over medium heat."
+        },
+        {
+          "number": 2,
+          "text": "Heat just until the brown sugar is melted and dissolved completely into the maple syrup. (You can alternatively microwave the glaze.)"
+        },
+        {
+          "number": 3,
+          "text": "Place the spiral ham in your instant pot and pour the glaze over the whole ham, being sure to get in all those slices."
+        },
+        {
+          "number": 4,
+          "text": "Secure the lid on your Instant Pot and cook on the meat/stew setting for 15 minutes, 20 if you like crisper ham."
+        },
+        {
+          "number": 5,
+          "text": "Natural release."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-orange-chicken",
+      "title": "Instant Pot Orange Chicken",
+      "summary": "Instant Pot Orange Chicken",
+      "tags": [
+        "instant-pot",
+        "chicken",
+        "orange",
+        "asian",
+        "paleo"
+      ],
+      "metadata": {
+        "servings": "",
+        "prepTime": "",
+        "cookTime": "",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Little Bits of Real Food",
+        "url": "https://littlebitsof.com/2017/09/instant-pot-orange-chicken/"
+      },
+      "ingredients": [
+        {
+          "text": "chicken breasts",
+          "quantity": "1.5",
+          "unit": "pounds"
+        },
+        {
+          "text": "orange juice",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "apple cider vinegar",
+          "quantity": "\u00bc",
+          "unit": "cup"
+        },
+        {
+          "text": "coconut aminos",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "garlic powder",
+          "quantity": "1/2",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "ground ginger",
+          "quantity": "\u00bd",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "+ 1 teaspoon arrowroot powder + 1 tablespoon cold water (combined)",
+          "quantity": "1",
+          "unit": "tablespoon"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Chop chicken into 1 inch cubes. (I also like to cut mine with kitchen shears)"
+        },
+        {
+          "number": 2,
+          "text": "Combine orange juice, apple cider vinegar, coconut aminos, garlic powder and ground ginger in your instant pot. Add chicken to the pot and stir to coat."
+        },
+        {
+          "number": 3,
+          "text": "Place the lid on and make sure it is in sealing mode on top."
+        },
+        {
+          "number": 4,
+          "text": "Press manual high pressure and set it to 6 minutes."
+        },
+        {
+          "number": 5,
+          "text": "Once the timer goes off, switch the top to venting and let it depressurize."
+        },
+        {
+          "number": 6,
+          "text": "Open the instant pot and use a slotted spoon to remove chicken and set aside."
+        },
+        {
+          "number": 7,
+          "text": "Turn the instant pot to saut\u00e9 and bring the liquid to a boil. Add in the arrowroot and water combination and whisk to combine and thicken. Once sauce has thickened, add chicken back in and toss to coat. Turn off instant pot and serve over cauliflower fried rice!"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "instant-pot-panera-mac-and-cheese",
       "title": "Instant Pot Panera Mac and Cheese",
       "summary": "Easy Instant Pot copycat of Panera's mac and cheese \u2014 creamy white cheddar and American cheese with a touch of Dijon, ready in under 20 minutes.",
@@ -5438,6 +6730,716 @@
         {
           "number": 5,
           "text": "Use Warm to melt cheese if needed. For less creamy, start with 1/2 cup milk. Serve."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-red-beans-and-rice-40-aprons",
+      "title": "Instant Pot Red Beans and Rice",
+      "summary": "Loaded with New Orleans flavor, this super easy red beans and rice recipe is made in the Instant Pot.",
+      "tags": [
+        "instant-pot",
+        "red-beans-and-rice",
+        "beans",
+        "cajun",
+        "high-fiber"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "5 minutes",
+        "cookTime": "70 minutes",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "40 Aprons",
+        "url": "https://40aprons.com/instant-pot-red-beans-and-rice/"
+      },
+      "ingredients": [
+        {
+          "text": "dry kidney beans",
+          "quantity": "1",
+          "unit": "pound"
+        },
+        {
+          "text": "neutral oil",
+          "quantity": "2",
+          "unit": "tablespoons"
+        },
+        {
+          "text": "andouille sausage (sliced)",
+          "quantity": "1",
+          "unit": "pound"
+        },
+        {
+          "text": "large onion (chopped)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "red bell pepper (chopped)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "garlic (minced)",
+          "quantity": "2",
+          "unit": "tablespoons"
+        },
+        {
+          "text": "celery (chopped)",
+          "quantity": "2",
+          "unit": "stalks"
+        },
+        {
+          "text": "chicken stock",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "bay leaves",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "cayenne pepper",
+          "quantity": "1/4",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "dried thyme",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "oregano",
+          "quantity": "1/2",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "black pepper",
+          "quantity": "1/2",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "dried parsley",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "Cajun seasoning",
+          "quantity": "2",
+          "unit": "teaspoons"
+        },
+        {
+          "text": "cooked white rice (from 2 cups dried)",
+          "quantity": "6",
+          "unit": "cups"
+        },
+        {
+          "text": "green onions (greens thinly sliced, for garnish)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "salt (to taste)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "hot sauce (to serve, optional)",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Heat oil in Instant Pot on Saut\u00e9 mode at normal heat. Add sausage and saut\u00e9, stirring occasionally, until both sides are browned. Remove with a slotted spoon and set the side."
+        },
+        {
+          "number": 2,
+          "text": "To oil remaining in Instant Pot from first step, add onion, bell pepper, celery, and garlic to that, saute until softened."
+        },
+        {
+          "number": 3,
+          "text": "Add rest of ingredients except rice and garnishes, and secure the lid. Cook Manual High Pressure for 45 minutes. Let naturally release for 20 minutes."
+        },
+        {
+          "number": 4,
+          "text": "Mash everything with a potato masher until at the desired texture. Add about 1/2-1 teaspoon of salt and stir. Beans should be soft and a little soupy. If you desire a thinner consistency, add an additional cup of water."
+        },
+        {
+          "number": 5,
+          "text": "Serve with a large scoop of rice. Garnish with the green onions. Serve with hot sauce, like Tabasco, if desired."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-smoked-turkey-sausage-white-bean-vegetable-soup",
+      "title": "Instant Pot White Bean Soup with Sausage and Vegetables",
+      "summary": "This Instant Pot soup recipe is easy, delicious and hassle-free. Made with smoked sausage, white beans, and vegetables with an herb-infused broth.",
+      "tags": [
+        "instant-pot",
+        "soup",
+        "white-beans",
+        "turkey-sausage",
+        "high-fiber"
+      ],
+      "metadata": {
+        "servings": "5",
+        "prepTime": "10 minutes",
+        "cookTime": "40 minutes",
+        "totalTime": "50 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Good in the Simple",
+        "url": "http://www.goodinthesimple.com/instant-pot-smoked-sausage-white-bean-vegetable-soup/"
+      },
+      "ingredients": [
+        {
+          "text": "bag dry navy beans (or other white beans of choice, soaked for several hours* (see notes))",
+          "quantity": "1",
+          "unit": "lb"
+        },
+        {
+          "text": "olive oil",
+          "quantity": "1-2",
+          "unit": "tbsp"
+        },
+        {
+          "text": "smoked turkey sausage (sliced into medallions)",
+          "quantity": "14",
+          "unit": "oz"
+        },
+        {
+          "text": "onion (diced)",
+          "quantity": "1/2",
+          "unit": ""
+        },
+        {
+          "text": "garlic (minced)",
+          "quantity": "2",
+          "unit": "cloves"
+        },
+        {
+          "text": "carrots (peeled and chopped)",
+          "quantity": "3",
+          "unit": ""
+        },
+        {
+          "text": "celery (chopped)",
+          "quantity": "2",
+          "unit": "stalks"
+        },
+        {
+          "text": "fresh thyme (chopped)",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "fresh rosemary (chopped)",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "vegetable broth",
+          "quantity": "7",
+          "unit": "cups"
+        },
+        {
+          "text": "fresh baby spinach",
+          "quantity": "3",
+          "unit": "cups"
+        },
+        {
+          "text": "salt (plus more to taste)",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "black pepper",
+          "quantity": "1/4",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Using the saute function, add olive oil and cook sausage until browned."
+        },
+        {
+          "number": 2,
+          "text": "Add onions and saute until translucent. Add garlic and saute for one minute. Turn saute off."
+        },
+        {
+          "number": 3,
+          "text": "Rinse the beans and add them to the pot, along with all remaining ingredients."
+        },
+        {
+          "number": 4,
+          "text": "Set to pressure cook (manual) on high for 20 minutes."
+        },
+        {
+          "number": 5,
+          "text": "When finished, quick release the steam valve."
+        },
+        {
+          "number": 6,
+          "text": "Open and season with additional salt and/or pepper to taste."
+        },
+        {
+          "number": 7,
+          "text": "To thicken the soup, use a wooden spoon to smash some of the beans against the side of the pot."
+        },
+        {
+          "number": 8,
+          "text": "Serve with warm, crusty bread."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-southern-black-eyed-peas",
+      "title": "Instant Southern Pot Black Eyed Peas {Gluten-Free}",
+      "summary": "This recipe for Instant Pot Southern Black Eyed Peas is a quick way to make flavorful black eyed peas with no soaking required! This recipe is naturally gluten-free and dairy-free.",
+      "tags": [
+        "instant-pot",
+        "black-eyed-peas",
+        "beans",
+        "southern",
+        "high-fiber"
+      ],
+      "metadata": {
+        "servings": "10",
+        "prepTime": "10 minutes",
+        "cookTime": "40 minutes",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "The Helpful GF",
+        "url": "https://thehelpfulgf.com/instant-pot-southern-black-eyed-peas-gluten-free/"
+      },
+      "ingredients": [
+        {
+          "text": "dried black eyed peas",
+          "quantity": "1",
+          "unit": "lb"
+        },
+        {
+          "text": "bacon (diced)",
+          "quantity": "4",
+          "unit": "slices"
+        },
+        {
+          "text": "onion (diced)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "garlic cloves (minced)",
+          "quantity": "6",
+          "unit": ""
+        },
+        {
+          "text": "crushed red pepper flakes",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "Ham Hock",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "dried thyme",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "pepper",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "bay leaves",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "chicken stock",
+          "quantity": "8",
+          "unit": "cups"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Rinse the beans under cool water and remove any stones."
+        },
+        {
+          "number": 2,
+          "text": "Put your Instant-Pot on the saut\u00e9 setting to render bacon until it begins to get crispy and sweat onions until translucent."
+        },
+        {
+          "number": 3,
+          "text": "Add garlic and red pepper flakes and saut\u00e9 for an additional minute. Press Cancel to stop saut\u00e9."
+        },
+        {
+          "number": 4,
+          "text": "Add remaining ingredients to the Instant-Pot. Place the lid on the Instant-Pot and lock into place. Cook on high pressure mode for 15 minutes."
+        },
+        {
+          "number": 5,
+          "text": "When the timer goes off, allow it to naturally release pressure for 10-15 minutes. (Vent any remaining steam by moving the vent to \u201cVenting\u201d, be sure to cover your hand with a towel or hot pad to avoid being burned by the steam)"
+        },
+        {
+          "number": 6,
+          "text": "Carefully remove the lid; remove ham hock and bay leaves. If desired, remove meat from the bones; chop and return to beans."
+        },
+        {
+          "number": 7,
+          "text": "Stir beans to fluff them up; season to taste with salt and pepper to taste."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-spare-ribs-and-rice",
+      "title": "Instant Pot Spare Ribs and Rice",
+      "summary": "Make Classic Chinese Comfort Food: Instant Pot Spare Ribs and Rice \u8c49\u6c41\u6392\u9aa8\u98ef. Deliciously tender spare ribs with super flavorful rice soaked with black bean sauce. Super Easy One Pot Meal your whole family will enjoy!",
+      "tags": [
+        "instant-pot",
+        "pork-ribs",
+        "rice",
+        "chinese",
+        "asian",
+        "black-bean-sauce"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "5 minutes",
+        "cookTime": "35 minutes",
+        "totalTime": "40 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Pressure Cook Recipes (Amy + Jacky)",
+        "url": "https://www.pressurecookrecipes.com/instant-pot-spare-ribs-and-rice/"
+      },
+      "ingredients": [
+        {
+          "text": "(454g) pork spare ribs (cut into pieces)",
+          "quantity": "1",
+          "unit": "pound"
+        },
+        {
+          "text": "(15ml) oil",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "(345g) Jasmine rice (rinsed)",
+          "quantity": "1\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "(375ml) cold water",
+          "quantity": "1\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "(22.5g) black bean sauce",
+          "quantity": "1.5",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "(15ml) regular soy sauce",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "(15ml) Shaoxing wine or water",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "(15g) ginger (grated)",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "(14g) garlic cloves (minced)",
+          "quantity": "3",
+          "unit": ""
+        },
+        {
+          "text": "(5ml) sesame oil",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "(4g) sugar",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "A pinch white pepper",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "(5ml) fish sauce (optional)",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "Green onions (finely sliced)",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "Thai chili (finely chopped (Optional))",
+          "quantity": "1",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Marinate Spare Ribs: In a mixing bowl, marinate spare ribs with Black Bean Marinade for at least 30 minutes and up to overnight in the fridge."
+        },
+        {
+          "number": 2,
+          "text": "Pressure Cook Spare Ribs and Rice: Mix marinated ribs with 1 tbsp (15ml) oil, then place in Instant Pot. Try to fill the whole Instant Pot bottom with a single layer of spare ribs. Then, layer 1\u00bd cup (345g) Jasmine rice on the spare ribs. Add 1\u00bd cup (375ml) cold water. If the rice is rinsed, drain well and use 1 1/4 cup (310ml) cold water instead. Ensure all the rice are submerged in liquid. Pressure cook at High Pressure for 13 minutes, then 10 minutes Natural Release.*Pro Tip: Ensure spare ribs are at the bottom, then rice on top."
+        },
+        {
+          "number": 3,
+          "text": "Season and Serve Instant Pot Spare Ribs and Rice: Fluff and gently mix the spare ribs and rice. Taste and season with more salt or soy sauce if necessary. Garnish with finely sliced green onion. Add Thai chili to spice it up! Serve immediately. :)"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-steamed-baby-potatoes",
+      "title": "Instant Pot Baby Potatoes",
+      "summary": "Making Instant Pot steamed potatoes will be your new favorite method to boil potatoes whether you're looking to serve them whole as a side dish or use them in a recipe. This method works great with small or medium-size Yukon gold potatoes or red potatoes.",
+      "tags": [
+        "instant-pot",
+        "potatoes",
+        "side-dish"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "5 minutes",
+        "cookTime": "10 minutes",
+        "totalTime": "35 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Whole Lotta Yum",
+        "url": "https://wholelottayum.com/instant-pot-steamed-potatoes/"
+      },
+      "ingredients": [
+        {
+          "text": "lb-5 lb small to medium baby potatoes (Yukon gold or red)",
+          "quantity": "2 1/2",
+          "unit": ""
+        },
+        {
+          "text": "water",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Wash the potatoes, scrub them clean if needed, and remove any potato eyes with a sharp knife or vegetable peeler."
+        },
+        {
+          "number": 2,
+          "text": "Add 1 cup of cold water to the pressure cooker. Insert a steamer basket or trivet to keep the potatoes above the water level while cooking."
+        },
+        {
+          "number": 3,
+          "text": "Add the potatoes to the steamer basket, any small to medium size variety of potatoes will work like Yukon Gold or red garnett. Between 1 lb up to 5 lb can be steamed at a time in a 6 qt pressure cooker."
+        },
+        {
+          "number": 4,
+          "text": "Secure the lid. Pressure cook small potatoes for 7 minutes (medium size potatoes on high for 10 minutes) and then do a natural release for 10 minutes before releasing the remaining pressure. Carefully remove the lid."
+        },
+        {
+          "number": 5,
+          "text": "Serve hot with butter, chives, salt, and pepper. Enjoy!"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-sweet-potatoes",
+      "title": "Instant Pot Sweet Potatoes",
+      "summary": "Instant Pot Sweet Potatoes are an easy side dish. Perfectly cooked sweet potatoes every time!",
+      "tags": [
+        "instant-pot",
+        "sweet-potatoes",
+        "side-dish"
+      ],
+      "metadata": {
+        "servings": "4",
+        "prepTime": "",
+        "cookTime": "20 minutes",
+        "totalTime": "20 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Homemade Interest",
+        "url": "https://www.homemadeinterest.com/instant-pot-sweet-potatoes/"
+      },
+      "ingredients": [
+        {
+          "text": "Sweet potatoes",
+          "quantity": "4",
+          "unit": ""
+        },
+        {
+          "text": "Water",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Add 1 cup of water to your Instant Pot."
+        },
+        {
+          "number": 2,
+          "text": "Wash sweet potatoes and place your steamer basket inside your Instant Pot. Place sweet potatoes in the steamer basket."
+        },
+        {
+          "number": 3,
+          "text": "Lock lid in place and turn the valve to SEALING. Set pressure to HIGH for 10 minutes."
+        },
+        {
+          "number": 4,
+          "text": "When timer goes off press CANCEL and do a natural release for 10 minutes before turning valve to VENTING to release remaining pressure."
+        },
+        {
+          "number": 5,
+          "text": "Serve with a pat of butter and a little cinnamon."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "instant-pot-turkey-breast",
+      "title": "Instant Pot Turkey Breast Recipe",
+      "summary": "Juicy turkey breast cooked in the pressure cooker in just 35 minutes! The best way to save time preparing Thanksgiving dinner.",
+      "tags": [
+        "instant-pot",
+        "turkey",
+        "holiday"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "10 minutes",
+        "cookTime": "35 minutes",
+        "totalTime": "45 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Crunchy Creamy Sweet",
+        "url": "http://www.crunchycreamysweet.com/2017/11/04/instant-pot-turkey-breast-recipe/"
+      },
+      "ingredients": [
+        {
+          "text": "bone-in skin-on turkey breast",
+          "quantity": "7",
+          "unit": "lb"
+        },
+        {
+          "text": "olive oil",
+          "quantity": "3",
+          "unit": "Tablespoons"
+        },
+        {
+          "text": "paprika",
+          "quantity": "\u00be",
+          "unit": "tsp"
+        },
+        {
+          "text": "chopped poultry fresh herb mix (rosemary, sage and thyme)",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "text": "salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "ground black pepper",
+          "quantity": "\u00bd",
+          "unit": "tsp"
+        },
+        {
+          "text": "chicken broth",
+          "quantity": "2",
+          "unit": "cups"
+        },
+        {
+          "text": "medium onion chopped into large slices",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "garlic cloves",
+          "quantity": "4",
+          "unit": ""
+        },
+        {
+          "text": "celery stalks",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Add chicken broth to Instant Pot insert. Place trivet inside. Arrange onions, garlic and celery."
+        },
+        {
+          "number": 2,
+          "text": "In a small bowl or measuring cup, mix oil, paprika, herb mix, salt and pepper."
+        },
+        {
+          "number": 3,
+          "text": "Wash the turkey breast, remove gravy pocket. Wash and pat dry. Brush turkey breast with olive oil mixture. Place in the trivet, breast side up."
+        },
+        {
+          "number": 4,
+          "text": "Place lid on Instant Pot. Set valve the sealing. Press \"manual\", set timer to 35 minutes High Pressure."
+        },
+        {
+          "number": 5,
+          "text": "When the IP beeps, press \"cancel/off\" and let the pressure release naturally. It will keep the turkey juicy."
+        },
+        {
+          "number": 6,
+          "text": "When pressure is released, open lid carefully, away from your face."
+        },
+        {
+          "number": 7,
+          "text": "Using large fork, remove turkey from pressure cooker. Set on a cutting board, serving platter or if desired on a baking pan, to crisp up the skin in the oven. To do so: place cooked turkey breast in the oven under broiler set to 440 \u2109. Broil until skin is golden and crispy, watching the turkey the whole time. You may have to rotate the pan during broiling."
+        },
+        {
+          "number": 8,
+          "text": "To make the gravy, drain the pan drippings through a sieve to catch the onions and garlic. You can also press them through it to get all the flavor into the gravy. Measure out two cups of the liquid and place back in the Instant Pot insert. Add a mixture of 2 tablespoons or cornstarch with 1/4 cup of cold water and whisk well. Saute until thickens."
         }
       ],
       "image": null
@@ -6060,6 +8062,87 @@
       "image": null
     },
     {
+      "id": "no-fail-instant-pot-hard-boiled-eggs",
+      "title": "No-Fail Instant Pot Hard-Boiled Eggs",
+      "summary": "With this no-fail method, you get perfectly cooked hard-boiled eggs \u2014 yes, even when your eggs are fresh off the farm \u2014 EVERY TIME! No watching a timer, peel when you're ready, no grey ring around the yolk!",
+      "tags": [
+        "instant-pot",
+        "eggs",
+        "hard-boiled",
+        "meal-prep"
+      ],
+      "metadata": {
+        "servings": "12",
+        "prepTime": "",
+        "cookTime": "4 minutes",
+        "totalTime": "4 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "All the Nourishing Things",
+        "url": "https://allthenourishingthings.com/no-fail-instant-pot-hard-boiled-eggs/"
+      },
+      "ingredients": [
+        {
+          "text": "farm-fresh eggs (will work on grocery store eggs, too)",
+          "quantity": "1",
+          "unit": "dozen"
+        },
+        {
+          "text": "water",
+          "quantity": "1",
+          "unit": "cup"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Place the metal trivet in the bottom of the stainless steel insert of your Instant Pot."
+        },
+        {
+          "number": 2,
+          "text": "Add 1 cup water to the pot."
+        },
+        {
+          "number": 3,
+          "text": "Place the eggs on the metal trivet."
+        },
+        {
+          "number": 4,
+          "text": "Put the lid on the Instant Pot, checking that the seal and all parts are in working order."
+        },
+        {
+          "number": 5,
+          "text": "Seal the vent."
+        },
+        {
+          "number": 6,
+          "text": "Press the \"Manual\" button and adjust the time to 4 minutes on high pressure."
+        },
+        {
+          "number": 7,
+          "text": "When it beeps, IMMEDIATELY release the pressure."
+        },
+        {
+          "number": 8,
+          "text": "As soon as the pressure has released, IMMEDIATELY remove the lid."
+        },
+        {
+          "number": 9,
+          "text": "Using tongs, transfer the cooked eggs to a bowl."
+        },
+        {
+          "number": 10,
+          "text": "Cover the cooked eggs with cold water and set aside until cool enough to handle or even several hours, until you're ready to peel them."
+        },
+        {
+          "number": 11,
+          "text": "Peel, then store in a covered, airtight container in the fridge."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "one-pot-apricot-chicken",
       "title": "One Pot Apricot Chicken",
       "summary": "One-pot apricot chicken with onion, ginger, soy sauce and Dijon.",
@@ -6378,6 +8461,105 @@
       "image": null
     },
     {
+      "id": "paleo-whole30-instant-pot-white-chicken-chili",
+      "title": "Paleo Whole30 Instant Pot White Chicken Chili",
+      "summary": "Paleo Whole30 Instant Pot White Chicken Chili",
+      "tags": [
+        "instant-pot",
+        "chicken",
+        "chili",
+        "paleo",
+        "whole30"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "5 minutes",
+        "cookTime": "17 minutes",
+        "totalTime": "22 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "jaysbakingmecrazy",
+        "url": "https://www.jaysbakingmecrazy.com/2018/09/09/paleo-whole30-instant-pot-white-chicken-chili/"
+      },
+      "ingredients": [
+        {
+          "text": "avocado oil",
+          "quantity": "2",
+          "unit": "tablespoons"
+        },
+        {
+          "text": "onion, diced*",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "boneless skinless chicken thighs",
+          "quantity": "1",
+          "unit": "pound"
+        },
+        {
+          "text": "cauliflower rice*",
+          "quantity": "10",
+          "unit": "ounces"
+        },
+        {
+          "text": "medium yukon gold potatoes, chopped",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "garlic, minced*",
+          "quantity": "1",
+          "unit": "clove"
+        },
+        {
+          "text": "chicken broth",
+          "quantity": "4",
+          "unit": "cups"
+        },
+        {
+          "text": "black pepper",
+          "quantity": "1/4",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "salt",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "chili powder (I used chipotle chili powder)",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "cumin",
+          "quantity": "1/2",
+          "unit": "teaspoon"
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Press the saute button on your Instant Pot and drizzle in the oil. Add in the diced onion and cook for 5 minutes."
+        },
+        {
+          "number": 2,
+          "text": "Press the Keep Warm/Cancel button, add in the chicken, cauliflower rice, potatoes, garlic, broth, pepper, salt, chili powder, and cumin and stir. Secure the lid. Close the pressure valve, press the Pressure Cook/Manual button and use the +/- button to adjust the time to 12 minutes."
+        },
+        {
+          "number": 3,
+          "text": "Allow the cooking cycle to complete and then quick release the pressure valve and remove the lid once the pin has dropped. Use an immersion blender to briefly blend a couple areas of the bowl so that some of the mixture is pureed, but the rest remain chunky. Do this until your desired texture is reached."
+        },
+        {
+          "number": 4,
+          "text": "Garnish and serve warm."
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "pasta-carbonara",
       "title": "Pasta Carbonara",
       "summary": "An authentic Italian pasta dish with a creamy egg sauce, crispy pancetta, and Pecorino Romano cheese. This classic Roman recipe is simple yet elegant, featuring minimal ingredients combined perfectly.",
@@ -6591,6 +8773,380 @@
         {
           "number": 5,
           "text": "Serve topped with the sesame seeds and green onions. Enjoy!"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pressure-cooker-chili-verde-green-pork-chili",
+      "title": "Pressure Cooker Chili Verde (Green Pork Chili)",
+      "summary": "Pressure Cooker Chili Verde (Green Pork Chili) recipe - green pork chili from the great American Southwest, sped up using the pressure cooker.",
+      "tags": [
+        "instant-pot",
+        "chili-verde",
+        "pork",
+        "tomatillo"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "20 minutes",
+        "cookTime": "1 hour",
+        "totalTime": "1 hour 20 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "Dad Cooks Dinner",
+        "url": "http://dadcooksdinner.com/2016/02/pressure-cooker-chili-verde-green-pork-chili.html/"
+      },
+      "ingredients": [
+        {
+          "text": "tomatillos, husked and rinsed",
+          "quantity": "1",
+          "unit": "pound"
+        },
+        {
+          "text": "Anaheim chiles, halved, stemmed and seeded (or New Mexico chiles)",
+          "quantity": "2",
+          "unit": "pounds"
+        },
+        {
+          "text": "jalape\u00f1o peppers, halved and stemmed",
+          "quantity": "2",
+          "unit": ""
+        },
+        {
+          "text": "cilantro leaves and stems",
+          "quantity": "\u00bd",
+          "unit": "cup"
+        },
+        {
+          "text": "Diamond Crystal kosher salt",
+          "quantity": "1",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "mild fire roasted diced green peppers (one 28 ounce can, or 6 (4-ounce) cans)",
+          "quantity": "27",
+          "unit": "ounces"
+        },
+        {
+          "text": "jar tomatillo salsa or salsa verde",
+          "quantity": "16",
+          "unit": "ounce"
+        },
+        {
+          "text": "pork shoulder, cut into 1\u00bd-inch cubes (trim off as much fat as possible)",
+          "quantity": "4",
+          "unit": "pounds"
+        },
+        {
+          "text": "Diamond Crystal Kosher salt",
+          "quantity": "2",
+          "unit": "teaspoons"
+        },
+        {
+          "text": "vegetable oil",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "large onion, diced",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "Kosher salt",
+          "quantity": "\u00bd",
+          "unit": "teaspoon"
+        },
+        {
+          "text": "garlic, crushed",
+          "quantity": "4",
+          "unit": "cloves"
+        },
+        {
+          "text": "ground cumin",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "ground coriander",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "dried oregano (preferably Mexican oregano)",
+          "quantity": "1",
+          "unit": "tablespoon"
+        },
+        {
+          "text": "chicken stock (preferably homemade) or water",
+          "quantity": "1",
+          "unit": "cup"
+        },
+        {
+          "text": "Juice of 1 lime",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "Salt and pepper",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Spread the tomatillos, anaheim chiles, and jalapeno peppers skin side up on a rimmed baking sheet. Put the baking sheet 6 inches below a broiler set to high, and broil until the tomatillos and peppers are blackened in spots, about 5 minutes. Flip the tomatillos and broil until the tomatillos are browned on the other side and the skins of the peppers are blackened all over, about another five minutes. Remove the baking sheet from the oven and let the peppers cool for a few minutes, then peel the blackened skin from the peppers and discard. (A little leftover blackened skin is fine.) Pour the contents of the baking sheet into a blender or food processor, including as much of the liquid as possible. Add the cilantro and the teaspoon of Kosher salt, then blend until smooth, about 30 seconds."
+        },
+        {
+          "number": 2,
+          "text": "Mix the canned diced chiles and tomatillo salsa in a medium bowl."
+        },
+        {
+          "number": 3,
+          "text": "Sprinkle the pork with the 2 teaspoons kosher salt. Heat the oil in the pressure cooker pot over medium-high heat until shimmering. (Saute mode in an electric PC). Brown the pork in two to three batches - put pork cubes in the pot without crowding, and brown each batch of pork on one side, about 4 minutes. Transfer the pork to a bowl with a slotted spoon, leaving as much fat behind as possible."
+        },
+        {
+          "number": 4,
+          "text": "There will be extra fat in the pot from the pork; pour out the fat to get down to 1 tablespoon. Add the onions to the pot and sprinkle with \u00bd teaspoon of kosher salt. Saute the onions until softened and starting to brown around the edges, about 5 minutes, scraping often to release any browned pork bits from the bottom of the pot. Make a hole in the middle of the onions and add the garlic, cumin, coriander, and oregano. Cook until you smell the garlic and spices, about one minute, then stir into the onions."
+        },
+        {
+          "number": 5,
+          "text": "Stir the chicken stock, salsa verde, pork, and any pork juices in the bowl into the pot. Lock the lid and cook at high pressure for 30 minutes in an Instant Pot or other electric PC, or for 25 minutes in a stovetop PC. Let the pressure come down naturally, about 20 minutes."
+        },
+        {
+          "number": 6,
+          "text": "Stir in the lime juice. Taste and add more salt and pepper if it needs it. (Homemade salsa verde will need more salt; the quick version from cans probably does not - canned ingredients already have a lot of salt. Go by taste; If the chili tastes flat, it needs more salt.) Serve."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pressure-cooker-pork-chops-and-cabbage",
+      "title": "Pressure Cooker Pork Chops and Cabbage",
+      "summary": "Pressure cooker pork chops browned and cooked with cabbage, finished with a quick gravy from the pan juices.",
+      "tags": [
+        "instant-pot",
+        "pork-chops",
+        "cabbage"
+      ],
+      "metadata": {
+        "servings": "",
+        "prepTime": "",
+        "cookTime": "10 minutes",
+        "totalTime": "",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "The Bearded Hiker",
+        "url": "https://thebeardedhiker.com/pressure-cooker-pork-chops-cabbage/"
+      },
+      "ingredients": [
+        {
+          "text": "pork chops, any kind but not super thick",
+          "quantity": "2",
+          "unit": "lbs"
+        },
+        {
+          "text": "medium cabbage, chopped",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "salt & pepper",
+          "quantity": "",
+          "unit": ""
+        },
+        {
+          "text": "chicken broth",
+          "quantity": "3/4",
+          "unit": "cup"
+        },
+        {
+          "text": "flour",
+          "quantity": "2",
+          "unit": "tablespoons"
+        },
+        {
+          "text": "a little oil (for browning)",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Salt and pepper your pork chops on both sides. Set your electric pressure cooker to brown/saut\u00e9 and add a little bit of oil. When the oil is hot, brown the chops on one side only. When browned, remove to a plate. Continue browning in batches until they are all browned on one side."
+        },
+        {
+          "number": 2,
+          "text": "Add just a tad of broth to the pot and stir about to deglaze."
+        },
+        {
+          "number": 3,
+          "text": "Add the chopped cabbage and lay the chops on top, browned side up. Pour all the juices from the plate in as well. It is okay if the chops overlap. Pour the broth over the top. It may not look like enough liquid, but the cabbage will release a lot."
+        },
+        {
+          "number": 4,
+          "text": "Set your pressure cooker to 10 minutes on high. Let the pressure come down naturally. When the pressure has come down, carefully open the lid."
+        },
+        {
+          "number": 5,
+          "text": "Remove the chops and cabbage to another dish. Set your pressure cooker to simmer (or brown for faster heating)."
+        },
+        {
+          "number": 6,
+          "text": "Slowly add the flour to the liquid and whisk. Once the flour is incorporated, simmer until it reaches your desired thickness. If the gravy is lumpy or has too many cabbage bits, blend it with an immersion blender."
+        },
+        {
+          "number": 7,
+          "text": "Pour the gravy over the chops and cabbage and enjoy!"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pressure-cooker-soy-sauce-braised-pork-belly",
+      "title": "Pressure Cooker Kong Bak (Chinese Braised Pork Belly)",
+      "summary": "Pork belly is pressure cooked in aromatic spices and soy sauce to give you that melt-in-the-mouth meat that you can later turn into kong bak pau or for other use.",
+      "tags": [
+        "instant-pot",
+        "pork-belly",
+        "chinese",
+        "asian",
+        "soy-sauce"
+      ],
+      "metadata": {
+        "servings": "6",
+        "prepTime": "30 minutes",
+        "cookTime": "60 minutes",
+        "totalTime": "90 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "What To Cook Today",
+        "url": "https://whattocooktoday.com/pressure-cooker-soy-sauce-braised-pork-belly.html"
+      },
+      "ingredients": [
+        {
+          "text": "pork belly with skin",
+          "quantity": "1",
+          "unit": "kg"
+        },
+        {
+          "text": "cooking oil (divided)",
+          "quantity": "2",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "shaoxing wine",
+          "quantity": "2",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "water",
+          "quantity": "1/3",
+          "unit": "cup"
+        },
+        {
+          "text": "five-spice powder",
+          "quantity": "1/2",
+          "unit": "tsp"
+        },
+        {
+          "text": "soy sauce",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "dark soy sauce",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "large onion (peeled and diced)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "garlic (peeled and minced)",
+          "quantity": "5",
+          "unit": "cloves"
+        },
+        {
+          "text": "large cinnamon stick",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "white peppercorns",
+          "quantity": "1",
+          "unit": "Tbsp"
+        },
+        {
+          "text": "star anise",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "soy sauce",
+          "quantity": "1/4",
+          "unit": "cup"
+        },
+        {
+          "text": "dark soy sauce",
+          "quantity": "1/3",
+          "unit": "cup"
+        },
+        {
+          "text": "Chinese rock sugar",
+          "quantity": "1/3",
+          "unit": "cup"
+        },
+        {
+          "text": "Cilantro leaves for garnish",
+          "quantity": "",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "You can leave the pork belly in one whole slab/block or cut into 1-inch thick slices, or into cubes. It really depends on what you plan to use it for. If you plan to use it for kong bak bao, I prefer one bigger slice, but of course you can make kong bak bao with cube-size or sliced meat too"
+        },
+        {
+          "number": 2,
+          "text": "Pat the pork belly dry with an absorbent paper towel. Add the marinade seasonings and rub them into the pork belly all over. Let it marinade for about 15 minutes at room temperature or you can do it overnight in the fridge too"
+        },
+        {
+          "number": 3,
+          "text": "[Cooking with Instant pot:] If you cut your pork belly into bigger thicker slice, searing the meat help to keep the meat moist. You can sear the meat in Instant pot by pressing saute and then once it's hot, add about 1 tbsp of cooking oil and sear the meat until golden brown all over. Do this in batches as they may not brown properly if it's too crowded. If you cut the pork belly into cube size, you can skip searing the meat and proceed to the next step"
+        },
+        {
+          "number": 4,
+          "text": "Remove the seared meat from the pot. Add another tablespoon of oil and saute the onion, garlic, star anise, white peppercorn, rock sugar and cinnamon for about 5 minutes. There will be some caramelization stuck at the bottom of the pot. Deglaze the pot by adding 2 Tbsp of Shaoxing wine and water and use the spatula to scrape the bottom of the pot to make sure nothing gets stuck on the bottom of the pot"
+        },
+        {
+          "number": 5,
+          "text": "Add the seared pork belly followed by seasonings and stir to combine. Turn off the saute mode."
+        },
+        {
+          "number": 6,
+          "text": "Cover the lid, turn the pressure release valve to \"sealing\", set the pressure cooker timer to 15 minutes and then natural release (about 10 minutes) for a 1-inch thick slices. For cube size meat, set the timer to 20 minutes and then you can do quick release."
+        },
+        {
+          "number": 7,
+          "text": "If you keep the pork belly whole in one piece, set the timer to 30 minutes if you want to use it for kong bak pao. If you want to shred the meat, set it to 45 minutes."
+        },
+        {
+          "number": 8,
+          "text": "Once the pressure valve has collapsed, unlock the lid and transfer the pork belly slices to a plate and wait for 10 minutes before slicing (for bigger thicker slice). After 10 minutes, you can cut the thick slices into thinner slices if you prefer"
+        },
+        {
+          "number": 9,
+          "text": "Turn on saute mode again and reduce the sauce in the inner pot slightly. Let it simmer for about 5 minutes. Save the sauce if serving with kong bak bao. If serving it as a meal, pour the sauce over the sliced pork belly"
         }
       ],
       "image": null
@@ -6816,6 +9372,140 @@
         {
           "number": 6,
           "text": "Serve with 1 cup rice in each serving."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "red-beans-and-rice-pressure-cooker",
+      "title": "Red Beans and Rice Pressure Cooker Recipe",
+      "summary": "Make this classic Lousiana dish in a fraction of the time by using a pressure cooker like an Instant Pot. Kidney beans, ham, sausage, onions, pepper and celery make this great dish served on rice.",
+      "tags": [
+        "instant-pot",
+        "red-beans-and-rice",
+        "beans",
+        "southern",
+        "high-fiber"
+      ],
+      "metadata": {
+        "servings": "8",
+        "prepTime": "15 minutes",
+        "cookTime": "120 minutes",
+        "totalTime": "135 minutes",
+        "difficulty": "easy"
+      },
+      "source": {
+        "name": "The Black Peppercorn",
+        "url": "https://www.theblackpeppercorn.com/2013/11/red-beans-and-rice-pressure-cooker-recipe/"
+      },
+      "ingredients": [
+        {
+          "text": "oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "text": "onion (diced)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "pepper (diced)",
+          "quantity": "1",
+          "unit": ""
+        },
+        {
+          "text": "celery stalks (chopped)",
+          "quantity": "2-3",
+          "unit": ""
+        },
+        {
+          "text": "garlic cloves (minced)",
+          "quantity": "3",
+          "unit": ""
+        },
+        {
+          "text": "ham (smoked sausage, tasso, cut into cubes)",
+          "quantity": "1 1/2",
+          "unit": "pounds"
+        },
+        {
+          "text": "dry red kidney beans",
+          "quantity": "1",
+          "unit": "pound"
+        },
+        {
+          "text": "water",
+          "quantity": "5 1/2",
+          "unit": "cups"
+        },
+        {
+          "text": "salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "text": "black pepper",
+          "quantity": "1/2",
+          "unit": "tsp"
+        },
+        {
+          "text": "white pepper",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "cayenne pepper (or more if you want it spicier)",
+          "quantity": "1/4",
+          "unit": "tsp"
+        },
+        {
+          "text": "dried thyme",
+          "quantity": "1/2",
+          "unit": "tsp"
+        },
+        {
+          "text": "bay leaves",
+          "quantity": "2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "text": "Heat oil on medium high and add onion, pepper and celery. Cook until they start to get tender, about 5 minutes."
+        },
+        {
+          "number": 2,
+          "text": "Add garlic and chopped meat and cook for another 3-4 minutes, stirring often."
+        },
+        {
+          "number": 3,
+          "text": "Rinse the kidney beans and drain."
+        },
+        {
+          "number": 4,
+          "text": "Add all the ingredients (except the rice) to the pressure cooker. Close the lid and the vent."
+        },
+        {
+          "number": 5,
+          "text": "Set the pressure cooker to high and select 60 minutes cooking time."
+        },
+        {
+          "number": 6,
+          "text": "After the 50 minutes, let the pressure cooker release the pressure naturally. It should take 10-15 minutes."
+        },
+        {
+          "number": 7,
+          "text": "Remove the lid and use a wooden spoon or potato masher to mash about 1/3-1/2 of the beans."
+        },
+        {
+          "number": 8,
+          "text": "Stir thoroughly and the mashed beans should thicken the broth into a nice creamy gravy."
+        },
+        {
+          "number": 9,
+          "text": "Serve with rice."
         }
       ],
       "image": null
@@ -11032,8 +13722,8 @@
           "day": "Thursday",
           "date": "2026-02-19",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "instant-pot-dill-pickle-shredded-chicken",
+          "recipeTitle": "Chicken Dicken (Instant Pot Dill Pickle Chicken)",
           "notes": ""
         },
         {
@@ -11120,8 +13810,8 @@
           "day": "Thursday",
           "date": "2026-02-26",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "no-fail-instant-pot-hard-boiled-eggs",
+          "recipeTitle": "No-Fail Instant Pot Hard-Boiled Eggs",
           "notes": ""
         },
         {
@@ -11208,8 +13898,8 @@
           "day": "Thursday",
           "date": "2026-03-05",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-chicken-adobo",
-          "recipeTitle": "Slow Cooker Chicken Adobo",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -11296,8 +13986,8 @@
           "day": "Thursday",
           "date": "2026-03-12",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -11384,8 +14074,8 @@
           "day": "Thursday",
           "date": "2026-03-19",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "baked-chicken-breasts",
-          "recipeTitle": "Baked Chicken Breasts",
+          "recipeId": "slow-cooker-chicken-adobo",
+          "recipeTitle": "Slow Cooker Chicken Adobo",
           "notes": ""
         },
         {
@@ -11472,8 +14162,8 @@
           "day": "Thursday",
           "date": "2026-03-26",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crock-pot-cafe-rio-chicken",
-          "recipeTitle": "Crock Pot Cafe Rio Chicken",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -11560,8 +14250,8 @@
           "day": "Thursday",
           "date": "2026-04-02",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "baked-chicken-breasts",
+          "recipeTitle": "Baked Chicken Breasts",
           "notes": ""
         },
         {
@@ -11648,8 +14338,8 @@
           "day": "Thursday",
           "date": "2026-04-09",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "crock-pot-cafe-rio-chicken",
+          "recipeTitle": "Crock Pot Cafe Rio Chicken",
           "notes": ""
         },
         {
@@ -11736,8 +14426,8 @@
           "day": "Thursday",
           "date": "2026-04-16",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -11824,8 +14514,8 @@
           "day": "Thursday",
           "date": "2026-04-23",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-shredded-chicken",
-          "recipeTitle": "Crockpot Shredded Chicken",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -11912,8 +14602,8 @@
           "day": "Thursday",
           "date": "2026-04-30",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -12000,8 +14690,8 @@
           "day": "Thursday",
           "date": "2026-05-07",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-shredded-chicken",
+          "recipeTitle": "Crockpot Shredded Chicken",
           "notes": ""
         },
         {
@@ -12088,8 +14778,8 @@
           "day": "Thursday",
           "date": "2026-05-14",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -12176,8 +14866,8 @@
           "day": "Thursday",
           "date": "2026-05-21",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "garlic-butter-quinoa",
-          "recipeTitle": "5-Ingredient Garlic Butter Quinoa",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -12264,8 +14954,8 @@
           "day": "Thursday",
           "date": "2026-05-28",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "instant-pot-chicken-brown-rice",
-          "recipeTitle": "Instant Pot Chicken and Brown Rice (One-Pot)",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -12352,8 +15042,8 @@
           "day": "Thursday",
           "date": "2026-06-04",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "garlic-butter-quinoa",
+          "recipeTitle": "5-Ingredient Garlic Butter Quinoa",
           "notes": ""
         },
         {
@@ -12440,8 +15130,8 @@
           "day": "Thursday",
           "date": "2026-06-11",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "instant-pot-chicken-brown-rice",
+          "recipeTitle": "Instant Pot Chicken and Brown Rice (One-Pot)",
           "notes": ""
         },
         {
@@ -12528,8 +15218,8 @@
           "day": "Thursday",
           "date": "2026-06-18",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-chicken-adobo",
-          "recipeTitle": "Slow Cooker Chicken Adobo",
+          "recipeId": "instant-pot-dill-pickle-shredded-chicken",
+          "recipeTitle": "Chicken Dicken (Instant Pot Dill Pickle Chicken)",
           "notes": ""
         },
         {
@@ -12616,8 +15306,8 @@
           "day": "Thursday",
           "date": "2026-06-25",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "no-fail-instant-pot-hard-boiled-eggs",
+          "recipeTitle": "No-Fail Instant Pot Hard-Boiled Eggs",
           "notes": ""
         },
         {
@@ -12704,8 +15394,8 @@
           "day": "Thursday",
           "date": "2026-07-02",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "baked-chicken-breasts",
-          "recipeTitle": "Baked Chicken Breasts",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -12792,8 +15482,8 @@
           "day": "Thursday",
           "date": "2026-07-09",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crock-pot-cafe-rio-chicken",
-          "recipeTitle": "Crock Pot Cafe Rio Chicken",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -12880,8 +15570,8 @@
           "day": "Thursday",
           "date": "2026-07-16",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-chicken-adobo",
+          "recipeTitle": "Slow Cooker Chicken Adobo",
           "notes": ""
         },
         {
@@ -12968,8 +15658,8 @@
           "day": "Thursday",
           "date": "2026-07-23",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -13056,8 +15746,8 @@
           "day": "Thursday",
           "date": "2026-07-30",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "baked-chicken-breasts",
+          "recipeTitle": "Baked Chicken Breasts",
           "notes": ""
         },
         {
@@ -13144,8 +15834,8 @@
           "day": "Thursday",
           "date": "2026-08-06",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-shredded-chicken",
-          "recipeTitle": "Crockpot Shredded Chicken",
+          "recipeId": "crock-pot-cafe-rio-chicken",
+          "recipeTitle": "Crock Pot Cafe Rio Chicken",
           "notes": ""
         },
         {
@@ -13232,8 +15922,8 @@
           "day": "Thursday",
           "date": "2026-08-13",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -13320,8 +16010,8 @@
           "day": "Thursday",
           "date": "2026-08-20",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -13408,8 +16098,8 @@
           "day": "Thursday",
           "date": "2026-08-27",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {
@@ -13496,8 +16186,8 @@
           "day": "Thursday",
           "date": "2026-09-03",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "garlic-butter-quinoa",
-          "recipeTitle": "5-Ingredient Garlic Butter Quinoa",
+          "recipeId": "crockpot-shredded-chicken",
+          "recipeTitle": "Crockpot Shredded Chicken",
           "notes": ""
         },
         {
@@ -13584,8 +16274,8 @@
           "day": "Thursday",
           "date": "2026-09-10",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "instant-pot-chicken-brown-rice",
-          "recipeTitle": "Instant Pot Chicken and Brown Rice (One-Pot)",
+          "recipeId": "crockpot-southwest-2-bean-chicken",
+          "recipeTitle": "Southwest Chicken Crockpot Recipe",
           "notes": ""
         },
         {
@@ -13672,8 +16362,8 @@
           "day": "Thursday",
           "date": "2026-09-17",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-asian-sesame-chicken",
-          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
+          "recipeId": "crockpot-ziti",
+          "recipeTitle": "Crockpot Baked Ziti",
           "notes": ""
         },
         {
@@ -13760,8 +16450,8 @@
           "day": "Thursday",
           "date": "2026-09-24",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-carnitas",
-          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
+          "recipeId": "filipino-chicken-adobo",
+          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
           "notes": ""
         },
         {
@@ -13848,8 +16538,8 @@
           "day": "Thursday",
           "date": "2026-10-01",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-chicken-adobo",
-          "recipeTitle": "Slow Cooker Chicken Adobo",
+          "recipeId": "garlic-butter-quinoa",
+          "recipeTitle": "5-Ingredient Garlic Butter Quinoa",
           "notes": ""
         },
         {
@@ -13936,8 +16626,8 @@
           "day": "Thursday",
           "date": "2026-10-08",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "slow-cooker-salsa-verde-chicken",
-          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
+          "recipeId": "instant-pot-chicken-brown-rice",
+          "recipeTitle": "Instant Pot Chicken and Brown Rice (One-Pot)",
           "notes": ""
         },
         {
@@ -14024,8 +16714,8 @@
           "day": "Thursday",
           "date": "2026-10-15",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "baked-chicken-breasts",
-          "recipeTitle": "Baked Chicken Breasts",
+          "recipeId": "instant-pot-dill-pickle-shredded-chicken",
+          "recipeTitle": "Chicken Dicken (Instant Pot Dill Pickle Chicken)",
           "notes": ""
         },
         {
@@ -14112,8 +16802,8 @@
           "day": "Thursday",
           "date": "2026-10-22",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crock-pot-cafe-rio-chicken",
-          "recipeTitle": "Crock Pot Cafe Rio Chicken",
+          "recipeId": "no-fail-instant-pot-hard-boiled-eggs",
+          "recipeTitle": "No-Fail Instant Pot Hard-Boiled Eggs",
           "notes": ""
         },
         {
@@ -14200,8 +16890,8 @@
           "day": "Thursday",
           "date": "2026-10-29",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-creamy-chicken-rice",
-          "recipeTitle": "Crockpot Creamy Chicken + Rice",
+          "recipeId": "slow-cooker-asian-sesame-chicken",
+          "recipeTitle": "Slow Cooker Asian Sesame Chicken",
           "notes": ""
         },
         {
@@ -14288,8 +16978,8 @@
           "day": "Thursday",
           "date": "2026-11-05",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-mexican-quinoa-tacos",
-          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
+          "recipeId": "slow-cooker-carnitas",
+          "recipeTitle": "Classic Carnitas Recipe (Slow Cooker)",
           "notes": ""
         },
         {
@@ -14376,8 +17066,8 @@
           "day": "Thursday",
           "date": "2026-11-12",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-pulled-chicken",
-          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
+          "recipeId": "slow-cooker-chicken-adobo",
+          "recipeTitle": "Slow Cooker Chicken Adobo",
           "notes": ""
         },
         {
@@ -14464,8 +17154,8 @@
           "day": "Thursday",
           "date": "2026-11-19",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-shredded-chicken",
-          "recipeTitle": "Crockpot Shredded Chicken",
+          "recipeId": "slow-cooker-salsa-verde-chicken",
+          "recipeTitle": "4-Ingredient Slow Cooker Salsa Verde Chicken",
           "notes": ""
         },
         {
@@ -14552,8 +17242,8 @@
           "day": "Thursday",
           "date": "2026-11-26",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-southwest-2-bean-chicken",
-          "recipeTitle": "Southwest Chicken Crockpot Recipe",
+          "recipeId": "baked-chicken-breasts",
+          "recipeTitle": "Baked Chicken Breasts",
           "notes": "Thanksgiving \u2014 turkey or large roast chicken, festive sides"
         },
         {
@@ -14640,8 +17330,8 @@
           "day": "Thursday",
           "date": "2026-12-03",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "crockpot-ziti",
-          "recipeTitle": "Crockpot Baked Ziti",
+          "recipeId": "crock-pot-cafe-rio-chicken",
+          "recipeTitle": "Crock Pot Cafe Rio Chicken",
           "notes": ""
         },
         {
@@ -14728,8 +17418,8 @@
           "day": "Thursday",
           "date": "2026-12-10",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "filipino-chicken-adobo",
-          "recipeTitle": "Filipino Chicken Adobo (Crockpot Version)",
+          "recipeId": "crockpot-creamy-chicken-rice",
+          "recipeTitle": "Crockpot Creamy Chicken + Rice",
           "notes": ""
         },
         {
@@ -14816,8 +17506,8 @@
           "day": "Thursday",
           "date": "2026-12-17",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "garlic-butter-quinoa",
-          "recipeTitle": "5-Ingredient Garlic Butter Quinoa",
+          "recipeId": "crockpot-mexican-quinoa-tacos",
+          "recipeTitle": "Crockpot Mexican Quinoa Tacos",
           "notes": ""
         },
         {
@@ -14904,8 +17594,8 @@
           "day": "Thursday",
           "date": "2026-12-24",
           "theme": "Meal Prep Lunch + Easy",
-          "recipeId": "instant-pot-chicken-brown-rice",
-          "recipeTitle": "Instant Pot Chicken and Brown Rice (One-Pot)",
+          "recipeId": "crockpot-pulled-chicken",
+          "recipeTitle": "3-Ingredient Crock Pot Pulled Chicken",
           "notes": ""
         },
         {

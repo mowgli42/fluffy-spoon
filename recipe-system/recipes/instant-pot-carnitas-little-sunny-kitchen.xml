@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-carnitas-little-sunny-kitchen">
+
+  <title>Instant Pot Carnitas Recipe</title>
+
+  <description>
+    <summary>Instant Pot Carnitas are an easy Mexican dish that is full of flavor. With only 5 minutes of prep and a few ingredients, these easy carnitas will become a new favorite.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>carnitas</tag>
+      <tag>pork</tag>
+      <tag>mexican</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>10</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>100 minutes</cookTime>
+    <totalTime>105 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://littlesunnykitchen.com/instant-pot-carnitas/">Little Sunny Kitchen</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="Tablespoon">oil (olive or vegetable)</ingredient>
+    <ingredient quantity="2" unit="teaspoons">ground cumin</ingredient>
+    <ingredient quantity="2" unit="teaspoons">dried oregano (Mexican or Italian)</ingredient>
+    <ingredient quantity="1" unit="teaspoon">salt</ingredient>
+    <ingredient quantity="1" unit="teaspoon">ground black pepper</ingredient>
+    <ingredient quantity="3.5 - 4" unit="pound">pork shoulder ((also known as pork butt), boneless and skinless, washed and patted dry)</ingredient>
+    <ingredient quantity="1">medium yellow onion (chopped)</ingredient>
+    <ingredient quantity="5" unit="cloves">garlic (minced)</ingredient>
+    <ingredient quantity="2 - 3">jalapeños (minced)</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+    <ingredient quantity="1">lime (juiced)</ingredient>
+    <ingredient quantity="1">orange (juiced)</ingredient>
+    <ingredient quantity="1">14.6-ounce can Mexican beer</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a small bowl, combine the oil and dry spices to make an herb rub and completely cover the pork shoulder with the herb rub.</step>
+    <step number="2">Place the metal trivet in the bottom of the instant pot and set the meat on the trivet.</step>
+    <step number="3">Add the onion, garlic, jalapenos and bay leaves. Then add the lime juice, orange juice and the beer.</step>
+    <step number="4">Secure the lid and set the vent to SEALING. Select the PRESSURE COOK/MANUAL setting and set the cooking time for 85 minutes at high pressure. The Instant Pot will take around 10-15 minutes to come to pressure and start cooking. When the cooking program ends, allow the steam to release naturally for 15 minutes then do a quick release.</step>
+    <step number="5">Remove the meat and place on a cutting board or baking sheet and using two forks, shred the meat.</step>
+    <step number="6">Strain the juice and reserve a cup. You can also skim off the fat and discard it (optional but recommended)</step>
+    <step number="7">[To crisp:] To crisp your carnitas under the broiler, turn on oven broiler to 500°F (260°C) and spread the meat on a baking sheet and spoon some juice over the meat.</step>
+    <step number="8">Place under the broiler for 5 minutes, then toss the meat and place back under the broiler for an additional 3 to 5 minutes until meat is crispy on top.</step>
+    <step number="9">To crisp your carnitas on the stove top, place 1 tablespoon of olive oil in a hot skillet. Working in batches, add the meat, spoon some juice over the meat, and cook for 5-7 minutes until the edges start to brown.</step>
+    <step number="10">Before serving drizzle with more juices, and stuff over nachos or stuffed in tacos with onion and cilantro.</step>
+  </preparation>
+
+</recipe>

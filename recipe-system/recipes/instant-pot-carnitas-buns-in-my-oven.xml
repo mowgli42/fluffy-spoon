@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-carnitas-buns-in-my-oven">
+
+  <title>Pressure Cooker Carnitas</title>
+
+  <description>
+    <summary>Pressure cooker carnitas are ready in less than half the time it takes for the traditional stove top version!</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>carnitas</tag>
+      <tag>pork</tag>
+      <tag>mexican</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>45 minutes</cookTime>
+    <totalTime>50 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.bunsinmyoven.com/2016/12/27/instant-pot-carnitas/">Buns In My Oven</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2 1/2" unit="pounds">boneless pork shoulder roast</ingredient>
+    <ingredient quantity="2" unit="tablespoons">brown sugar</ingredient>
+    <ingredient quantity="1" unit="tablespoon">ground cumin</ingredient>
+    <ingredient quantity="1" unit="tablespoon">onion powder</ingredient>
+    <ingredient quantity="1" unit="tablespoon">garlic powder</ingredient>
+    <ingredient quantity="2" unit="teaspoons">salt (divided)</ingredient>
+    <ingredient quantity="1 1/2" unit="cups">orange juice</ingredient>
+    <ingredient quantity="1">lime</ingredient>
+    <ingredient quantity="2" unit="tablespoons">chopped cilantro</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Cut the pork shoulder into 2 inch cubes and place in the pot of an electric pressure cooker.</step>
+    <step number="2">Sprinkle with the brown sugar, cumin, onion powder, garlic powder, and 1 teaspoon of salt. Stir to coat the meat.</step>
+    <step number="3">Pour in the orange juice.</step>
+    <step number="4">Place the lid on the pressure cook and set vent to sealing.</step>
+    <step number="5">Cook on high pressure for 27 minutes. Let pressure release naturally, about 15 minutes.</step>
+    <step number="6">Remove the pork from the liquid and shred with two forks.</step>
+    <step number="7">Place meat on a metal cookie sheet and squeeze lime juice over the top of the meat. Sprinkle with the remaining salt. Taste and add additional salt, if needed.</step>
+    <step number="8">Place under the broiler until meat is crisp on the edges, about 5 minutes, stirring occasionally.</step>
+    <step number="9">Sprinkle meat with cilantro and serve as a filling for tacos, in a burrito, or over rice.</step>
+  </preparation>
+
+</recipe>

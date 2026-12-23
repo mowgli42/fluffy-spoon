@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="no-fail-instant-pot-hard-boiled-eggs">
+
+  <title>No-Fail Instant Pot Hard-Boiled Eggs</title>
+
+  <description>
+    <summary>With this no-fail method, you get perfectly cooked hard-boiled eggs — yes, even when your eggs are fresh off the farm — EVERY TIME! No watching a timer, peel when you're ready, no grey ring around the yolk!</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>eggs</tag>
+      <tag>hard-boiled</tag>
+      <tag>meal-prep</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>12</servings>
+    <cookTime>4 minutes</cookTime>
+    <totalTime>4 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://allthenourishingthings.com/no-fail-instant-pot-hard-boiled-eggs/">All the Nourishing Things</source>
+
+  <category>breakfast</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="dozen">farm-fresh eggs (will work on grocery store eggs, too)</ingredient>
+    <ingredient quantity="1" unit="cup">water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place the metal trivet in the bottom of the stainless steel insert of your Instant Pot.</step>
+    <step number="2">Add 1 cup water to the pot.</step>
+    <step number="3">Place the eggs on the metal trivet.</step>
+    <step number="4">Put the lid on the Instant Pot, checking that the seal and all parts are in working order.</step>
+    <step number="5">Seal the vent.</step>
+    <step number="6">Press the "Manual" button and adjust the time to 4 minutes on high pressure.</step>
+    <step number="7">When it beeps, IMMEDIATELY release the pressure.</step>
+    <step number="8">As soon as the pressure has released, IMMEDIATELY remove the lid.</step>
+    <step number="9">Using tongs, transfer the cooked eggs to a bowl.</step>
+    <step number="10">Cover the cooked eggs with cold water and set aside until cool enough to handle or even several hours, until you're ready to peel them.</step>
+    <step number="11">Peel, then store in a covered, airtight container in the fridge.</step>
+  </preparation>
+
+</recipe>
