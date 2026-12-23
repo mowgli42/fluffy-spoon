@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="greek-chickpea-soup">
+
+  <title>Greek Chickpea Soup</title>
+
+  <description>
+    <summary>Greek chickpea soup with lemon and olive oil.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>vegetarian</tag>
+      <tag>vegan</tag>
+      <tag>chickpea</tag>
+      <tag>lemon</tag>
+      <tag>beans</tag>
+      <tag>greek</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>1 hour</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://30daysofgreekfood.com/mediterranean-chickpea-soup/">30 Days of Greek Food</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient>1½ cup (300g) dried chickpeas (preferably peeled)</ingredient>
+    <ingredient quantity="1">onion, chopped</ingredient>
+    <ingredient quantity="2">lemons (the juice)*</ingredient>
+    <ingredient quantity="1" unit="teaspoon">oregano, dried</ingredient>
+    <ingredient quantity="1" unit="tablespoon">flour (optional)</ingredient>
+    <ingredient quantity="⅓" unit="cup">olive oil</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+    <ingredient>Salt and freshly ground pepper, to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Sort and rinse chickpeas thoroughly. Leave them overnight in a bowl with plenty of tap water, ideally 12-14 hours. Strain the chickpeas and rinse well using your hand to remove the skins (if any).</step>
+    <step number="2">Place them in a pot and bring to boil for 2-3 minutes. Strain and rinse well under tap water. Remove the last remaining skins and clean the pot.</step>
+    <step number="3">In the same cleaned pot over medium-high heat add the chickpeas and water enough to cover them, more or less 1,5 inch (4cm) over the surface. Add onion, oregano, bay leaves. Bring to a boil and immediately low the heat. Simmer over medium-low heat until tender. Cooking time depends on the product. Fresh dried chickpeas take more or less 1 hour. Add more water if needed.</step>
+    <step number="4">[THICKEN UP WITHOUT FLOUR] When chickpeas are soft enough add the salt. In a food processor add the lemon juice, the olive oil, one ladle of cooked chickpeas and blend until smooth. Add some chickpea broth if it is too thick. Pour the mixture slowly in the pot. Stir gently for 2-3 minutes until the soup thickens to your liking. Season to taste. Let it simmer on very low heat a few more minutes until the lemon-olive oil-chickpea mixture is incorporated. Remove from heat and serve hot.</step>
+    <step number="5">[THICKEN UP WITH FLOUR] A few minutes before chickpeas are cooked add the salt. In a small bowl mix the lemon juice and the flour and stir until smooth. Add gradually some chickpea broth and stir again. Pour the mixture slowly in the pot and add the olive oil. Stir gently for 2-3 minutes until the soup thickens to your liking. Season to taste. Let it simmer on very low heat a few more minutes until the flour-chickpea mixture is incorporated. Remove from heat and serve hot.</step>
+    <step number="6">If you like drizzle some more olive oil and lemon juice over your plate.</step>
+  </preparation>
+
+</recipe>

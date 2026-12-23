@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-lemon-chicken">
+
+  <title>Slow-Cooker Lemon Chicken</title>
+
+  <description>
+    <summary>Bone-in chicken thighs slow-cooked with red onion, baby potatoes, lemon, honey and asparagus.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>lemon</tag>
+      <tag>potato</tag>
+      <tag>asparagus</tag>
+      <tag>paleo</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>3 hours</cookTime>
+    <totalTime>3 hours 5 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://greenhealthycooking.com/slow-cooker-lemon-chicken/">Green Healthy Cooking</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">red onion</ingredient>
+    <ingredient>6-8 chicken thighs (bone in, skin on)</ingredient>
+    <ingredient>1-1.5 lbs baby potatoes</ingredient>
+    <ingredient quantity="1">lemon</ingredient>
+    <ingredient quantity="2" unit="Tbsp">olive oil</ingredient>
+    <ingredient quantity="2" unit="Tbsp">honey</ingredient>
+    <ingredient quantity="4" unit="cloves">garlic</ingredient>
+    <ingredient quantity="1/2" unit="Tbsp">fresh thyme leaves</ingredient>
+    <ingredient>sea salt</ingredient>
+    <ingredient>pepper</ingredient>
+    <ingredient>bunch thin green asparagus</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Peel and slice red onion and add to the bottom of the slow cooker in one layer.</step>
+    <step number="2">Add chicken thighs on top in one layer.</step>
+    <step number="3">Wash and half baby potatoes and add to slow-cooker.</step>
+    <step number="4">In a small bowl mix zest of 1 lemon, juice of that same lemon, olive oil, honey, thyme, sea salt, pepper and finely chopped garlic and then pour over ingredients in slow cooker.</step>
+    <step number="5">Put lid on and secure, then set to high for 3-4 hours or low for 6-8 hours (depending on your schedule. 3 hours on high being the minimum and 4 the maximum and 6 hours being the minimum and 8 hours the maximum when set on low).</step>
+    <step number="6">15-20 minutes before the time is over, set slow cooker to high and add asparagus on top and put lid back on. The thicker the asparagus, the longer it will take.</step>
+    <step number="7">optional but recommended: 5 minutes before the time is over, remove the chicken thighs, place on a baking sheet and put under the broiler on high for 3-5 minutes or until the skin is golden.</step>
+    <step number="8">Enjoy!</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-brown-sugar-ham">
+
+  <title>Slow Cooker Brown Sugar Ham</title>
+
+  <description>
+    <summary>Ready-to-eat ham slow-cooked with mustard, brown sugar and pineapple.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>ham</tag>
+      <tag>pork</tag>
+      <tag>pineapple</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>15</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>5 hours</cookTime>
+    <totalTime>5 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.themagicalslowcooker.com/slow-cooker-brown-sugar-ham/">The Magical Slow Cooker</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="6">- 7 lb. picnic pork shoulder ham, spiral ham or black forest (this ham will say ready to eat, not raw and uncooked)</ingredient>
+    <ingredient quantity="1/8" unit="cup">mustard ( yellow, dijon or stone ground (Maille dijon mustard is my favorite))</ingredient>
+    <ingredient quantity="1/2" unit="cup">brown sugar (light or dark)</ingredient>
+    <ingredient quantity="20" unit="oz">can pineapple - tidbits, crushed or rings (DO NOT DRAIN)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add the ham to the slow cooker. Spread over the mustard. Pat over the brown sugar. Now pour over the pineapple with it's juices.</step>
+    <step number="2">Cover and cook on LOW for 5-6 hours. Don't open the lid while it cooks, so heat doesn't escape.</step>
+    <step number="3">Slice and serve with pineapple and juices.</step>
+  </preparation>
+
+</recipe>

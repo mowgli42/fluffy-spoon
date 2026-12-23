@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="chickpea-potato-soup">
+
+  <title>Chickpea Potato Soup</title>
+
+  <description>
+    <summary>Vegan chickpea and potato soup with rosemary, thyme, lemon and spinach.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>soup</tag>
+      <tag>vegan</tag>
+      <tag>vegetarian</tag>
+      <tag>chickpea</tag>
+      <tag>potato</tag>
+      <tag>beans</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>25 minutes</cookTime>
+    <totalTime>35 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://vegancocotte.com/chickpea-potato-soup/">Vegan Cocotte</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="tablespoon">olive oil</ingredient>
+    <ingredient quantity="1">medium red onion, chopped</ingredient>
+    <ingredient quantity="1">medium carrot, chopped</ingredient>
+    <ingredient>2-3 celery stalks, chopped</ingredient>
+    <ingredient quantity="2">large garlic cloves, finely chopped</ingredient>
+    <ingredient quantity="1" unit="tablespoon">fresh thyme, finely chopped</ingredient>
+    <ingredient quantity="1" unit="tablespoon">fresh rosemary, finely chopped</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">red chili flakes</ingredient>
+    <ingredient quantity="2" unit="cans">(14 oz / 400 g) chickpeas, drained and rinsed</ingredient>
+    <ingredient quantity="1" unit="lb">(450 g) potatoes, peeled and cut into 1/2-inch cubes</ingredient>
+    <ingredient quantity="4" unit="cups">(1 liter) vegetable stock</ingredient>
+    <ingredient>Juice of 1 lemon</ingredient>
+    <ingredient quantity="2" unit="cups">(75 g) baby spinach</ingredient>
+    <ingredient>Salt and freshly ground black pepper to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat the olive oil in a stock pot or Dutch oven. Add the red onion, carrot and celery and cook for 7-8 minutes over medium heat until softened.</step>
+    <step number="2">Stir in the garlic, thyme, rosemary and red chili flakes and cook for another minute.</step>
+    <step number="3">Add the chickpeas, potatoes and vegetable stock and bring to a boil. Lower the heat, cover the pot with a lid and simmer for 15 minutes.</step>
+    <step number="4">Optional for a creamier soup — Take out 2-3 ladles of soup and puree it in a blender. Return to the pot and stir to combine.</step>
+    <step number="5">Add the lemon juice and baby spinach, then place the lid back on the pot and simmer for another minute.</step>
+    <step number="6">Season to taste and serve hot with extra lemon juice if you like.</step>
+  </preparation>
+
+</recipe>

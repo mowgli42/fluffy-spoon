@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-pineapple-pork-loin">
+
+  <title>Slow Cooker Pineapple Pork Loin</title>
+
+  <description>
+    <summary>Pork loin seared and slow-cooked with pineapple, brown sugar and soy sauce, served with a thickened pineapple sauce.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>pineapple</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>4 hours 30 minutes</cookTime>
+    <totalTime>4 hours 45 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://sweetandsavorymeals.com/slow-cooker-pineapple-pork-loin/">Sweet and Savory Meals</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">boneless pork loin (2 to 3 pounds, trimmed of excess fat)</ingredient>
+    <ingredient quantity="1" unit="teaspoon">salt</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">black pepper</ingredient>
+    <ingredient quantity="2" unit="tablespoons">vegetable oil</ingredient>
+    <ingredient quantity="1" unit="can">pineapple chunks in juice (23.5 ounces, with the juice)</ingredient>
+    <ingredient quantity="1/2" unit="cup">brown sugar (packed)</ingredient>
+    <ingredient quantity="1/4" unit="cup">low-sodium soy sauce</ingredient>
+    <ingredient quantity="8" unit="cloves">garlic (minced)</ingredient>
+    <ingredient quantity="2" unit="tablespoons">cornstarch</ingredient>
+    <ingredient quantity="2" unit="tablespoons">cold water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Trim any excess fat from the pork loin, pat it dry, and season it with salt and pepper.</step>
+    <step number="2">Heat the oil in a large skillet over medium-high heat. Sear the pork for 2 to 4 minutes on each side, until golden brown.</step>
+    <step number="3">Place the pork in the slow cooker and rub the garlic all over it. Pour in the soy sauce and the pineapple chunks with their juice, and sprinkle the brown sugar over the top.</step>
+    <step number="4">Cover and cook on Low for 4 to 5 hours or on High for 2½ to 3 hours, until the thickest part reaches 145°F. For shredded pork, cook on Low for 7 to 8 hours.</step>
+    <step number="5">Transfer the pork to a cutting board and let it rest for 10 minutes.</step>
+    <step number="6">Pour the cooking liquid into a saucepan and bring it to a simmer. Whisk the cornstarch with the cold water, stir it into the sauce, and cook for 1 to 2 minutes, until thick and glossy.</step>
+    <step number="7">Slice the pork against the grain, then serve with pineapple chunks and a gl</step>
+  </preparation>
+
+</recipe>

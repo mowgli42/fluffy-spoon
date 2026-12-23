@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="homemade-chili-seasoning">
+
+  <title>Homemade Chili Seasoning</title>
+
+  <description>
+    <summary>Homemade chili seasoning blend from pantry spices.</summary>
+    <tags>
+      <tag>seasoning</tag>
+      <tag>pantry</tag>
+      <tag>vegan</tag>
+      <tag>gluten-free</tag>
+      <tag>spice-mix</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>1</servings>
+    <prepTime>5 minutes</prepTime>
+    <totalTime>5 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.budgetbytes.com/2014/01/homemade-chili-seasoning/">Budget Bytes</source>
+
+  <category>uncategorized</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="Tbsp">chili powder</ingredient>
+    <ingredient quantity="1" unit="tsp">ground cumin</ingredient>
+    <ingredient quantity="1/4" unit="tsp">cayenne pepper</ingredient>
+    <ingredient quantity="1/4" unit="tsp">garlic powder</ingredient>
+    <ingredient quantity="1/2" unit="tsp">onion powder</ingredient>
+    <ingredient quantity="1" unit="tsp">salt</ingredient>
+    <ingredient quantity="1/4" unit="tsp">pepper (approximately freshly ground )</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add all of the ingredients to a bowl and stir to combine. Store in an air-tight container, away from heat and moisture for up to six months.</step>
+  </preparation>
+
+</recipe>

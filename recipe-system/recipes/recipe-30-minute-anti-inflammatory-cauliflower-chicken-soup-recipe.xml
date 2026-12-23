@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="recipe-30-minute-anti-inflammatory-cauliflower-chicken-soup-recipe">
+
+  <title>30-Minute Anti-Inflammatory Cauliflower Chicken Soup Recipe</title>
+
+  <description>
+    <summary>Quick 30-minute chicken and cauliflower soup with ginger, turmeric, mint and carrot.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>cauliflower</tag>
+      <tag>anti-inflammatory</tag>
+      <tag>gluten-free</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>2</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>20 minutes</cookTime>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.beautybites.org/anti-inflammatory-cauliflower-chicken-soup-recipe/">Beauty Bites</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="8" unit="oz">/ 250g chicken breast, cooked</ingredient>
+    <ingredient quantity="2 1/2" unit="cups">cauliflower florets</ingredient>
+    <ingredient quantity="1">carrot, chopped</ingredient>
+    <ingredient quantity="1 1/2" unit="tbsp">ginger, grated</ingredient>
+    <ingredient quantity="1">small onion, chopped</ingredient>
+    <ingredient quantity="2">garlic cloves, minced</ingredient>
+    <ingredient quantity="1/2" unit="tsp">turmeric</ingredient>
+    <ingredient quantity="1/2" unit="tsp">black pepper</ingredient>
+    <ingredient quantity="1" unit="tsp">dried mint</ingredient>
+    <ingredient quantity="2" unit="tbsp">olive oil</ingredient>
+    <ingredient>salt and more black pepper to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat 1 tbsp olive oil, onion, garlic, turmeric, black pepper and saute for 2-3 minutes in a small cooking pot.</step>
+    <step number="2">Add the cauliflower and 2 cups of chicken broth (or water and some salt). Cover and cook at medium-high for around 7 minutes.</step>
+    <step number="3">Add the ginger, mint and carrot and cook for another 5 minutes or until all the carrot has softened. Then, blend the soup halfway using an immersion blender. This will make the soup thicken, but won't make it too creamy</step>
+    <step number="4">Add in the chicken, salt and pepper if needed and about 1 more cup of broth (or water). Cook for 5-6 more minutes allowing the flavors to combine, add a tbsp of olive oil and serve.</step>
+  </preparation>
+
+</recipe>

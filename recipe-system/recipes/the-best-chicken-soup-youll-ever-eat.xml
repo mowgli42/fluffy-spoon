@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="the-best-chicken-soup-youll-ever-eat">
+
+  <title>The Best Chicken Soup You'll Ever Eat</title>
+
+  <description>
+    <summary>Chicken soup with ginger, turmeric, rosemary, thyme, pearl couscous and peas.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>couscous</tag>
+      <tag>turmeric</tag>
+      <tag>ginger</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>20 minutes</prepTime>
+    <cookTime>35 minutes</cookTime>
+    <totalTime>55 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.ambitiouskitchen.com/the-best-chicken-soup-recipe/">Ambitious Kitchen</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="tablespoon">avocado oil or olive oil</ingredient>
+    <ingredient quantity="6" unit="cloves">of garlic, minced</ingredient>
+    <ingredient quantity="1">yellow onion, diced</ingredient>
+    <ingredient quantity="2">large carrots, thinly sliced</ingredient>
+    <ingredient quantity="2">celery stalks, roughly chopped</ingredient>
+    <ingredient quantity="1" unit="tablespoon">fresh grated ginger</ingredient>
+    <ingredient quantity="1" unit="tablespoon">fresh grated turmeric (or 1 teaspoon ground turmeric)*</ingredient>
+    <ingredient quantity="6" unit="cups">low sodium chicken broth</ingredient>
+    <ingredient quantity="1" unit="pound">boneless skinless chicken breast or thighs</ingredient>
+    <ingredient quantity="1" unit="teaspoon">freshly chopped rosemary</ingredient>
+    <ingredient quantity="1" unit="teaspoon">freshly chopped thyme, stems removed</ingredient>
+    <ingredient quantity="½" unit="teaspoon">salt</ingredient>
+    <ingredient>Freshly ground black pepper</ingredient>
+    <ingredient quantity="1" unit="cup">pearl couscous</ingredient>
+    <ingredient quantity="⅔" unit="cup">frozen peas (optional, but recommended)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place a large dutch oven or pot over medium high heat and add in oil. Once oil is hot, add in garlic, onion, carrots and celery; cook for a few minutes until onion becomes translucent.</step>
+    <step number="2">Next add in grated ginger and grated turmeric. Saute for 30 seconds to let the spices cook a bit, then add in chicken broth, chicken breast, rosemary, thyme, salt and pepper.</step>
+    <step number="3">Bring soup to a boil, then stir in couscous. You’ll want the chicken to be covered by the broth so make sure you stir them down to the bottom.</step>
+    <step number="4">Reduce heat to medium low and simmer uncovered for 20-25 minutes or until chicken is fully cooked.</step>
+    <step number="5">Once chicken is cooked, remove with a slotted spoon and transfer to a cutting board to shred with two forks. Add chicken back to pot then stir in frozen peas. If you find that you don't have enough broth, feel free to add in another cup. Everyone likes their soup differently. Taste and adjust seasonings, if necessary. Enjoy.</step>
+  </preparation>
+
+</recipe>

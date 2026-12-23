@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-sausage-spinach-and-white-bean-soup">
+
+  <title>Slow Cooker Sausage, Spinach and White Bean Soup</title>
+
+  <description>
+    <summary>Slow cooker sausage, spinach and white bean soup.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>soup</tag>
+      <tag>sausage</tag>
+      <tag>white-bean</tag>
+      <tag>spinach</tag>
+      <tag>beans</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>8 hours 5 minutes</cookTime>
+    <totalTime>8 hours 15 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/">Damn Delicious</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="tablespoon">olive oil</ingredient>
+    <ingredient quantity="1">(12.8-ounce) package smoked andouille sausage (thinly sliced)</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic (minced)</ingredient>
+    <ingredient quantity="1">onion (diced)</ingredient>
+    <ingredient quantity="3">carrots (peeled and diced)</ingredient>
+    <ingredient quantity="2">celery ribs (diced)</ingredient>
+    <ingredient quantity="2">(15-ounce) cans Great Northern beans (drained and rinsed)</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">dried oregano</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+    <ingredient quantity="4" unit="cups">chicken broth</ingredient>
+    <ingredient>Kosher salt and freshly ground black pepper (to taste)</ingredient>
+    <ingredient quantity="3" unit="cups">baby spinach</ingredient>
+    <ingredient quantity="1/2" unit="cup">shaved Parmesan</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat olive oil in a large cast iron skillet over medium high heat. Add sausage, and cook, stirring frequently, until lightly browned, about 3-4 minutes.</step>
+    <step number="2">Place sausage, garlic, onion, carrots, celery, beans, oregano and bay leaves into a 6-qt slow cooker; season with salt and pepper, to taste.</step>
+    <step number="3">Stir in chicken broth and 2 cups water. Cover and cook on low heat for 7-8 hours or high heat for 3-4 hours.</step>
+    <step number="4">Stir in spinach until wilted.</step>
+    <step number="5">Serve immediately, topped with Parmesan.</step>
+  </preparation>
+
+</recipe>

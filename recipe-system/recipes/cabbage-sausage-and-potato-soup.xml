@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="cabbage-sausage-and-potato-soup">
+
+  <title>Cabbage, Sausage and Potato Soup</title>
+
+  <description>
+    <summary>Hearty cabbage, kielbasa and potato soup with leeks and carrots.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>pork</tag>
+      <tag>sausage</tag>
+      <tag>cabbage</tag>
+      <tag>potato</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>35 minutes</cookTime>
+    <totalTime>45 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/">Gimme Some Oven</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="pound">kielbasa sausage*, sliced into bite-sized pieces</ingredient>
+    <ingredient quantity="2" unit="tablespoons">extra-virgin olive oil</ingredient>
+    <ingredient quantity="3">medium leeks, sliced into ⅛ inch rounds, white and pale green parts only</ingredient>
+    <ingredient quantity="2">medium carrots, peeled and diced</ingredient>
+    <ingredient quantity="1" unit="stalk">celery, diced</ingredient>
+    <ingredient quantity="1">small green cabbage, chopped into bite-sized pieces</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic, minced</ingredient>
+    <ingredient quantity="6" unit="cups">chicken or vegetable stock</ingredient>
+    <ingredient quantity="1" unit="pound">red potatoes, diced</ingredient>
+    <ingredient quantity="1" unit="tablespoon">Italian seasoning, homemade or store-bought</ingredient>
+    <ingredient quantity="1">bay leaf</ingredient>
+    <ingredient>Kosher salt and freshly-cracked black pepper</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add sausage to a large stockpot and cook over medium-heat for 5-6 minutes, stirring and flipping occasionally, until the sausage is lightly browned. Use a slotted spoon to transfer the sausage to a separate plate, and set aside.</step>
+    <step number="2">Add the olive oil, leeks, carrots and celery to the pan, and stir to combine. Sauté for 5 minutes, stirring occasionally. Then add the cabbage and garlic, and sauté for 4 more minutes, stirring occasionally.</step>
+    <step number="3">Add the stock, potatoes, Italian seasoning, bay leaf, cooked sausage, and stir to combine. Continue cooking until the soup reaches a simmer. Then reduce heat to medium-low, cover, and simmer for 15 minutes, or until the potatoes are cooked and tender.</step>
+    <step number="4">Remove and discard the bay leaf. Taste and season with a few generous pinches of salt and black pepper as needed. (Also, depending on how seasoned your sausage is, feel free to stir in a extra few teaspoons of Italian seasoning if you think it needs some extra flavor. A pinch of crushed red pepper flakes will also help bring out the flavors.)</step>
+    <step number="5">Serve warm. Or refrigerate in sealed containers for up to 3 days, or freeze for up to 3 months.</step>
+  </preparation>
+
+</recipe>

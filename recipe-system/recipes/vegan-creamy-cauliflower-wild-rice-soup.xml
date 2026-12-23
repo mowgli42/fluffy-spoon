@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="vegan-creamy-cauliflower-wild-rice-soup">
+
+  <title>Vegan Creamy Cauliflower Wild Rice Soup</title>
+
+  <description>
+    <summary>Creamy vegan cauliflower and wild rice soup, thickened with blended cashews.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>vegan</tag>
+      <tag>vegetarian</tag>
+      <tag>cauliflower</tag>
+      <tag>wild-rice</tag>
+      <tag>cashew</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>20 minutes</prepTime>
+    <cookTime>1 hour</cookTime>
+    <totalTime>1 hour 20 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.blissfulbasil.com/vegan-creamy-cauliflower-wild-rice-soup/">Blissful Basil</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="cup">uncooked wild rice blend</ingredient>
+    <ingredient quantity="4" unit="cups">fresh or frozen cauliflower florets</ingredient>
+    <ingredient quantity="2" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="1">large white or yellow onion, diced</ingredient>
+    <ingredient quantity="3">medium carrots, peeled and diced</ingredient>
+    <ingredient quantity="3" unit="stalks">celery, trimmed and diced</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">dried thyme or more to taste</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">dried rosemary or more to taste</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic, minced</ingredient>
+    <ingredient quantity="4" unit="cups">low-sodium vegetable broth</ingredient>
+    <ingredient quantity="1 1/2" unit="cups">filtered water</ingredient>
+    <ingredient quantity="2/3" unit="cup">raw cashews, soaked for two hours (unless using a high-speed blender)</ingredient>
+    <ingredient quantity="1/4" unit="cup">nutritional yeast</ingredient>
+    <ingredient quantity="2" unit="tablespoons">fresh lemon juice</ingredient>
+    <ingredient quantity="1 1/2" unit="teaspoons">sea salt, plus more to taste</ingredient>
+    <ingredient>Freshly ground black pepper, to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Cook the rice according to package instructions. Drain and set aside.</step>
+    <step number="2">Meanwhile (about halfway through cooking the rice), bring a large pot of water to a boil. Add the cauliflower florets and boil for 7 to 10 minutes, or until fork-tender. Drain and set aside.</step>
+    <step number="3">While the cauliflower boils, heat the olive oil in a large stockpot or dutch oven over medium-low heat. Add the onion, carrots, celery, thyme, and rosemary. Sauté for about 5 minutes, or until the vegetables just begin to soften, stirring occasionally. Add the garlic and continue to cook for another minute, or until it begins to soften.</step>
+    <step number="4">Stir in the vegetable broth, increase the heat to medium-high, and bring to a boil. Reduce the heat to low, cover, and simmer for 10 minutes.</step>
+    <step number="5">Meanwhile, add the boiled cauliflower to a high-speed blender along with the filtered water, cashews, nutritional yeast, lemon juice, and sea salt. Blend on high for two minutes, or until completely smooth and creamy.</step>
+    <step number="6">Add the cauliflower cream mixture and the cooked rice to the pot of soup and stir to incorporate. Increase the heat to medium-low and continue to simmer for just 5 minutes.</step>
+    <step number="7">Taste and generously season with more sea salt and black pepper to taste. (I usually add another 1 teaspoon of sea salt and lots of freshly ground black pepper.)</step>
+    <step number="8">Serve warm.</step>
+    <step number="9">Leftovers can be refrigerated for up to 5 days or frozen for up to 1 month.</step>
+    <step number="10">If the soup is thicker than desired after refrigerating and reheating, simply whisk in a bit more vegetable broth or filtered water and adjust seasonings as needed.</step>
+  </preparation>
+
+</recipe>

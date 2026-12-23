@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="homestyle-crock-pot-pork-chops">
+
+  <title>Homestyle Crock Pot Pork Chops</title>
+
+  <description>
+    <summary>Pork chops browned and slow-cooked in a seasoned flour and broth gravy.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>2 hours 30 minutes</cookTime>
+    <totalTime>2 hours 40 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.recipesthatcrock.com/homestyle-crock-pot-pork-chops/">Recipes That Crock</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1/2" unit="cup">all-purpose flour</ingredient>
+    <ingredient quantity="1.5" unit="teaspoons">dry mustard</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">salt</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">garlic powder</ingredient>
+    <ingredient quantity="7">boneless pork chops</ingredient>
+    <ingredient quantity="2" unit="Tablespoons">oil</ingredient>
+    <ingredient quantity="10.5" unit="oz">can chicken broth</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Spray your 6-quart crock pot with cooking spray (I used my Hamilton Beach Programmable Insulated Slow Cooker)</step>
+    <step number="2">Mix together your flour, mustard, salt and garlic powder in a bowl</step>
+    <step number="3">Lightly coat your pork chops in flour mixture (set the remaining mixture aside for later)</step>
+    <step number="4">Pour your oil in a skillet and brown your pork chops over medium-high heat</step>
+    <step number="5">Mix your broth with the remaining flour mixture and pour in your crock pot</step>
+    <step number="6">Place your browned pork chops in your crock pot</step>
+    <step number="7">Cover and cook on high for 2 1/2 hours</step>
+  </preparation>
+
+</recipe>

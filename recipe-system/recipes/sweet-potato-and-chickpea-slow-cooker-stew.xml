@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="sweet-potato-and-chickpea-slow-cooker-stew">
+
+  <title>Sweet Potato &amp; Chickpea Slow Cooker Stew</title>
+
+  <description>
+    <summary>Slow cooker sweet potato and chickpea stew with ginger, cumin and spinach.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>vegan</tag>
+      <tag>vegetarian</tag>
+      <tag>chickpea</tag>
+      <tag>sweet-potato</tag>
+      <tag>beans</tag>
+      <tag>stew</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <totalTime>4 hours 15 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://veganpoweredathlete.com/blogs/vegan-recipes/sweet-potato-chickpea-slow-cooker-stew">Vegan Powered Athlete</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">medium yellow onion, chopped</ingredient>
+    <ingredient quantity="2">15 oz cans garbanzo beans, drained</ingredient>
+    <ingredient quantity="1" unit="pound">sweet potatoes, peeled and chopped</ingredient>
+    <ingredient>4-8 cups vegetable broth (enough to cover in slow cooker)</ingredient>
+    <ingredient quantity="1" unit="tablespoon">garlic, minced</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">sea salt or kosher salt</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">black pepper</ingredient>
+    <ingredient quantity="1" unit="teaspoon">grated fresh or ground ginger</ingredient>
+    <ingredient quantity="1 1/2" unit="teaspoon">ground cumin</ingredient>
+    <ingredient quantity="1" unit="teaspoon">ground coriander</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">ground cinnamon</ingredient>
+    <ingredient quantity="4" unit="cups">fresh baby spinach</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Chop and prepare ingredients.</step>
+    <step number="2">Add all the ingredients to slow cooker except spinach.</step>
+    <step number="3">Cook on low for 6-7 hours or high for 3-4 hours.</step>
+    <step number="4">Add in the spinach, stir and cook for another 15 minutes.</step>
+  </preparation>
+
+</recipe>
