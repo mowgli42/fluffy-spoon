@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="red-beans-and-rice-recipe">
+
+  <title>Red Beans and Rice Recipe</title>
+
+  <description>
+    <summary>Cajun red beans with andouille sausage, the trinity and Creole seasoning, served over rice.</summary>
+    <tags>
+      <tag>cajun</tag>
+      <tag>red-beans</tag>
+      <tag>sausage</tag>
+      <tag>beans</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>20 minutes</prepTime>
+    <cookTime>2 hours</cookTime>
+    <totalTime>2 hours 20 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.grandbaby-cakes.com/2015/03/cajun-red-beans-and-rice/">Grandbaby Cakes</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tablespoons">extra virgin olive oil</ingredient>
+    <ingredient quantity="1" unit="cup">finely chopped onions</ingredient>
+    <ingredient quantity="½" unit="cup">finely chopped celery</ingredient>
+    <ingredient quantity="½" unit="cup">finely chopped bell peppers</ingredient>
+    <ingredient quantity="3">andouille sausage links, cut into small pieces</ingredient>
+    <ingredient quantity="1" unit="tablespoon">minced garlic</ingredient>
+    <ingredient quantity="2" unit="cups">chicken stock</ingredient>
+    <ingredient>4-5 cups water</ingredient>
+    <ingredient quantity="1" unit="tablespoon">Worcestershire sauce</ingredient>
+    <ingredient quantity="1" unit="tablespoon">hot sauce</ingredient>
+    <ingredient quantity="1" unit="teaspoon">creole seasoning</ingredient>
+    <ingredient quantity="1" unit="teaspoon">kosher salt</ingredient>
+    <ingredient quantity="⅛" unit="teaspoon">black pepper (up to 1/4 tsp but taste later)</ingredient>
+    <ingredient quantity="1" unit="pound">dried red beans (already soaked overnight and drained)</ingredient>
+    <ingredient>Cooked rice to serve with beans</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a large pot, heat olive oil over medium heat. Add chopped onions, celery and bell peppers and cook about 10-12 minutes or until they begin to caramelize and tenderize. Next add in sausage and brown for about 4-5 minutes. Add in minced garlic and cook for 1 minute making sure not to burn.</step>
+    <step number="2">Turn heat up to medium high and add chicken stock, water, worcestershire sauce, hot sauce, creole seasoning, salt and pepper then stir in red beans.</step>
+    <step number="3">Bring liquid to a boil then turn heat down to medium low, cover with lid and cook for 2 1/2 - 3 hours or until beans are tender and liquid as thickened. Check flavor of beans and season with salt and pepper to taste if necessary, stir and turn off heat.</step>
+    <step number="4">Let cool for 15 minutes and allow beans to continue thickening. Serve with rice.</step>
+  </preparation>
+
+</recipe>

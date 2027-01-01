@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-kalua-pork">
+
+  <title>Instant Pot Kalua Pork</title>
+
+  <description>
+    <summary>Now you can make this tender and juicy Hawaiian Instant Pot Kalua Pork with cabbage at home, no imu (underground pit) required!</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>kalua-pork</tag>
+      <tag>pork</tag>
+      <tag>hawaiian</tag>
+      <tag>cabbage</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>90 minutes</cookTime>
+    <totalTime>100 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://cookingwithcurls.com/2017/04/06/instant-pot-kalua-pork/">Cooking with Curls</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="5" unit="pounds">pork butt (bone removed and cut into large chunks)</ingredient>
+    <ingredient quantity="1" unit="tablespoon">Red Alaea Hawaiian Sea Salt</ingredient>
+    <ingredient quantity="1" unit="teaspoon">smoked paprika (or substitute liquid smoke if preferred)</ingredient>
+    <ingredient quantity="1" unit="cup">water</ingredient>
+    <ingredient quantity="1" unit="head">green cabbage (cut into wedges)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Remove the bone from pork butt/shoulder and cut pork into large chunks.</step>
+    <step number="2">Mix the Alaea sea salt and smoked paprika together in a small bowl.</step>
+    <step number="3">Sprinkle salt mixture over the pork and rub in to thoroughly coat.</step>
+    <step number="4">Place pork into the Instant Pot liner and add water.</step>
+    <step number="5">Secure the lid, select Manual and adjust time to 90 minutes. *it will take 15 to 20 minutes for the pressure cooker to build pressure and start cooking*</step>
+    <step number="6">When Instant Pot beeps, push the cancel/keep warm button and allow pressure to release naturally.</step>
+    <step number="7">When the pressure is released move the pork to a bowl. Cover to keep warm.</step>
+    <step number="8">Add the cabbage wedges to the juices in the Instant Pot, stir to coat.</step>
+    <step number="9">Select Manual and adjust time to 3 minutes on high pressure.</step>
+    <step number="10">When the pot beeps, release the pressure manually.</step>
+    <step number="11">Add the cabbage to the pork and stir to combine.</step>
+    <step number="12">Serve on hamburger buns with rice and Hawaiian potato mac salad on the side.</step>
+  </preparation>
+
+</recipe>

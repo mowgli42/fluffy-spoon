@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-smoked-turkey-sausage-white-bean-vegetable-soup">
+
+  <title>Instant Pot White Bean Soup with Sausage and Vegetables</title>
+
+  <description>
+    <summary>This Instant Pot soup recipe is easy, delicious and hassle-free. Made with smoked sausage, white beans, and vegetables with an herb-infused broth.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>soup</tag>
+      <tag>white-beans</tag>
+      <tag>turkey-sausage</tag>
+      <tag>high-fiber</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>5</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>40 minutes</cookTime>
+    <totalTime>50 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.goodinthesimple.com/instant-pot-smoked-sausage-white-bean-vegetable-soup/">Good in the Simple</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="lb">bag dry navy beans (or other white beans of choice, soaked for several hours* (see notes))</ingredient>
+    <ingredient quantity="1-2" unit="tbsp">olive oil</ingredient>
+    <ingredient quantity="14" unit="oz">smoked turkey sausage (sliced into medallions)</ingredient>
+    <ingredient quantity="1/2">onion (diced)</ingredient>
+    <ingredient quantity="2" unit="cloves">garlic (minced)</ingredient>
+    <ingredient quantity="3">carrots (peeled and chopped)</ingredient>
+    <ingredient quantity="2" unit="stalks">celery (chopped)</ingredient>
+    <ingredient quantity="1" unit="tsp">fresh thyme (chopped)</ingredient>
+    <ingredient quantity="2" unit="tsp">fresh rosemary (chopped)</ingredient>
+    <ingredient quantity="7" unit="cups">vegetable broth</ingredient>
+    <ingredient quantity="3" unit="cups">fresh baby spinach</ingredient>
+    <ingredient quantity="1" unit="tsp">salt (plus more to taste)</ingredient>
+    <ingredient quantity="1/4" unit="tsp">black pepper</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Using the saute function, add olive oil and cook sausage until browned.</step>
+    <step number="2">Add onions and saute until translucent. Add garlic and saute for one minute. Turn saute off.</step>
+    <step number="3">Rinse the beans and add them to the pot, along with all remaining ingredients.</step>
+    <step number="4">Set to pressure cook (manual) on high for 20 minutes.</step>
+    <step number="5">When finished, quick release the steam valve.</step>
+    <step number="6">Open and season with additional salt and/or pepper to taste.</step>
+    <step number="7">To thicken the soup, use a wooden spoon to smash some of the beans against the side of the pot.</step>
+    <step number="8">Serve with warm, crusty bread.</step>
+  </preparation>
+
+</recipe>

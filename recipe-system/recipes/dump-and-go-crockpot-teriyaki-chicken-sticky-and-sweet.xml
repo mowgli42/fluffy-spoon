@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="dump-and-go-crockpot-teriyaki-chicken-sticky-and-sweet">
+
+  <title>Dump-and-Go Crockpot Teriyaki Chicken (Sticky &amp; Sweet)</title>
+
+  <description>
+    <summary>Dump-and-go crockpot teriyaki chicken with broccoli, thickened with a cornstarch slurry.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>teriyaki</tag>
+      <tag>broccoli</tag>
+      <tag>asian</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://thenatureofhome.com/best-dump-and-go-crockpot-teriyaki-chicken-no-watery-sauce/">The Nature of Home</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lbs">Boneless Skinless Chicken Breasts (or Thighs)</ingredient>
+    <ingredient quantity="1" unit="cup">Teriyaki Sauce (Thick style recommended, like Soy Vay)</ingredient>
+    <ingredient quantity="2" unit="cloves">Garlic (minced (Optional flavor booster))</ingredient>
+    <ingredient quantity="1" unit="tsp">Fresh Ginger (grated (Optional flavor booster))</ingredient>
+    <ingredient quantity="3" unit="cups">Broccoli Florets (Fresh, cut small)</ingredient>
+    <ingredient quantity="2" unit="tbsp">Cornstarch (For the slurry)</ingredient>
+    <ingredient quantity="2" unit="tbsp">Cold Water (For the slurry)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">The "Dump": Place the chicken breasts in the bottom of a 6-quart slow cooker. Pour the teriyaki sauce over the chicken. (Optional: Add garlic and ginger now for extra flavor).</step>
+    <step number="2">Cook: Cover and cook on LOW for 6-7 hours or HIGH for 3-4 hours.</step>
+    <step number="3">Shred: Remove the chicken to a plate (or shred directly in the pot if you don't mind messy sauce). Use two forks or meat claws to shred the chicken into bite-sized chunks.</step>
+    <step number="4">Thicken (The Crucial Step): In a small bowl, whisk the cornstarch and cold water until smooth. Stir this mixture into the hot bubbling sauce in the slow cooker.</step>
+    <step number="5">Add Veggies: Add the shredded chicken back into the pot. Stir in the broccoli florets. Cover and cook on HIGH for 20-30 minutes just until the broccoli is tender-crisp and the sauce has thickened into a glaze.</step>
+    <step number="6">Serve: Serve hot over white rice, garnished with sesame seeds and green onions.</step>
+  </preparation>
+
+</recipe>

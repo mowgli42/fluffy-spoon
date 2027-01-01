@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-bbq-pulled-pork-greek-yogurt-slaw">
+
+  <title>Instant Pot BBQ Pulled Pork with Greek Yogurt Slaw</title>
+
+  <description>
+    <summary>Diet root beer–braised pork tenderloin with Greek yogurt slaw and sugar-free BBQ sauce. Serves 4. Per serving: 1 Fueling (optional), 1 Lean, 3 Green, 3 Condiments. Total time 75 minutes. &quot;Pinch stevia&quot; as printed (no numeric amount).</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>pork</tag>
+      <tag>instant-pot</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>75 minutes</totalTime>
+    <difficulty>medium</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212383/">Optavia Pinterest board</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="1½ lb">pork tenderloin, cut in half</ingredient>
+    <ingredient>cooking spray</ingredient>
+    <ingredient quantity="1" unit="12 oz. can">diet root beer</ingredient>
+    <ingredient quantity="3" unit="cups">shredded green cabbage</ingredient>
+    <ingredient quantity="3" unit="cups">shredded red cabbage</ingredient>
+    <ingredient quantity="½" unit="cup">plain low-fat Greek yogurt</ingredient>
+    <ingredient quantity="1" unit="Tbsp">apple cider vinegar</ingredient>
+    <ingredient quantity="2" unit="tsp">lemon juice</ingredient>
+    <ingredient quantity="1" unit="tsp">Dijon mustard</ingredient>
+    <ingredient quantity="¼" unit="tsp">celery salt</ingredient>
+    <ingredient>Pinch stevia</ingredient>
+    <ingredient quantity="½" unit="cup">sugar-free barbecue sauce</ingredient>
+    <ingredient>Optional: 4 sachets OPTAVIA Buttermilk Cheddar Herb Biscuit</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Spray inside of Instant Pot with cooking spray. Set to high sauté setting, and brown pork pieces on all sides, about 3 minutes per side.</step>
+    <step number="2">Add diet root beer, secure lid and close pressure valve. Set to 60 minutes at high pressure. Allow pressure to release naturally before opening.</step>
+    <step number="3">Meanwhile, prepare slaw. In a medium-sized bowl, combine the next eight ingredients.</step>
+    <step number="4">Discard liquid from Instant Pot, transfer pork to a bowl, and shred. Add barbecue sauce and toss to combine.</step>
+    <step number="5">Optional: Bake Buttermilk Cheddar Herb Biscuits according to package directions. Serve pulled pork and slaw atop biscuits or serve without biscuit.</step>
+  </preparation>
+
+</recipe>

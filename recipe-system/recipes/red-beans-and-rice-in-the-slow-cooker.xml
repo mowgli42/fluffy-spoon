@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="red-beans-and-rice-in-the-slow-cooker">
+
+  <title>Red Beans and Rice in the Slow Cooker</title>
+
+  <description>
+    <summary>Slow cooker red beans with chicken andouille sausage, served over rice.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>red-beans</tag>
+      <tag>chicken-sausage</tag>
+      <tag>beans</tag>
+      <tag>cajun</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>10</servings>
+    <prepTime>12 minutes</prepTime>
+    <cookTime>6 hours</cookTime>
+    <totalTime>8 hours 45 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.apinchofhealthy.com/red-beans-and-rice-in-the-slow-cooker/">A Pinch of Healthy</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">medium onion (diced)</ingredient>
+    <ingredient quantity="1">bell pepper (diced)</ingredient>
+    <ingredient quantity="3">celery stalks (chopped)</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic (minced)</ingredient>
+    <ingredient quantity="1" unit="pounds">¼ chicken andouille sausage (cut into thin slices, I used Amylu brand)</ingredient>
+    <ingredient quantity="1" unit="pound">dry red kidney beans</ingredient>
+    <ingredient quantity="1" unit="tsp">salt (or more to taste)</ingredient>
+    <ingredient quantity="1/2" unit="tsp">black pepper</ingredient>
+    <ingredient quantity="1/4" unit="tsp">white pepper (optional)</ingredient>
+    <ingredient quantity="1" unit="tsp">hot sauce (I used Texas Pete)</ingredient>
+    <ingredient quantity="1" unit="tsp">fresh thyme (or ½ tsp dried thyme)</ingredient>
+    <ingredient quantity="2" unit="leaves">bay</ingredient>
+    <ingredient quantity="7" unit="cups">water</ingredient>
+    <ingredient quantity="10" unit="cups">cooked rice</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Rinse the kidney beans and drain.</step>
+    <step number="2">Add all the ingredients (except the rice) to the slow cooker.</step>
+    <step number="3">Set the slow cooker to low and cook for either 6 hours on high or 10 hours on low (total).</step>
+    <step number="4">Optional: When there is one hour remaining, use a potato masher to go in and mash up some of the beans, then let it cook the remaining hour.</step>
+    <step number="5">Cook the rice in a separate pot, according to package directions. I used white jasmine rice and cooked it in my rice cooker.</step>
+    <step number="6">Serve with 1 cup rice in each serving.</step>
+  </preparation>
+
+</recipe>

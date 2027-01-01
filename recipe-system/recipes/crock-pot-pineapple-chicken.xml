@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crock-pot-pineapple-chicken">
+
+  <title>Crock Pot Pineapple Chicken</title>
+
+  <description>
+    <summary>Crock pot shredded chicken with teriyaki, soy sauce and pineapple chunks.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>pineapple</tag>
+      <tag>teriyaki</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>3 hours</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://easyfamilyrecipes.com/crock-pot-pineapple-chicken/">Easy Family Recipes</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lbs">chicken breast (boneless, skinless)</ingredient>
+    <ingredient quantity="1" unit="cup">teriyaki sauce</ingredient>
+    <ingredient quantity="2" unit="tbsp">soy sauce</ingredient>
+    <ingredient quantity="20" unit="oz">pineapple chunks, drained ((1 can))</ingredient>
+    <ingredient quantity="4" unit="cloves">garlic (pressed)</ingredient>
+    <ingredient quantity="1/4" unit="cup">green onion (chopped)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place the chicken in the slow cooker.</step>
+    <step number="2">Pour the teriyaki sauce, soy sauce, and pressed garlic over the chicken.</step>
+    <step number="3">Top with the pineapple chunks.</step>
+    <step number="4">Cook on high for 2.5-3 hours or on low for 3.5-4 hours.</step>
+    <step number="5">Once done, remove chicken, shred with two forks and then return to the Crock Pot and mix with the sauce.</step>
+    <step number="6">Top with green onions and serve warm. Enjoy!</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crockpot-maple-mustard-chicken-drumsticks">
+
+  <title>Crockpot Maple + Mustard Chicken Drumsticks</title>
+
+  <description>
+    <summary>Chicken drumsticks slow-cooked in a maple, Dijon mustard and apple cider vinegar sauce.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>paleo</tag>
+      <tag>clean-eating</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>5</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>6 hours</cookTime>
+    <totalTime>6 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://cleanfoodcrush.com/these-crockpot-maple-mustard-chicken-drumsticks-are-insanely-good/">Clean Food Crush</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lbs">chicken drumsticks</ingredient>
+    <ingredient quantity="1/2" unit="cup">Dijon mustard</ingredient>
+    <ingredient quantity="1/4" unit="cup">maple syrup</ingredient>
+    <ingredient quantity="1" unit="Tbsp">apple cider vinegar</ingredient>
+    <ingredient quantity="1/2" unit="cup">low sodium or homemade chicken broth/stock</ingredient>
+    <ingredient>sea salt and fresh ground black pepper (to taste)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a medium glass mixing bowl, whisk together mustard, maple syrup, and ACV.</step>
+    <step number="2">Season and rub the drumsticks with sea salt and fresh ground black pepper, to your taste.</step>
+    <step number="3">Place the drumsticks into your slow cooker and pour sauce over.</step>
+    <step number="4">Gently toss to get your drumsticks well coated.</step>
+    <step number="5">Pour your broth into your slow cooker.</step>
+    <step number="6">Cover and cook on HIGH 3-4 hours, or on LOW 6-8 hours. (I prefer the LOW setting)</step>
+    <step number="7">Once cooked through, pour your cooked sauce from the bottom of the slow cooker into a blender, and blend until smooth.</step>
+    <step number="8">Serve drumsticks and sauce on top of cooked brown rice and enjoy!</step>
+  </preparation>
+
+</recipe>

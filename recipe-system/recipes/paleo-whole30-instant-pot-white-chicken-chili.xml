@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="paleo-whole30-instant-pot-white-chicken-chili">
+
+  <title>Paleo Whole30 Instant Pot White Chicken Chili</title>
+
+  <description>
+    <summary>Paleo Whole30 Instant Pot White Chicken Chili</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>chicken</tag>
+      <tag>chili</tag>
+      <tag>paleo</tag>
+      <tag>whole30</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>17 minutes</cookTime>
+    <totalTime>22 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.jaysbakingmecrazy.com/2018/09/09/paleo-whole30-instant-pot-white-chicken-chili/">jaysbakingmecrazy</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tablespoons">avocado oil</ingredient>
+    <ingredient quantity="1">onion, diced*</ingredient>
+    <ingredient quantity="1" unit="pound">boneless skinless chicken thighs</ingredient>
+    <ingredient quantity="10" unit="ounces">cauliflower rice*</ingredient>
+    <ingredient quantity="2">medium yukon gold potatoes, chopped</ingredient>
+    <ingredient quantity="1" unit="clove">garlic, minced*</ingredient>
+    <ingredient quantity="4" unit="cups">chicken broth</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">black pepper</ingredient>
+    <ingredient quantity="1" unit="teaspoon">salt</ingredient>
+    <ingredient quantity="1" unit="teaspoon">chili powder (I used chipotle chili powder)</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">cumin</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Press the saute button on your Instant Pot and drizzle in the oil. Add in the diced onion and cook for 5 minutes.</step>
+    <step number="2">Press the Keep Warm/Cancel button, add in the chicken, cauliflower rice, potatoes, garlic, broth, pepper, salt, chili powder, and cumin and stir. Secure the lid. Close the pressure valve, press the Pressure Cook/Manual button and use the +/- button to adjust the time to 12 minutes.</step>
+    <step number="3">Allow the cooking cycle to complete and then quick release the pressure valve and remove the lid once the pin has dropped. Use an immersion blender to briefly blend a couple areas of the bowl so that some of the mixture is pureed, but the rest remain chunky. Do this until your desired texture is reached.</step>
+    <step number="4">Garnish and serve warm.</step>
+  </preparation>
+
+</recipe>

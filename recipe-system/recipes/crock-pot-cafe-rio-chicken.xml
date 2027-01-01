@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crock-pot-cafe-rio-chicken">
+
+  <title>Crock Pot Cafe Rio Chicken</title>
+
+  <description>
+    <summary>Copycat Cafe Rio shredded chicken slow-cooked with zesty vinaigrette, lime, cumin and chili powder.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>mexican</tag>
+      <tag>main-course</tag>
+      <tag>meal-prep</tag>
+    </tags>
+  </description>
+
+  <source url="http://www.nobiggie.net/crock-pot-cafe-rio-chicken/">No Biggie</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient>4-6 chicken breasts (boneless + skinless)</ingredient>
+    <ingredient quantity="1" unit="bottle">Zesty Vinaigrette Dressing</ingredient>
+    <ingredient>the juice of one lime</ingredient>
+    <ingredient quantity="1 1/2" unit="tablespoon">Cumin</ingredient>
+    <ingredient quantity="1" unit="tablespoon">Chili powder</ingredient>
+    <ingredient quantity="1" unit="teaspoon">minced garlic (about 2 - 3 cloves)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Put the uncooked chicken breasts in the crock pot. Pour the full bottle of salad dressing and your lime juice over the chicken. Sprinkle the rest of the ingredients over the top and mix them in a bit with a spoon.</step>
+    <step number="2">Cover your crock pot with the lid and cook on high for 4 hours.</step>
+    <step number="3">Remove all the chicken breasts from the crock pot and let cool.</step>
+    <step number="4">Shred the chicken breasts and move to a glass bowl.</step>
+    <step number="5">Pour most of the liquid over the shredded chicken.</step>
+    <step number="6">Serve the chicken warm in a burrito, a burrito bowl, a salad or in an enchilada.</step>
+    <step number="7">Enjoy!</step>
+  </preparation>
+
+</recipe>

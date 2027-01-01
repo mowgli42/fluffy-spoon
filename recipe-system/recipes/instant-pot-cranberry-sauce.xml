@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-cranberry-sauce">
+
+  <title>Crockpot Express Cranberry Sauce</title>
+
+  <description>
+    <summary>The perfect combination of tart and sweet, Crockpot Express Cranberry Sauce is an easy side dish for Thanksgiving or Christmas that's ready in minutes.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>cranberry-sauce</tag>
+      <tag>side-dish</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>3 minutes</cookTime>
+    <totalTime>8 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://simpleandseasonal.com/crockpot-express-cranberry-sauce/">Simple and Seasonal</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="bag">(12 oz) fresh cranberries</ingredient>
+    <ingredient quantity="1/3" unit="cup">orange juice (juice from one large orange)</ingredient>
+    <ingredient quantity="1" unit="tsp">orange zest</ingredient>
+    <ingredient quantity="1/4" unit="tsp">cinnamon</ingredient>
+    <ingredient quantity="1/8" unit="tsp">nutmeg</ingredient>
+    <ingredient quantity="1" unit="cup">sugar</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add the cranberries, freshly squeezed orange juice, zest and spices to the inner pot. Stir to combine.</step>
+    <step number="2">Pour the sugar over the top of the berries. DO NOT STIR.</step>
+    <step number="3">Close and lock the lid, turning the steam release valve to closed. Press Steam and adjust time down to 3 minutes. (high pressure) Press Start/Stop.</step>
+    <step number="4">When cooking cycle is ended, allow 5 minutes of natural pressure release. Do not do a quick release right away, as the berries get foamy while cooking. After 5 minutes, carefully release the pressure in intermittent bursts to avoid a mess.</step>
+    <step number="5">Open the lid, stir and mash any large berries gently with a spatula. Taste to check for your preferred sweetness. If it's not sweet enough for you, stir in more sugar 1 tbsp at a time, tasting as you go. Remove to cool and store in the refrigerator until ready to serve. Garnish with fresh orange zest.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slowcooker-rotisserie-chicken">
+
+  <title>Slowcooker Rotisserie Chicken</title>
+
+  <description>
+    <summary>Whole chicken cooked in the slow cooker on foil balls, optionally crisped under the broiler.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>paleo</tag>
+      <tag>whole30</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>5 hours</cookTime>
+    <totalTime>5 hours 5 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.ourpaleolife.com/slowcooker-rotisserie-chicken/">Our Paleo Life</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="Whole">Chicken, neck, organs, etc removed</ingredient>
+    <ingredient>Avocado Oil, or light olive oil</ingredient>
+    <ingredient>Salt, to taste</ingredient>
+    <ingredient>Ground Black Pepper, to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Take 4 squares of tin foil and loosely ball them up. Place them in the bottom of the slow cooker. Set aside.</step>
+    <step number="2">Rinse the chicken inside and out and pat dry. Coat the dry chicken with some oil and then generously coat with salt and pepper. Put the seasoned chicken on the foil boils and place the lid on the slowcooker.</step>
+    <step number="3">Set it on HIGH for 4-5 hours or LOW for 6-8 hours. Baste halfway through.</step>
+    <step number="4">Optional, but recommended if you have the time: Remove the chicken (carefully, it will be fall-apart-tender) from the slow cooker and place on a foil-lined broiler pan. Finish the chicken under the broiler (on LOW) to crisp it up a little bit. Let sit for 5-10 minutes before carving.</step>
+  </preparation>
+
+</recipe>

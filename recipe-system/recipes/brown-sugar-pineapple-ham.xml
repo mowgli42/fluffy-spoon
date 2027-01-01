@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="brown-sugar-pineapple-ham">
+
+  <title>Brown Sugar Pineapple Ham</title>
+
+  <description>
+    <summary>Bone-in or boneless ham slow-cooked with crushed pineapple, brown sugar, cinnamon, nutmeg and ginger.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>ham</tag>
+      <tag>pork</tag>
+      <tag>pineapple</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>16</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>3 hours</cookTime>
+    <totalTime>3 hours 15 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://kitchenfunwithmy3sons.com/slow-cooker-brown-sugar-pineapple-ham/">Kitchen Fun With My 3 Sons</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">8-9 pound ham</ingredient>
+    <ingredient quantity="1">20 ounce can crushed pineapple</ingredient>
+    <ingredient quantity="1" unit="cup">brown sugar</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">cinnamon</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">nutmeg</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">ground ginger</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add the ham to the slow cooker and pat dry with paper towels.</step>
+    <step number="2">Pour over half the can of the crushed pineapple.</step>
+    <step number="3">Mix the brown sugar with the spices and add it over the ham.</step>
+    <step number="4">Reserve the rest of the pineapple for topping when the ham is served.</step>
+    <step number="5">Cook on low for three hours.</step>
+  </preparation>
+
+</recipe>

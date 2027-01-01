@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crock-pot-sweet-and-sour-pork-loin-with-fresh-pineapple">
+
+  <title>Crock Pot Sweet &amp; Sour Pork Loin with Fresh Pineapple</title>
+
+  <description>
+    <summary>Pork loin slow-cooked with fresh pineapple in a sweet and sour honey, vinegar and soy sauce.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>pineapple</tag>
+      <tag>sweet-and-sour</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>6 hours</cookTime>
+    <totalTime>5 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.asouthernsoul.com/2017/01/crock-pot-sweet-sour-pork-loin-with-pineapple.html">A Southern Soul</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">- 3 pound pork loin roast</ingredient>
+    <ingredient quantity="2" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="1">onion - sliced</ingredient>
+    <ingredient quantity="3/4" unit="cup">apple cider vinegar</ingredient>
+    <ingredient quantity="1/4" unit="cup">low sodium soy sauce</ingredient>
+    <ingredient quantity="1/2" unit="cup">honey</ingredient>
+    <ingredient quantity="1/2" unit="cup">brown sugar</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic - minced</ingredient>
+    <ingredient quantity="2" unit="teaspoons">salt</ingredient>
+    <ingredient quantity="1" unit="teaspoon">red pepper flakes</ingredient>
+    <ingredient quantity="2" unit="cups">fresh chunk pineapple</ingredient>
+    <ingredient>Slurry thickener - 2 teaspoons corn starch mixed with 2 teaspoons cold water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat olive oil in a cast iron or heavy bottom skillet. Salt and pepper all sides of pork roast and sear in skillet. Remove and place in crock pot. Sear onions in hot pan until slightly browned. Place onions in crock pot with pork loin.</step>
+    <step number="2">In a medium size bowl, mix apple cider, soy sauce, honey, brown sugar, garlic, salt and red pepper. Pour over roast. Place pineapple chunks around pork and cover with lid. Cook on HIGH for 5 hours or LOW for 7.</step>
+    <step number="3">When done, remove pork and pineapple from the slow cooker and place them on serving platter. Turn the slow cooker on high, add the cornstarch slurry, and stir to mix well. As the mixture starts to bubble, keep stirring until the desired thickness is achieved. Spoon gravy over pork loin and serve.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="anti-inflammatory-turmeric-chicken-soup-whole30-paleo-gf">
+
+  <title>Anti Inflammatory Turmeric Chicken Soup (Whole30 + Paleo + GF)</title>
+
+  <description>
+    <summary>Anti-inflammatory turmeric chicken soup with leeks, coconut milk and peas.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>turmeric</tag>
+      <tag>coconut-milk</tag>
+      <tag>paleo</tag>
+      <tag>whole30</tag>
+      <tag>gluten-free</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>5</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>45 minutes</cookTime>
+    <totalTime>1 hour</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://nyssaskitchen.com/anti-inflammatory-turmeric-chicken-soup/">Nyssa's Kitchen</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1/4" unit="cup">olive oil</ingredient>
+    <ingredient quantity="1">medium onion, diced</ingredient>
+    <ingredient quantity="1">large leek, white and light green parts only, halved lengthwise, and thinly sliced</ingredient>
+    <ingredient quantity="3">large carrots, thinly sliced or diced</ingredient>
+    <ingredient quantity="3" unit="stalks">celery, thinly sliced or diced</ingredient>
+    <ingredient quantity="1" unit="teaspoon">kosher salt</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic, chopped</ingredient>
+    <ingredient quantity="1" unit="teaspoon">turmeric</ingredient>
+    <ingredient quantity="1" unit="teaspoon">poultry seasoning</ingredient>
+    <ingredient quantity="6" unit="cups">chicken broth</ingredient>
+    <ingredient quantity="1">13.5 ounce can coconut milk</ingredient>
+    <ingredient quantity="1 1/4" unit="pounds">boneless skinless chicken breasts or thighs</ingredient>
+    <ingredient quantity="1">10 ounce bag frozen peas (optional)</ingredient>
+    <ingredient quantity="1/4" unit="cup">chopped fresh parsley</ingredient>
+    <ingredient>Salt and pepper, to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat olive oil over medium heat in a large soup pot. Add onions, leeks, carrots, celery, and 1 teaspoon kosher salt and sauté, stirring occasionally, until leeks are soft and starting to caramelize, for 14-16 minutes.</step>
+    <step number="2">Add chopped garlic, turmeric, and poultry seasoning and continue to sauté for another 2-3 minutes, stirring frequently, until spices and garlic are fragrant.</step>
+    <step number="3">Add broth, coconut milk, and raw chicken to the pot, scraping up any stuck-on bits, and bring to a simmer. Do not allow to come to a full boil or the coconut milk may split. Make sure the chicken is submerged beneath the broth and partially cover. Simmer on low until the chicken is cooked through and veggies are tender – about 15-20 minutes.</step>
+    <step number="4">Take off the lid from the soup and remove the chicken to a cutting board to cool slightly. Cut into bite sized pieces or shred using two forks. Return chicken to the pot along with frozen peas (if using) and fresh parsley. Bring back to a slow simmer and allow chicken to warm through and peas to cook – just until bright green and soft.</step>
+    <step number="5">Season to taste with salt and pepper and serve garnished with some extra parsley if desired. Enjoy!</step>
+  </preparation>
+
+</recipe>

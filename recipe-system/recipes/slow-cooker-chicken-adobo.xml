@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-chicken-adobo">
+
+  <title>Slow Cooker Chicken Adobo</title>
+
+  <description>
+    <summary>Filipino chicken adobo slow-cooked in vinegar, soy sauce, garlic, peppercorns and bay leaves.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>filipino</tag>
+      <tag>main-course</tag>
+      <tag>meal-prep</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>5 hours</cookTime>
+    <totalTime>5 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.manilaspoon.com/2016/04/slow-cooker-chicken-adobo.html?m=1">Manila Spoon</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="3" unit="pounds">chicken pieces, ((like thighs and drumsticks))</ingredient>
+    <ingredient quantity="2" unit="tbsp">cooking oil of choice</ingredient>
+    <ingredient quantity="½" unit="cup">white vinegar, ((preferably the Cane Vinegar from the Philippines))</ingredient>
+    <ingredient quantity="⅓" unit="cup">soy sauce</ingredient>
+    <ingredient quantity="1" unit="whole">garlic, (cloves separated, crushed, left unpeeled or peeled)</ingredient>
+    <ingredient quantity="2" unit="tsp">whole black peppercorns, ( (or freshly ground pepper – to taste))</ingredient>
+    <ingredient quantity="3" unit="pieces">dried bay leaves</ingredient>
+    <ingredient quantity="1" unit="tbsp">sugar or to taste, ((for those who prefer a slightly sweeter Adobo but leave out if doing low-carb))</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat the oil in a large frying pan over medium heat. Brown all the chicken pieces in batches. This step is highly suggested for depth of flavor and to lessen grease accumulation over all. If in a hurry, simply place the chicken pieces in the slow cooker. Alternatively, you can use skinless chicken pieces to avoid the browning process.</step>
+    <step number="2">Mix together the vinegar and soy sauce. Place the browned chicken pieces in the slow cooker. Pour the vinegar mixture all over the chicken. Evenly distribute the garlic, peppercorns and bay leaves. If you don’t fancy picking out the peppercorns on your plate, feel free to replace with freshly ground pepper but adjust the amount to your taste preference (a teaspoon to begin with). Cook on low for 5-6 hours or until chicken is tender.</step>
+    <step number="3">For a slightly sweeter adobo, add the sugar to the vinegar mixture or towards the end you can also sprinkle the sugar all over and gently stir it in. Serve with freshly cooked rice. Can be made a day or 2 ahead.</step>
+  </preparation>
+
+</recipe>

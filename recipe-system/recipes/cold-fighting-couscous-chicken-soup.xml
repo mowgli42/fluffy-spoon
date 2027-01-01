@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="cold-fighting-couscous-chicken-soup">
+
+  <title>Cold-Fighting Couscous Chicken Soup</title>
+
+  <description>
+    <summary>Bright chicken soup with lemongrass, ginger, turmeric and pearl couscous (stovetop and Instant Pot directions).</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>couscous</tag>
+      <tag>lemongrass</tag>
+      <tag>ginger</tag>
+      <tag>instant-pot</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>20 minutes</cookTime>
+    <totalTime>35 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://soupaddict.com/2015/01/couscous-chicken-soup/">SoupAddict</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="cup">chopped onions (about 1/2 of a medium)</ingredient>
+    <ingredient quantity="3/4" unit="cup">sliced leeks (about 1 medium, white and light green parts only)</ingredient>
+    <ingredient quantity="1/2" unit="cup">sliced carrots (about 1 medium)</ingredient>
+    <ingredient quantity="1/2" unit="cup">chopped celery (about 2 ribs)</ingredient>
+    <ingredient quantity="1" unit="tablespoon">minced ginger</ingredient>
+    <ingredient quantity="1" unit="tablespoon">minced lemongrass (or paste)</ingredient>
+    <ingredient quantity="2" unit="cloves">minced garlic</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">ground turmeric</ingredient>
+    <ingredient quantity="4" unit="cups">chicken stock</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">Better Than Bouillon chicken seasoning ((optional))</ingredient>
+    <ingredient quantity="8" unit="ounces">cooked, shredded chicken (FOR STOVE TOP VERSION) ( (rotisserie chicken is great))</ingredient>
+    <ingredient quantity="3/4" unit="pound">raw chicken breasts (FOR INSTANT POT VERSION)</ingredient>
+    <ingredient quantity="1" unit="cup">pearl couscous</ingredient>
+    <ingredient quantity="1/2">of a lemon</ingredient>
+    <ingredient>salt and pepper</ingredient>
+    <ingredient>chopped fresh parsley for garnish</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">[Stove Top Directions:] Heat one tablespoon of the stock in a 4 to 5 quart Dutch oven or stock pot over medium. When it begins to sizzle, add the onions, leeks, carrots, and celery. Saute until the vegetables are soft, about 6 minutes. Stir in the ginger, lemongrass, and garlic, and heat until aromatic. Sprinkle the turmeric over the vegetables and stir.</step>
+    <step number="2">Add the stock, chicken, and couscous, and bring to a light boil. Reduce heat to maintain a gentle simmer; cook for 15 minutes. Squeeze the half lemon into the soup, taste, and season with salt and pepper to your liking. Top with parsley before serving.</step>
+    <step number="3">[Instant Pot Directions:] Turn on the Saute function on your IP. Add the oil and heat until shimmering. Add the onions, leeks, celery, and carrots, and saute until all are soft, about 8 minutes. Stir in the ginger, lemongrass, and garlic, and heat through until fragrant. Sprinkle the turmeric over the vegetables and stir. Turn off the unit.</step>
+    <step number="4">Add the chicken broth, Better Than Bouillon (if using), and couscous. Lay the chicken breasts in the pot.</step>
+    <step number="5">Secure the lid and make sure the valve is set to Sealing. Set the Instant Pot to manual high pressure, for 5 minutes. When the cooking is finish, allow to naturally release for 7 minutes, then carefully quick release the remaining pressure.</step>
+    <step number="6">Remove the chicken breasts from the pot and shred with two forks (or chop). Return the chicken to the soup. Squeeze the lemon over the soup (taking care to catch the seeds), and add the parsley. Taste, and season with salt and pepper to your liking.</step>
+  </preparation>
+
+</recipe>

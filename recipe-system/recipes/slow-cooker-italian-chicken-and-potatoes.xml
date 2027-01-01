@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-italian-chicken-and-potatoes">
+
+  <title>Slow Cooker Italian Chicken and Potatoes</title>
+
+  <description>
+    <summary>Chicken breasts and potatoes tossed with oil and Italian seasoning, slow-cooked until tender.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>potato</tag>
+      <tag>italian</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <totalTime>4 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://therecipecritic.com/2016/12/slow-cooker-italian-chicken-potatoes/">The Recipe Critic</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient>1½ pounds boneless skinless chicken breasts</ingredient>
+    <ingredient quantity="3" unit="cups">chopped 1 1/2 inch potatoes</ingredient>
+    <ingredient quantity="3" unit="tablespoons">oil</ingredient>
+    <ingredient quantity="1" unit="tablespoon">italian seasoning</ingredient>
+    <ingredient quantity="1" unit="teaspoon">garlic powder</ingredient>
+    <ingredient>salt and pepper to taste</ingredient>
+    <ingredient>fresh herbs for garnish (optional)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In a large bowl combine 1½ pounds boneless skinless chicken breasts and 3 cups chopped 1 1/2 inch potatoes. Drizzle with 3 tablespoons oil and stir to coat. Sprinkle 1 tablespoon italian seasoning, 1 teaspoon garlic powder, and salt and pepper to taste, then toss to coat well.</step>
+    <step number="2">Transfer to 6 quart slow cooker. Cover and cook on low for 4-6 hours until chicken is cooked through and potatoes are fork tender.</step>
+    <step number="3">Sprinkle fresh herbs for garnish, like oregano, and thyme, and serve.</step>
+  </preparation>
+
+</recipe>

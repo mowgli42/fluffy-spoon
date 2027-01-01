@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-maple-brown-sugar-spiral-ham">
+
+  <title>Instant Pot Spiral Ham</title>
+
+  <description>
+    <summary>A delicious sweet ham recipe for Easter or Christmas! This Instant Pot Spiral Ham is super easy to make and has unbelievable flavor</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>ham</tag>
+      <tag>pork</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>16</servings>
+    <prepTime>12 minutes</prepTime>
+    <cookTime>15 minutes</cookTime>
+    <totalTime>37 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://sugarspiceandglitter.com/instant-pot-spiral-ham/">Sugar Spice and Glitter</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient>Spiral ham</ingredient>
+    <ingredient quantity="1/2" unit="cup">water, or as needed (or swap in apple juice or pineapple juice)</ingredient>
+    <ingredient quantity="1/2" unit="cup">maple syrup</ingredient>
+    <ingredient quantity="1/4" unit="cup">Brown sugar</ingredient>
+    <ingredient quantity="2" unit="Tablespoons">Dijon Mustard</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place the maple syrup, brown sugar and dijon mustard in a saucepan over medium heat.</step>
+    <step number="2">Heat just until the brown sugar is melted and dissolved completely into the maple syrup. (You can alternatively microwave the glaze.)</step>
+    <step number="3">Place the spiral ham in your instant pot and pour the glaze over the whole ham, being sure to get in all those slices.</step>
+    <step number="4">Secure the lid on your Instant Pot and cook on the meat/stew setting for 15 minutes, 20 if you like crisper ham.</step>
+    <step number="5">Natural release.</step>
+  </preparation>
+
+</recipe>

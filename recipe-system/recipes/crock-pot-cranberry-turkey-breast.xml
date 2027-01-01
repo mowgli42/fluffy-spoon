@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crock-pot-cranberry-turkey-breast">
+
+  <title>Crock Pot Cranberry Turkey Breast</title>
+
+  <description>
+    <summary>Boneless turkey breast slow-cooked with cranberry sauce, onion soup mix and orange juice, served with gravy from the cooking juices.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>turkey</tag>
+      <tag>cranberry</tag>
+      <tag>holiday</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>6 hours</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.mycookingadvisor.com/2019/11/crock-pot-cranberry-turkey-breast.html">Together as Family (via My Cooking Advisor)</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1">(5-7 lbs) boneless turkey breast</ingredient>
+    <ingredient quantity="1" unit="teaspoon">salt</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">pepper</ingredient>
+    <ingredient quantity="1" unit="can">(14 oz) whole berry cranberry sauce</ingredient>
+    <ingredient quantity="1" unit="packet">onion soup seasoning mix</ingredient>
+    <ingredient quantity="1/2" unit="cup">orange juice</ingredient>
+    <ingredient quantity="1" unit="tablespoon">cornstarch (for gravy)</ingredient>
+    <ingredient quantity="1" unit="tablespoon">cold water (for gravy)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Unwrap turkey breast, making sure to leave the netting on the turkey, and place into a slow cooker. I use a 6-qt crock pot.</step>
+    <step number="2">Sprinkle salt and pepper over the turkey and rub it in. In a mixing bowl combine cranberry sauce, onion seasoning mix, and orange juice. Pour over the turkey.</step>
+    <step number="3">Cook on LOW heat for 5-7 hours. Internal temperature needs to be at least 165 degrees. Mine cooked for 6 hours.</step>
+    <step number="4">Take turkey breast out of the crock pot and place onto the serving plate. Cover with tin foil to keep it hot. Skim the fat pieces from the crock pot. Pour the remaining liquid from the crockpot into a medium saucepan.</step>
+    <step number="5">Mix together the cornstarch and water in a small bowl. Bring the sauce from the slow cooker to a boil. Once boiling add the cornstarch mixture and stir with a whisk until it's thickened. You may have to turn the heat down while doing this to prevent it from boiling too much and burning. It should only take between 1-2 minutes for it to thicken.</step>
+    <step number="6">Pour some of the gravy over the turkey breast and serve. I pour the extra sauce into a jar and set that out with the turkey so you can serve additional gravy with the turkey servings.</step>
+  </preparation>
+
+</recipe>

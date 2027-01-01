@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="pressure-cooker-chili-verde-green-pork-chili">
+
+  <title>Pressure Cooker Chili Verde (Green Pork Chili)</title>
+
+  <description>
+    <summary>Pressure Cooker Chili Verde (Green Pork Chili) recipe - green pork chili from the great American Southwest, sped up using the pressure cooker.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>chili-verde</tag>
+      <tag>pork</tag>
+      <tag>tomatillo</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>20 minutes</prepTime>
+    <cookTime>1 hour</cookTime>
+    <totalTime>1 hour 20 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://dadcooksdinner.com/2016/02/pressure-cooker-chili-verde-green-pork-chili.html/">Dad Cooks Dinner</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="pound">tomatillos, husked and rinsed</ingredient>
+    <ingredient quantity="2" unit="pounds">Anaheim chiles, halved, stemmed and seeded (or New Mexico chiles)</ingredient>
+    <ingredient quantity="2">jalapeño peppers, halved and stemmed</ingredient>
+    <ingredient quantity="½" unit="cup">cilantro leaves and stems</ingredient>
+    <ingredient quantity="1" unit="teaspoon">Diamond Crystal kosher salt</ingredient>
+    <ingredient quantity="27" unit="ounces">mild fire roasted diced green peppers (one 28 ounce can, or 6 (4-ounce) cans)</ingredient>
+    <ingredient quantity="16" unit="ounce">jar tomatillo salsa or salsa verde</ingredient>
+    <ingredient quantity="4" unit="pounds">pork shoulder, cut into 1½-inch cubes (trim off as much fat as possible)</ingredient>
+    <ingredient quantity="2" unit="teaspoons">Diamond Crystal Kosher salt</ingredient>
+    <ingredient quantity="1" unit="tablespoon">vegetable oil</ingredient>
+    <ingredient quantity="1">large onion, diced</ingredient>
+    <ingredient quantity="½" unit="teaspoon">Kosher salt</ingredient>
+    <ingredient quantity="4" unit="cloves">garlic, crushed</ingredient>
+    <ingredient quantity="1" unit="tablespoon">ground cumin</ingredient>
+    <ingredient quantity="1" unit="tablespoon">ground coriander</ingredient>
+    <ingredient quantity="1" unit="tablespoon">dried oregano (preferably Mexican oregano)</ingredient>
+    <ingredient quantity="1" unit="cup">chicken stock (preferably homemade) or water</ingredient>
+    <ingredient>Juice of 1 lime</ingredient>
+    <ingredient>Salt and pepper</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Spread the tomatillos, anaheim chiles, and jalapeno peppers skin side up on a rimmed baking sheet. Put the baking sheet 6 inches below a broiler set to high, and broil until the tomatillos and peppers are blackened in spots, about 5 minutes. Flip the tomatillos and broil until the tomatillos are browned on the other side and the skins of the peppers are blackened all over, about another five minutes. Remove the baking sheet from the oven and let the peppers cool for a few minutes, then peel the blackened skin from the peppers and discard. (A little leftover blackened skin is fine.) Pour the contents of the baking sheet into a blender or food processor, including as much of the liquid as possible. Add the cilantro and the teaspoon of Kosher salt, then blend until smooth, about 30 seconds.</step>
+    <step number="2">Mix the canned diced chiles and tomatillo salsa in a medium bowl.</step>
+    <step number="3">Sprinkle the pork with the 2 teaspoons kosher salt. Heat the oil in the pressure cooker pot over medium-high heat until shimmering. (Saute mode in an electric PC). Brown the pork in two to three batches - put pork cubes in the pot without crowding, and brown each batch of pork on one side, about 4 minutes. Transfer the pork to a bowl with a slotted spoon, leaving as much fat behind as possible.</step>
+    <step number="4">There will be extra fat in the pot from the pork; pour out the fat to get down to 1 tablespoon. Add the onions to the pot and sprinkle with ½ teaspoon of kosher salt. Saute the onions until softened and starting to brown around the edges, about 5 minutes, scraping often to release any browned pork bits from the bottom of the pot. Make a hole in the middle of the onions and add the garlic, cumin, coriander, and oregano. Cook until you smell the garlic and spices, about one minute, then stir into the onions.</step>
+    <step number="5">Stir the chicken stock, salsa verde, pork, and any pork juices in the bowl into the pot. Lock the lid and cook at high pressure for 30 minutes in an Instant Pot or other electric PC, or for 25 minutes in a stovetop PC. Let the pressure come down naturally, about 20 minutes.</step>
+    <step number="6">Stir in the lime juice. Taste and add more salt and pepper if it needs it. (Homemade salsa verde will need more salt; the quick version from cans probably does not - canned ingredients already have a lot of salt. Go by taste; If the chili tastes flat, it needs more salt.) Serve.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="the-best-crockpot-bbq-chicken-sandwiches-5-ingredients">
+
+  <title>The BEST Crockpot BBQ Chicken Sandwiches (5 Ingredients!)</title>
+
+  <description>
+    <summary>Five-ingredient crockpot BBQ pulled chicken sandwiches with coleslaw.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>bbq</tag>
+      <tag>sandwich</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.instrupix.com/the-best-crockpot-bbq-chicken-sandwiches/">Instrupix</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient>4-6 chicken breasts ((2-3 pounds))</ingredient>
+    <ingredient quantity="1">(12oz) bottle BBQ sauce</ingredient>
+    <ingredient quantity="3/4" unit="cup">italian dressing</ingredient>
+    <ingredient quantity="1/4" unit="cup">brown sugar</ingredient>
+    <ingredient quantity="2" unit="tbsp">Worcestershire sauce</ingredient>
+    <ingredient>sandwich buns</ingredient>
+    <ingredient>coleslaw ((I buy the prepackaged stuff))</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place everthing into your slow cooker (except for the sandwich buns and coleslaw) and cook on LOW for 6-8 hours or until the chicken shreds very easily.</step>
+    <step number="2">Shred the chicken and mix around in the sauce. Allow it to absorb the sauce for an additional 15+ minutes.</step>
+    <step number="3">Serve on toasted buns with coleslaw.</step>
+  </preparation>
+
+</recipe>

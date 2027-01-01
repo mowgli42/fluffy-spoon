@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="lemon-chicken-quinoa-soup">
+
+  <title>Lemon Chicken Quinoa Soup</title>
+
+  <description>
+    <summary>Lemon chicken soup with carrots, celery, tarragon and quinoa.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>lemon</tag>
+      <tag>quinoa</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>30 minutes</cookTime>
+    <totalTime>45 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.laurenslatest.com/lemon-chicken-quinoa-soup/">Lauren's Latest</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="1">medium yellow onion (diced)</ingredient>
+    <ingredient quantity="2" unit="cups">carrots (peeled and chopped)</ingredient>
+    <ingredient quantity="4" unit="stalks">celery</ingredient>
+    <ingredient quantity="6" unit="cups">chicken stock</ingredient>
+    <ingredient quantity="1" unit="teaspoon">tarragon</ingredient>
+    <ingredient>salt &amp; pepper (to taste)</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+    <ingredient quantity="1/2" unit="cup">tri-color quinoa (brown rice or spaghetti broken into pieces)</ingredient>
+    <ingredient quantity="3" unit="tablespoons">fresh lemon juice</ingredient>
+    <ingredient>zest of 1 lemon</ingredient>
+    <ingredient quantity="2" unit="cups">chicken* (cooked and shredded )</ingredient>
+    <ingredient quantity="1" unit="teaspoon">chives</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">In large pot, heat olive oil over medium heat. Saute onion, carrot and celery for 5 minutes to soften.</step>
+    <step number="2">Pour in chicken stock, tarragon, salt, pepper and bay leaves. Bring to boil, pour in quinoa, brown rice or spaghetti and reduce heat to simmer and cook 20 minutes or until tender.</step>
+    <step number="3">Stir in lemon juice, zest, chicken and chives. Serve hot.</step>
+  </preparation>
+
+</recipe>

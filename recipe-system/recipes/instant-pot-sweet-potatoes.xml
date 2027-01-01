@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-sweet-potatoes">
+
+  <title>Instant Pot Sweet Potatoes</title>
+
+  <description>
+    <summary>Instant Pot Sweet Potatoes are an easy side dish. Perfectly cooked sweet potatoes every time!</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>sweet-potatoes</tag>
+      <tag>side-dish</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <cookTime>20 minutes</cookTime>
+    <totalTime>20 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.homemadeinterest.com/instant-pot-sweet-potatoes/">Homemade Interest</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="4">Sweet potatoes</ingredient>
+    <ingredient quantity="1" unit="cup">Water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add 1 cup of water to your Instant Pot.</step>
+    <step number="2">Wash sweet potatoes and place your steamer basket inside your Instant Pot. Place sweet potatoes in the steamer basket.</step>
+    <step number="3">Lock lid in place and turn the valve to SEALING. Set pressure to HIGH for 10 minutes.</step>
+    <step number="4">When timer goes off press CANCEL and do a natural release for 10 minutes before turning valve to VENTING to release remaining pressure.</step>
+    <step number="5">Serve with a pat of butter and a little cinnamon.</step>
+  </preparation>
+
+</recipe>

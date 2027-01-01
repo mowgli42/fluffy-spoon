@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-orange-chicken">
+
+  <title>Instant Pot Orange Chicken</title>
+
+  <description>
+    <summary>Instant Pot Orange Chicken</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>chicken</tag>
+      <tag>orange</tag>
+      <tag>asian</tag>
+      <tag>paleo</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://littlebitsof.com/2017/09/instant-pot-orange-chicken/">Little Bits of Real Food</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1.5" unit="pounds">chicken breasts</ingredient>
+    <ingredient quantity="1" unit="cup">orange juice</ingredient>
+    <ingredient quantity="¼" unit="cup">apple cider vinegar</ingredient>
+    <ingredient quantity="½" unit="cup">coconut aminos</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">garlic powder</ingredient>
+    <ingredient quantity="½" unit="teaspoon">ground ginger</ingredient>
+    <ingredient quantity="1" unit="tablespoon">+ 1 teaspoon arrowroot powder + 1 tablespoon cold water (combined)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Chop chicken into 1 inch cubes. (I also like to cut mine with kitchen shears)</step>
+    <step number="2">Combine orange juice, apple cider vinegar, coconut aminos, garlic powder and ground ginger in your instant pot. Add chicken to the pot and stir to coat.</step>
+    <step number="3">Place the lid on and make sure it is in sealing mode on top.</step>
+    <step number="4">Press manual high pressure and set it to 6 minutes.</step>
+    <step number="5">Once the timer goes off, switch the top to venting and let it depressurize.</step>
+    <step number="6">Open the instant pot and use a slotted spoon to remove chicken and set aside.</step>
+    <step number="7">Turn the instant pot to sauté and bring the liquid to a boil. Add in the arrowroot and water combination and whisk to combine and thicken. Once sauce has thickened, add chicken back in and toss to coat. Turn off instant pot and serve over cauliflower fried rice!</step>
+  </preparation>
+
+</recipe>

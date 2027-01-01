@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="black-bean-and-bacon-soup">
+
+  <title>Black Bean and Bacon Soup</title>
+
+  <description>
+    <summary>Black bean soup with bacon, lime, sherry and spices.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>black-bean</tag>
+      <tag>bacon</tag>
+      <tag>beans</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>2 hours</cookTime>
+    <totalTime>2 hours 15 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://soufflebombay.com/2017/11/black-bean-soup-recipe.html">Souffle Bombay</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="2 1/2" unit="cups">dried Turtle Beans (or 2 cups dried black beans)</ingredient>
+    <ingredient quantity="12" unit="ounces">bacon (chopped)</ingredient>
+    <ingredient quantity="1" unit="cup">chopped onion</ingredient>
+    <ingredient quantity="4" unit="cloves">garlic (minced or 2 TBS garlic paste)</ingredient>
+    <ingredient>8-10 cups beef stock</ingredient>
+    <ingredient quantity="5">bay leaves</ingredient>
+    <ingredient quantity="1" unit="tsp">sugar</ingredient>
+    <ingredient quantity="1" unit="tsp">dry mustard</ingredient>
+    <ingredient quantity="1" unit="TSP">lime zest</ingredient>
+    <ingredient quantity="1" unit="TBS">lime juice</ingredient>
+    <ingredient>Tabasco (I like it spicy, so I use a lot – start with 1 tsp and go from there)</ingredient>
+    <ingredient quantity="2" unit="teaspoons">Sherry</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Rinse your beans in a colander, place them in a large pot and cover with water plus an additional 2-3 inches of water. Set on your cool stove or counter and allow them to soak overnight or for at least 8-10 hours.</step>
+    <step number="2">Drain your beans and set aside. In your large pot, saute your bacon until almost crisp. Add your onion and saute for about 5 minutes, add your garlic and saute another 2-3 minutes, scraping up any brown bits as you do.</step>
+    <step number="3">Add your beans, 8 cups of beef broth and bay leaves and bring to a boil. Reduce to a simmer, uncovered for about 1 1/2 to 2 hours, stirring every so often (beans will be tender). Be sure beans are not sticking, if so add another cup of stock.</step>
+    <step number="4">Choose how thick you want the soup by the stock you add. Some of the beans will break apart and thicken the soup (which is how I happen to like it, sometimes I use a potato masher and mash it up just a bit).</step>
+    <step number="5">Pull out the Bay leaves and then add your s&amp;p, sugar, dry mustard, lime zest, lime juice, Tabasco, sherry, and chili sauce if using. I allow this to sit for an hour uncovered and off the heat sg the flavors to deepen. I reheat briefly and serve. This is wonderful the next 2 days!</step>
+  </preparation>
+
+</recipe>

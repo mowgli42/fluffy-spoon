@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-steamed-baby-potatoes">
+
+  <title>Instant Pot Baby Potatoes</title>
+
+  <description>
+    <summary>Making Instant Pot steamed potatoes will be your new favorite method to boil potatoes whether you're looking to serve them whole as a side dish or use them in a recipe. This method works great with small or medium-size Yukon gold potatoes or red potatoes.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>potatoes</tag>
+      <tag>side-dish</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>10 minutes</cookTime>
+    <totalTime>35 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://wholelottayum.com/instant-pot-steamed-potatoes/">Whole Lotta Yum</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="2 1/2">lb-5 lb small to medium baby potatoes (Yukon gold or red)</ingredient>
+    <ingredient quantity="1" unit="cup">water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Wash the potatoes, scrub them clean if needed, and remove any potato eyes with a sharp knife or vegetable peeler.</step>
+    <step number="2">Add 1 cup of cold water to the pressure cooker. Insert a steamer basket or trivet to keep the potatoes above the water level while cooking.</step>
+    <step number="3">Add the potatoes to the steamer basket, any small to medium size variety of potatoes will work like Yukon Gold or red garnett. Between 1 lb up to 5 lb can be steamed at a time in a 6 qt pressure cooker.</step>
+    <step number="4">Secure the lid. Pressure cook small potatoes for 7 minutes (medium size potatoes on high for 10 minutes) and then do a natural release for 10 minutes before releasing the remaining pressure. Carefully remove the lid.</step>
+    <step number="5">Serve hot with butter, chives, salt, and pepper. Enjoy!</step>
+  </preparation>
+
+</recipe>

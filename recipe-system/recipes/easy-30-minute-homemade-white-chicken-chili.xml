@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="easy-30-minute-homemade-white-chicken-chili">
+
+  <title>Easy 30-Minute Homemade White Chicken Chili</title>
+
+  <description>
+    <summary>Quick stovetop white chicken chili with cannellini beans, green chiles, jalapeño and lime.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>cannellini</tag>
+      <tag>beans</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>20 minutes</cookTime>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.averiecooks.com/easy-30-minute-homemade-white-chicken-chili/">Averie Cooks</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="3" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="3" unit="cups">sweet Vidalia or yellow onion (peeled and diced small (about 2 medium/large onions))</ingredient>
+    <ingredient quantity="1">large jalapeno pepper</ingredient>
+    <ingredient quantity="7">to 8 ounces canned green chiles (don’t drain (I used mild heat))</ingredient>
+    <ingredient quantity="4">garlic cloves (peeled and finely minced)</ingredient>
+    <ingredient quantity="32" unit="ounces">low-sodium chicken broth</ingredient>
+    <ingredient quantity="4" unit="cups">shredded cooked chicken</ingredient>
+    <ingredient>two 15-ounce cans cannellini beans</ingredient>
+    <ingredient quantity="1" unit="tablespoon">lime juice</ingredient>
+    <ingredient quantity="1" unit="tablespoon">cumin</ingredient>
+    <ingredient quantity="1" unit="teaspoon">dried oregano</ingredient>
+    <ingredient quantity="1" unit="teaspoons">salt (or to taste)</ingredient>
+    <ingredient quantity="1" unit="teaspoon">black pepper</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">red chili flakes</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">cayenne pepper (optional and to taste)</ingredient>
+    <ingredient quantity="1/3" unit="cup">fresh cilantro leaves (finely minced)</ingredient>
+    <ingredient>tortilla strips (chips, crackers, diced avocado, shredded cheese, and/or sour cream; all are optional for garnishing)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">To a large Dutch oven or stockpot, add the olive oil and heat over medium-high heat to warm.</step>
+    <step number="2">Add the onion, jalapeno, green chilis, and sauté for about 7 minutes, or until vegetables begin to soften. Stir intermittently.</step>
+    <step number="3">Add the garlic and sauté for 1 to 2 minutes. Stir intermittently.</step>
+    <step number="4">Add the chicken broth, chicken, cannellini beans including whole beans and blended bean mixture (take 1 cup of the beans, add to a food processor or blender, add a splash of chicken broth or water and blend until smooth; mixture should be thick. Add the blended bean mixture along with the whole beans to pot), lime juice, cumin, oregano, salt, pepper, red chili flakes, optional cayenne pepper, and bring to a boil.</step>
+    <step number="5">Allow mixture to boil gently for about 7 to 10 minutes. It's unlikely, but if at any point the overall liquid level looks low or you prefer your chili to be thinner, add 1 cup of water or as desired; you'll adjust the salt and seasoning levels at the end. For thicker chili, allow mixture to boil longer and reduce until desired thickness is reached.</step>
+    <step number="6">Add the cilantro and boil 1 minute.</step>
+    <step number="7">Taste chili and add salt to taste. This will vary based on how salty the chicken broth, beans, and rotisserie chicken are, and personal preference. Make any necessary seasoning adjustments (i.e. more salt, pepper, cumin, cayenne, lime juice, etc.).</step>
+    <step number="8">Ladle chili into bowls, and optionally garnish with tortilla strips, chips, crackers, avocado, cheese and/or sour cream; serve immediately.</step>
+    <step number="9">Storage: Chili will keep airtight in the fridge for 5 to 7 days or in the freezer for up to 6 months.</step>
+  </preparation>
+
+</recipe>

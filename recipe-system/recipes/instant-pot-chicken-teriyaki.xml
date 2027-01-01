@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-chicken-teriyaki">
+
+  <title>Instant Pot Chicken Teriyaki</title>
+
+  <description>
+    <summary>This Instant Pot chicken teriyaki is amazing! So easy to make and a true crowd pleaser! This one is going on your regular menu rotation for sure!</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>chicken</tag>
+      <tag>teriyaki</tag>
+      <tag>asian</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <cookTime>30 minutes</cookTime>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.melaniecooks.com/instant-pot-chicken-teriyaki/17842/">Melanie Cooks</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="lb">chicken breasts or thighs</ingredient>
+    <ingredient quantity="1" unit="cup">water</ingredient>
+    <ingredient quantity="1" unit="tbsp">vegetable oil</ingredient>
+    <ingredient quantity="1/3" unit="cup">soy sauce</ingredient>
+    <ingredient quantity="1/4" unit="cup">brown sugar</ingredient>
+    <ingredient quantity="2" unit="tsp">cornstarch</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Put water and chicken in the Instant Pot (you can use the trivet or put chicken directly in a water). Close the lid and turn the valve to a Sealing position. Press the "Pressure Cook" or "Manual" button and set the time for 8 minutes for chicken breasts (or 13 minutes for chicken thighs).</step>
+    <step number="2">When it's done cooking, let the pressure release naturally (NR) for 5 minutes, then quick release (QR) the remaining steam.</step>
+    <step number="3">Take the chicken out of the pot and chop into pieces. Pour the water out of the pot, then put the inner pot back into the Instant Pot.</step>
+    <step number="4">Press the Saute button on the Instant Pot and leave the pot uncovered.</step>
+    <step number="5">In a cup, mix the oil, soy sauce, brown sugar and cornstarch.</step>
+    <step number="6">Add cooked chicken and the soy sauce mixture to the Instant Pot. Cook on a Saute setting, stirring every 30 seconds, until the sauce thickens (about 4 minutes).</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="leftover-turkey-soup-with-wild-rice">
+
+  <title>Leftover Turkey Soup with Wild Rice</title>
+
+  <description>
+    <summary>Leftover turkey soup with wild rice, carrots, celery and thyme.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>turkey</tag>
+      <tag>wild-rice</tag>
+      <tag>leftovers</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <prepTime>15 minutes</prepTime>
+    <cookTime>1 hour</cookTime>
+    <totalTime>1 hour 15 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.theseasonedmom.com/wild-rice-leftover-turkey-soup/">The Seasoned Mom</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="1">onion, (diced)</ingredient>
+    <ingredient quantity="4">carrots, (peeled and diced)</ingredient>
+    <ingredient quantity="4">celery stalks, ( diced)</ingredient>
+    <ingredient quantity="1">garlic clove, (minced or pressed)</ingredient>
+    <ingredient quantity="2" unit="teaspoons">minced fresh thyme ((or ½ teaspoon dried thyme))</ingredient>
+    <ingredient quantity="1">bay leaf</ingredient>
+    <ingredient quantity="4" unit="cups">homemade turkey stock, homemade chicken broth, or store-bought chicken broth</ingredient>
+    <ingredient quantity="⅔" unit="cup">wild rice blend</ingredient>
+    <ingredient quantity="2">½ cups water</ingredient>
+    <ingredient>2-3 cups (about 8-11 ounces) cooked, shredded leftover turkey ((or substitute with cooked, shredded chicken))</ingredient>
+    <ingredient quantity="2" unit="tablespoons">chopped fresh parsley</ingredient>
+    <ingredient>Kosher salt and ground black pepper, (to taste)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat the oil in a large Dutch oven over medium-high heat until shimmering. Add the onion, carrots and celery and cook until softened, about 5 minutes. Add the garlic and cook, stirring, until fragrant, about 30 seconds.</step>
+    <step number="2">Add the thyme, bay leaf, broth, rice, and water. Bring to a boil; reduce heat to low and simmer (covered) for about 35 minutes, or until rice is tender.</step>
+    <step number="3">Stir in cooked turkey and simmer just until heated through. Remove bay leaf.</step>
+    <step number="4">Add fresh parsley; taste and season with salt and pepper, if necessary. Serve immediately, or allow to cool completely before storing in an airtight container in the refrigerator for up to 3 days.</step>
+  </preparation>
+
+</recipe>

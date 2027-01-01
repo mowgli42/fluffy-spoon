@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-teriyaki-chicken-what2cook">
+
+  <title>Slow Cooker Teriyaki Chicken (What2Cook)</title>
+
+  <description>
+    <summary>Chicken slow-cooked in a brown sugar, soy sauce and vinegar teriyaki sauce, thickened on the stove.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>chicken</tag>
+      <tag>teriyaki</tag>
+      <tag>asian</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>20 minutes</prepTime>
+    <cookTime>5 hours 10 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://what2cook.net/2013/03/15/slow-cooker-teriyaki-chicken/">What2Cook</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lbs">boneless chicken breasts (or leg quarters)</ingredient>
+    <ingredient quantity="1/4" unit="cup">brown sugar</ingredient>
+    <ingredient quantity="1/2" unit="cup">soy sauce</ingredient>
+    <ingredient quantity="2" unit="tablespoons">cider vinegar</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">ground ginger</ingredient>
+    <ingredient quantity="1" unit="clove">minced garlic</ingredient>
+    <ingredient quantity="1/8" unit="teaspoon">pepper</ingredient>
+    <ingredient quantity="2" unit="teaspoons">cornstarch</ingredient>
+    <ingredient quantity="2" unit="teaspoons">water</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place chicken in the crockpot.</step>
+    <step number="2">In a medium bowl combine sugar, soy sauce, vinegar, ginger, garlic, and pepper. Pour over chicken and cook on low 4-5 hours.</step>
+    <step number="3">Remove chicken from slow cooker, chop into cubes, and set aside.</step>
+    <step number="4">Strain the cooking liquid into a skillet and bring to a boil.</step>
+    <step number="5">In a small bowl whisk cornstarch and water until combined. Slowly add cornstarch mixture to boiling liquid and reduce to a simmer. Allow sauce to thicken for 2-3 minutes then toss the chicken back in.</step>
+    <step number="6">Coat chicken with sauce and let heat through.</step>
+  </preparation>
+
+</recipe>

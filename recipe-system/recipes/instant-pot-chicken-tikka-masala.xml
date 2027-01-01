@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-chicken-tikka-masala">
+
+  <title>Instant Pot Chicken Tikka Masala</title>
+
+  <description>
+    <summary>Instant Pot chicken tikka masala over riced cauliflower. 4 servings. Per serving: 1 Leaner, 1 Healthy Fat, 3 Green, 3 Condiments. Total time 30 minutes.</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>chicken</tag>
+      <tag>instant-pot</tag>
+      <tag>indian</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <totalTime>30 minutes</totalTime>
+    <difficulty>medium</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212361/">Optavia Pinterest board</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="14.5 oz. can">diced tomatoes</ingredient>
+    <ingredient quantity="½" unit="cup">full-fat canned coconut milk</ingredient>
+    <ingredient quantity="2" unit="tsp">garam masala</ingredient>
+    <ingredient quantity="1" unit="tsp">cumin</ingredient>
+    <ingredient quantity="1" unit="tsp">grated fresh ginger</ingredient>
+    <ingredient quantity="½" unit="tsp">onion powder</ingredient>
+    <ingredient quantity="½" unit="tsp">garlic powder</ingredient>
+    <ingredient quantity="½" unit="tsp">smoked paprika</ingredient>
+    <ingredient quantity="¼" unit="tsp">turmeric</ingredient>
+    <ingredient quantity="¼" unit="tsp">cayenne</ingredient>
+    <ingredient quantity="½" unit="tsp">salt</ingredient>
+    <ingredient quantity="1½" unit="lbs">boneless skinless chicken thighs, cubed</ingredient>
+    <ingredient quantity="4" unit="cups">frozen riced cauliflower</ingredient>
+    <ingredient quantity="¼" unit="cup">chopped fresh cilantro</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Combine first 11 ingredients in a medium-sized bowl.</step>
+    <step number="2">Place chicken in Instant Pot, and pour sauce over top. Secure lid and close pressure valve. Set to 20 minutes at high pressure. Allow pressure to release naturally before opening.</step>
+    <step number="3">Meanwhile, microwave riced cauliflower according to package directions.</step>
+    <step number="4">To serve: Divide riced cauliflower and chicken evenly amongst four bowls. Garnish with cilantro.</step>
+  </preparation>
+
+</recipe>

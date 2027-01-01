@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-baked-potatoes">
+
+  <title>Instant Pot Baked Potatoes</title>
+
+  <description>
+    <summary>A foolproof recipe for easy Instant Pot Baked Potatoes. Learn how to cook perfect baked potatoes in your Instant Pot pressure cooker, plus how to make baked potatoes with crispy skins. Serve them as a side dish or load your baked potato up with toppings to make it a meal.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>baked-potatoes</tag>
+      <tag>side-dish</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>20 minutes</cookTime>
+    <totalTime>43 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://kristineskitchenblog.com/instant-pot-baked-potatoes/">Kristine's Kitchen Blog</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="4">russet potatoes (scrubbed)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Pour 1 cup cold water into the bottom of the Instant Pot inner pot. Place the metal trivet in the pot.</step>
+    <step number="2">Prick the potatoes in a few spots with a fork.</step>
+    <step number="3">Place the potatoes on top of the trivet in the Instant Pot. It is ok if they are stacked on top of each other.</step>
+    <step number="4">Close the lid and move the steam release valve to the sealing position.</step>
+    <step number="5">Pressure cook on high pressure according to the size of the potatoes: 12 minutes for small potatoes (2 – 2 1/4 inches wide), 16 minutes for medium potatoes (2 1/2 inches wide), 20 minutes for large potatoes (3 inches wide). The Instant Pot will take about 8-12 minutes to reach pressure and then the cook time will begin counting down.</step>
+    <step number="6">When the cook time ends, let the pressure release naturally for 10 minutes by leaving the Instant Pot alone. Then quick release any remaining pressure by carefully moving the steam release valve to the venting position using the handle of a long spoon.</step>
+    <step number="7">When the float valve drops down, open the Instant Pot lid.</step>
+    <step number="8">[To Get Crispy Skins (Optional)] Place the baked potatoes on baking sheet (line with foil if desired, but not parchment since you cannot place parchment paper under the broiler).</step>
+    <step number="9">Rub/brush the potatoes with olive oil and sprinkle with Kosher salt.</step>
+    <step number="10">Place under the broiler in the oven for 3-7 minutes, until skins begin to get golden and crisp. Watch the potatoes closely so they don't burn.</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-chicken-noodle-soup">
+
+  <title>Instant Pot Chicken Noodle Soup</title>
+
+  <description>
+    <summary>Instant Pot chicken noodle soup with whole-wheat spaghetti, herbs and lemon.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>soup</tag>
+      <tag>chicken</tag>
+      <tag>noodle</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>8</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>23 minutes</cookTime>
+    <totalTime>28 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://skinnyms.com/instant-pot-chicken-noodle-soup/">Skinny Ms.</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="tablespoon">olive oil</ingredient>
+    <ingredient quantity="1" unit="cup">celery (sliced)</ingredient>
+    <ingredient quantity="4">carrots (sliced)</ingredient>
+    <ingredient quantity="1">onion (small, diced)</ingredient>
+    <ingredient quantity="2">garlic cloves (minced)</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">crushed red pepper flakes (more or less to taste)</ingredient>
+    <ingredient quantity="1" unit="teaspoon">dried thyme</ingredient>
+    <ingredient quantity="1" unit="teaspoon">dried oregano</ingredient>
+    <ingredient quantity="1" unit="teaspoon">kosher salt</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">black pepper</ingredient>
+    <ingredient quantity="2" unit="pounds">boneless and skinless chicken breasts (uncooked, cut into 2 inch pieces)</ingredient>
+    <ingredient quantity="6" unit="cups">chicken broth (low-sodium)</ingredient>
+    <ingredient quantity="8" unit="ounces">whole-wheat spaghetti (broken into 1 to 2 inch pieces)</ingredient>
+    <ingredient quantity="1/4" unit="cup">parsley (fresh, chopped)</ingredient>
+    <ingredient quantity="2" unit="teaspoons">lemon juice</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Set the Instant Pot to the Saute setting and add the olive oil. Once hot, add the celery, carrot, onion, and garlic. Cook for about 2 minutes then add the red pepper, thyme, oregano, salt, black pepper, and chicken. Cook for about 2 to 3 minutes.</step>
+    <step number="2">Add the chicken broth and spaghetti pieces. Change the setting to Manual with high pressure. Seal the lid and set the timer for 8 minutes. Once the time is up, let the pot sit for 10 minutes before manually releasing the pressure.</step>
+    <step number="3">Remove the lid and stir in the parsley and lemon juice. Serve hot and enjoy!</step>
+  </preparation>
+
+</recipe>

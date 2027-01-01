@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-red-beans-and-rice-40-aprons">
+
+  <title>Instant Pot Red Beans and Rice</title>
+
+  <description>
+    <summary>Loaded with New Orleans flavor, this super easy red beans and rice recipe is made in the Instant Pot.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>red-beans-and-rice</tag>
+      <tag>beans</tag>
+      <tag>cajun</tag>
+      <tag>high-fiber</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>70 minutes</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://40aprons.com/instant-pot-red-beans-and-rice/">40 Aprons</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="pound">dry kidney beans</ingredient>
+    <ingredient quantity="2" unit="tablespoons">neutral oil</ingredient>
+    <ingredient quantity="1" unit="pound">andouille sausage (sliced)</ingredient>
+    <ingredient quantity="1">large onion (chopped)</ingredient>
+    <ingredient quantity="1">red bell pepper (chopped)</ingredient>
+    <ingredient quantity="2" unit="tablespoons">garlic (minced)</ingredient>
+    <ingredient quantity="2" unit="stalks">celery (chopped)</ingredient>
+    <ingredient quantity="4" unit="cups">chicken stock</ingredient>
+    <ingredient quantity="2">bay leaves</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">cayenne pepper</ingredient>
+    <ingredient quantity="1" unit="teaspoon">dried thyme</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">oregano</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">black pepper</ingredient>
+    <ingredient quantity="1" unit="tablespoon">dried parsley</ingredient>
+    <ingredient quantity="2" unit="teaspoons">Cajun seasoning</ingredient>
+    <ingredient quantity="6" unit="cups">cooked white rice (from 2 cups dried)</ingredient>
+    <ingredient>green onions (greens thinly sliced, for garnish)</ingredient>
+    <ingredient>salt (to taste)</ingredient>
+    <ingredient>hot sauce (to serve, optional)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Heat oil in Instant Pot on Sauté mode at normal heat. Add sausage and sauté, stirring occasionally, until both sides are browned. Remove with a slotted spoon and set the side.</step>
+    <step number="2">To oil remaining in Instant Pot from first step, add onion, bell pepper, celery, and garlic to that, saute until softened.</step>
+    <step number="3">Add rest of ingredients except rice and garnishes, and secure the lid. Cook Manual High Pressure for 45 minutes. Let naturally release for 20 minutes.</step>
+    <step number="4">Mash everything with a potato masher until at the desired texture. Add about 1/2-1 teaspoon of salt and stir. Beans should be soft and a little soupy. If you desire a thinner consistency, add an additional cup of water.</step>
+    <step number="5">Serve with a large scoop of rice. Garnish with the green onions. Serve with hot sauce, like Tabasco, if desired.</step>
+  </preparation>
+
+</recipe>

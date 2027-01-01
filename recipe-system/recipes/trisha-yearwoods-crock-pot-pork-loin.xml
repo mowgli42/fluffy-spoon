@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="trisha-yearwoods-crock-pot-pork-loin">
+
+  <title>Trisha Yearwood's Crock Pot Pork Loin</title>
+
+  <description>
+    <summary>Trisha Yearwood's crock pot pork loin with lemon, soy sauce and a gravy made from the cooking liquid.</summary>
+    <tags>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>9</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>5 hours</cookTime>
+    <totalTime>5 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://flavorite.net/trisha-yearwoods-crock-pot-pork-loin/">Flavorite</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2">&amp; 1/2 to 3 lb pork loin, trimmed of all visible fat</ingredient>
+    <ingredient quantity="1/2" unit="tsp">garlic powder</ingredient>
+    <ingredient quantity="1/4" unit="tsp">ground ginger</ingredient>
+    <ingredient quantity="1/8" unit="tsp">dried thyme</ingredient>
+    <ingredient quantity="1/4" unit="tsp">black pepper</ingredient>
+    <ingredient quantity="1" unit="tbs">vegetable oil</ingredient>
+    <ingredient quantity="2" unit="cups">chicken broth</ingredient>
+    <ingredient quantity="2" unit="tbs">lemon juice</ingredient>
+    <ingredient quantity="3" unit="tsp">soy sauce</ingredient>
+    <ingredient quantity="3" unit="tbs">cornstarch</ingredient>
+    <ingredient>salt and pepper, to taste</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Season the pork loin lightly with salt. In a small bowl combine the garlic powder, ginger, dried thyme, and black pepper. Rub the seasoning over the surface of the pork loin.</step>
+    <step number="2">In a skillet heat the oil and brown the pork loin on all sides. Transfer the pork to the crock pot. Combine the chicken broth, lemon juice, and soy sauce; pour over the pork loin.</step>
+    <step number="3">Cover and cook on low heat for 8 to 10 hours, or on high for 4 to 5.</step>
+    <step number="4">After cooking, transfer the roast to a platter and keep warm.</step>
+    <step number="5">To make the gravy, pour the liquid from the crock pot into a measuring cup. Skim off the fat. Measure two cups of the liquid, adding water if needed. Transfer to a sauce pan reserving 1/2 cup of the liquid.</step>
+    <step number="6">Stir the cornstarch into the reserved liquid, then stir into the liquid in the sauce pan. Heat, stirring frequently, until the gravy is thick. Taste and season with salt and pepper, if needed. Serve the roast with the gravy.</step>
+  </preparation>
+
+</recipe>

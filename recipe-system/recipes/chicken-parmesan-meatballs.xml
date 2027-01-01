@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="chicken-parmesan-meatballs">
+
+  <title>Chicken Parmesan Meatballs</title>
+
+  <description>
+    <summary>Handwritten Optavia-style chicken parmesan meatballs. 3 servings. Per serving: 1 Lean, 1 green, 2.6 condiments. Prep/cook/total times not stated on card (bake 25 minutes; broil until cheese melts).</summary>
+    <tags>
+      <tag>optavia</tag>
+      <tag>chicken</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>3</servings>
+    <difficulty>medium</difficulty>
+  </metadata>
+
+  <source url="https://www.pinterest.com/pin/436849232617212420/">Optavia Pinterest board</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="lb">93% ground lean chicken</ingredient>
+    <ingredient quantity="1/4" unit="cup">parmesan cheese</ingredient>
+    <ingredient quantity="1/4" unit="tsp">pepper</ingredient>
+    <ingredient quantity="1/2" unit="tsp">garlic salt</ingredient>
+    <ingredient quantity="1/2" unit="tsp">italian seasoning</ingredient>
+    <ingredient quantity="1/4" unit="tsp">onion powder</ingredient>
+    <ingredient quantity="3/4" unit="cup">reduced fat mozzarella cheese, divided</ingredient>
+    <ingredient quantity="1 1/2" unit="cup">great value italian diced tomatoes, divided</ingredient>
+    <ingredient>cooking spray</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Preheat oven to 350°</step>
+    <step number="2">Lightly spray 13x9 baking pan with cooking spray</step>
+    <step number="3">Blend diced tomatoes in blender/chopper to resemble tomato sauce</step>
+    <step number="4">Combine chicken, parmesan cheese, &amp; spices. Add 1/2 mozzarella cheese (1/4 cup + 2 tbsp)</step>
+    <step number="5">Add in 3 tbsp of tomato sauce to mixture until completely combined.</step>
+    <step number="6">Form into 21 meatballs, evenly</step>
+    <step number="7">Place them in prepared baking dish and bake for 25 minutes.</step>
+    <step number="8">Spread remaining tomato sauce over meatballs &amp; Sprinkle with left over mozzarella cheese.</step>
+    <step number="9">Broil until cheese is melted.</step>
+    <step number="10">Divide into 3 servings.</step>
+  </preparation>
+
+</recipe>

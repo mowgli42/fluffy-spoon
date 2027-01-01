@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-ham-with-pineapple-and-brown-sugar">
+
+  <title>Slow Cooker Ham with Pineapple and Brown Sugar</title>
+
+  <description>
+    <summary>Spiral ham cooked in the slow cooker with pineapple and a brown sugar, pineapple juice and clove glaze.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>ham</tag>
+      <tag>pork</tag>
+      <tag>pineapple</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>10</servings>
+    <prepTime>30 minutes</prepTime>
+    <cookTime>3 hours</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.stockpilingmoms.com/2014/12/how-to-cook-a-ham-in-your-slow-cooker/">Stockpiling Moms</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="whole">Bone in Spiral Ham</ingredient>
+    <ingredient quantity="1/3" unit="cup">packed brown sugar</ingredient>
+    <ingredient quantity="1" unit="can">pineapple (tid-bits, chunks or rings)</ingredient>
+    <ingredient quantity="1/2" unit="tsp">ground cloves</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">The first step is picking out a ham (bone-in, boneless, spiral it doesn't really matter) that is 6-9 lbs., but you must keep in mind how big your slow cooker is. I used a 6 QT Oblong Crockpot and usually get around a 7lb ham. When I am ready to cook the ham, I clean it well (rinse with warm water) and trim any excess fat that I can. Place the ham in the slow cooker, flat side down.</step>
+    <step number="2">Next open a can of pineapple and pour juice into a bowl. Add 1/3 cup packed brown sugar to juice and whisk until dissolved. Add 1/2 tsp ground cloves and whisk. Arrange the slices of pineapple on top of the ham and then pour the juice mixture all over the top. Place your lid on top and cook on low for 6-8 hours, really depends on how big your ham is so be sure to check after 4 hours. Remove from the slow cooker and let it rest for 15 minutes before carving. Serve with your favorite trimmings!</step>
+  </preparation>
+
+</recipe>

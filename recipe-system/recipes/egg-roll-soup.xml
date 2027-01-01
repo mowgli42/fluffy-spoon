@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="egg-roll-soup">
+
+  <title>Egg Roll Soup</title>
+
+  <description>
+    <summary>Deconstructed egg roll soup with ground pork, cabbage, carrots, ginger and sesame oil.</summary>
+    <tags>
+      <tag>soup</tag>
+      <tag>pork</tag>
+      <tag>cabbage</tag>
+      <tag>asian</tag>
+      <tag>weeknight</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <cookTime>25 minutes</cookTime>
+    <totalTime>35 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.gimmesomeoven.com/egg-roll-soup/">Gimme Some Oven</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="1" unit="pound">ground pork (or see other alternatives below!)</ingredient>
+    <ingredient quantity="2" unit="tablespoons">olive oil</ingredient>
+    <ingredient quantity="1">medium white onion, peeled and diced</ingredient>
+    <ingredient quantity="2">medium carrots, peeled and diced</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic, minced</ingredient>
+    <ingredient quantity="1">small green cabbage, chopped into bite-sized pieces</ingredient>
+    <ingredient>6-8 cups chicken or vegetable stock</ingredient>
+    <ingredient quantity="2" unit="teaspoons">ground ginger</ingredient>
+    <ingredient quantity="1" unit="teaspoon">toasted sesame oil</ingredient>
+    <ingredient>optional toppings: toasted sesame seeds, thinly-sliced green onions, homemade fried egg roll wrappers** (or store-bought wonton strips)</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add ground pork to a large stockpot and cook over medium-heat for 5-6 minutes, stirring and flipping occasionally, until the pork is lightly browned. Use a slotted spoon to transfer the pork to a separate plate, and set aside.</step>
+    <step number="2">Add the olive oil and onion, and stir to combine. Sauté for 5 minutes, stirring occasionally. Add the carrots and garlic, and sauté for 2 more minutes, stirring occasionally. Add the cabbage, stock, ginger, and cooked pork, and stir to combine.</step>
+    <step number="3">Continue cooking until the soup reaches a simmer. Then reduce heat to medium-low, cover, and simmer for 15 minutes, or until the carrots and cabbage are nice and tender. Stir in the sesame oil until combined. Then taste and season the soup with a few generous pinches of salt and black pepper as needed.</step>
+    <step number="4">Serve warm, garnished with your desired toppings. Or refrigerate in sealed containers for up to 3 days, or freeze for up to 3 months.</step>
+  </preparation>
+
+</recipe>

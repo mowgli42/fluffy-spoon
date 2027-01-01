@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="instant-pot-turkey-breast">
+
+  <title>Instant Pot Turkey Breast Recipe</title>
+
+  <description>
+    <summary>Juicy turkey breast cooked in the pressure cooker in just 35 minutes! The best way to save time preparing Thanksgiving dinner.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>turkey</tag>
+      <tag>holiday</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>35 minutes</cookTime>
+    <totalTime>45 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://www.crunchycreamysweet.com/2017/11/04/instant-pot-turkey-breast-recipe/">Crunchy Creamy Sweet</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="7" unit="lb">bone-in skin-on turkey breast</ingredient>
+    <ingredient quantity="3" unit="Tablespoons">olive oil</ingredient>
+    <ingredient quantity="¾" unit="tsp">paprika</ingredient>
+    <ingredient quantity="2" unit="tsp">chopped poultry fresh herb mix (rosemary, sage and thyme)</ingredient>
+    <ingredient quantity="1" unit="tsp">salt</ingredient>
+    <ingredient quantity="½" unit="tsp">ground black pepper</ingredient>
+    <ingredient quantity="2" unit="cups">chicken broth</ingredient>
+    <ingredient quantity="1">medium onion chopped into large slices</ingredient>
+    <ingredient quantity="4">garlic cloves</ingredient>
+    <ingredient quantity="2">celery stalks</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add chicken broth to Instant Pot insert. Place trivet inside. Arrange onions, garlic and celery.</step>
+    <step number="2">In a small bowl or measuring cup, mix oil, paprika, herb mix, salt and pepper.</step>
+    <step number="3">Wash the turkey breast, remove gravy pocket. Wash and pat dry. Brush turkey breast with olive oil mixture. Place in the trivet, breast side up.</step>
+    <step number="4">Place lid on Instant Pot. Set valve the sealing. Press "manual", set timer to 35 minutes High Pressure.</step>
+    <step number="5">When the IP beeps, press "cancel/off" and let the pressure release naturally. It will keep the turkey juicy.</step>
+    <step number="6">When pressure is released, open lid carefully, away from your face.</step>
+    <step number="7">Using large fork, remove turkey from pressure cooker. Set on a cutting board, serving platter or if desired on a baking pan, to crisp up the skin in the oven. To do so: place cooked turkey breast in the oven under broiler set to 440 ℉. Broil until skin is golden and crispy, watching the turkey the whole time. You may have to rotate the pan during broiling.</step>
+    <step number="8">To make the gravy, drain the pan drippings through a sieve to catch the onions and garlic. You can also press them through it to get all the flavor into the gravy. Measure out two cups of the liquid and place back in the Instant Pot insert. Add a mixture of 2 tablespoons or cornstarch with 1/4 cup of cold water and whisk well. Saute until thickens.</step>
+  </preparation>
+
+</recipe>

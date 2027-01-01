@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="tomatillo-poblano-white-beans">
+
+  <title>Tomatillo Poblano White Beans</title>
+
+  <description>
+    <summary>Instant Pot white beans with tomatillo, poblano and jalapeño.</summary>
+    <tags>
+      <tag>instant-pot</tag>
+      <tag>vegetarian</tag>
+      <tag>vegan</tag>
+      <tag>white-bean</tag>
+      <tag>tomatillo</tag>
+      <tag>beans</tag>
+      <tag>side-dish</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>35 minutes</cookTime>
+    <totalTime>40 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://dorastable.com/tomatillo-poblano-white-beans-in-the-instant-pot/">Dora's Table</source>
+
+  <category>side-dish</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="cups">Chopped tomatillos</ingredient>
+    <ingredient quantity="1" unit="cup">Chopped poblano (seed and stems removed before chopping)</ingredient>
+    <ingredient quantity="1" unit="cup">Chopped Onion</ingredient>
+    <ingredient quantity="1/2">Jalapeño, without seeds (or use more to make it hotter)</ingredient>
+    <ingredient quantity="1 1/2" unit="tsp">Ground cumin</ingredient>
+    <ingredient quantity="1 1/2" unit="cups">Dried Great Northern beans (soaked for 8-12 hours and drained)</ingredient>
+    <ingredient quantity="1 1/2" unit="cups">Water</ingredient>
+    <ingredient quantity="2" unit="tsp">Dried oregano</ingredient>
+    <ingredient>To Taste Salt and Pepper</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">For the sauté, add the tomatillos, poblano, onion and jalapeño to your blender or food processor. Pulse until the veggies are in tiny pieces, but not pureed.</step>
+    <step number="2">Use the sauté setting over normal, or medium heat, and pour in the blended veggies; add the cumin and stir to combine. Cook for about 4 minutes to remove the edge off the onions and make the cumin more fragrant.</step>
+    <step number="3">For the pressure cooker, add the beans, water and oregano to the sauté mixture and stir to combine. Put the lid on and make sure that the steam release handle is sealed. Cook on manual setting at high pressure and set for 35 minutes.</step>
+    <step number="4">Allow the pressure to release naturally.</step>
+    <step number="5">If there is still more liquid in the pot than you’d like to have, switch back to the sauté setting and simmer to allow some of the liquid to evaporate.</step>
+    <step number="6">Add salt and pepper to taste before serving.</step>
+  </preparation>
+
+</recipe>

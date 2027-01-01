@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="slow-cooker-hawaiian-meatballs">
+
+  <title>Slow Cooker Hawaiian Meatballs</title>
+
+  <description>
+    <summary>Frozen meatballs slow-cooked in a sweet and sour pineapple sauce.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>meatballs</tag>
+      <tag>pineapple</tag>
+      <tag>kid-friendly</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>12</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <totalTime>4 hours 10 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://fakeginger.com/slow-cooker-hawaiian-meatballs/">Fake Ginger</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="3" unit="pound">package frozen meatballs</ingredient>
+    <ingredient quantity="20" unit="ounce">can pineapple chunks, drained BUT save the juice!</ingredient>
+    <ingredient quantity="1" unit="cup">brown sugar</ingredient>
+    <ingredient quantity="3" unit="tablespoons">cornstarch</ingredient>
+    <ingredient quantity="2/3" unit="cup">white vinegar</ingredient>
+    <ingredient quantity="2" unit="tablespoons">soy sauce</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">cayenne, optional</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Put meatballs and pineapple chunks in slow cooker.</step>
+    <step number="2">In a large bowl, stir together pineapple juice, brown sugar, cornstarch, white vinegar, soy sauce, and cayenne (if using). Pour over the meatballs.</step>
+    <step number="3">Cook on low for 3 - 4 hours.</step>
+  </preparation>
+
+</recipe>

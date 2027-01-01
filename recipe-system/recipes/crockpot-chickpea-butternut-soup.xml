@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crockpot-chickpea-butternut-soup">
+
+  <title>Crockpot Chickpea Butternut Soup</title>
+
+  <description>
+    <summary>Vegan crockpot soup with chickpeas, butternut squash, coconut milk and spinach.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>soup</tag>
+      <tag>vegan</tag>
+      <tag>vegetarian</tag>
+      <tag>chickpea</tag>
+      <tag>butternut-squash</tag>
+      <tag>beans</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>4</servings>
+    <prepTime>10 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="https://www.eatwell101.com/crockpot-chickpea-butternut-soup-recipe">Eatwell101</source>
+
+  <category>soup</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="cups">butternut squash, peeled, and cut into 1/2 inch cubes</ingredient>
+    <ingredient quantity="1">(15-ounce) can chickpeas, drained and rinsed</ingredient>
+    <ingredient quantity="1" unit="tablespoon">coconut oil</ingredient>
+    <ingredient quantity="1">medium onion, chopped</ingredient>
+    <ingredient quantity="1/2">medium red bell pepper, diced</ingredient>
+    <ingredient quantity="1/2">medium green bell pepper, diced</ingredient>
+    <ingredient quantity="3" unit="cloves">garlic, halved</ingredient>
+    <ingredient quantity="1/2" unit="teaspoon">Italian seasoning</ingredient>
+    <ingredient quantity="1/4" unit="teaspoon">Cayenne pepper,optional</ingredient>
+    <ingredient>Pinch of black pepper</ingredient>
+    <ingredient quantity="1" unit="cup">(240ml) coconut milk</ingredient>
+    <ingredient quantity="1" unit="cup">(240ml) vegetable broth</ingredient>
+    <ingredient quantity="2" unit="cups">fresh spinach</ingredient>
+    <ingredient quantity="1">small sprig rosemary, for garnish</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Add onions, bell peppers, garlic, butternut, and drained chickpeas to the insert of your slow cooker.</step>
+    <step number="2">Add Italian seasoning, cayenne, and black pepper and stir to coat well. Stir in coconut oil, coconut milk, and vegetable broth to the crockpot and set to cook on High for 4 hours or Low for 6-8 hours.</step>
+    <step number="3">Once cooked, stir in spinach into the soup and reheat for about 4 minutes until spinach is wilted. Divide the crockpot chickpea butternut soup into bowls or shallow plates, garnished with fresh chopped parsley and rosemary, and serve immediately with brown rice, pasta, or on its own. Enjoy!</step>
+  </preparation>
+
+</recipe>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="recipe-style.xsl"?>
+
+<recipe xmlns="http://www.example.com/recipe"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="recipe.xsd"
+id="crockpot-apple-barbecue-pork-loin">
+
+  <title>Crockpot Apple Barbecue Pork Loin</title>
+
+  <description>
+    <summary>Pork loin slow-cooked with apple pie filling, barbecue sauce and dried onion.</summary>
+    <tags>
+      <tag>easy</tag>
+      <tag>crockpot</tag>
+      <tag>pork</tag>
+      <tag>apple</tag>
+      <tag>bbq</tag>
+      <tag>main-course</tag>
+    </tags>
+  </description>
+
+  <metadata>
+    <servings>6</servings>
+    <prepTime>5 minutes</prepTime>
+    <cookTime>4 hours</cookTime>
+    <totalTime>4 hours 5 minutes</totalTime>
+    <difficulty>easy</difficulty>
+  </metadata>
+
+  <source url="http://themommaven.com/2014/03/easy-recipes-crockpot-apple-barbecue-pork-loin/">The Mom Maven</source>
+
+  <category>main-course</category>
+
+  <ingredients>
+    <ingredient quantity="2" unit="lb">pork loin</ingredient>
+    <ingredient quantity="21" unit="oz">can apple pie filling</ingredient>
+    <ingredient quantity="1" unit="cup">barbecue sauce (I use Sweet Baby Rays)</ingredient>
+    <ingredient quantity="2" unit="Tbs">minced dried onions</ingredient>
+  </ingredients>
+
+  <preparation>
+    <step number="1">Place the pork tenderloin in the crockpot.</step>
+    <step number="2">In a bowl mix together the apples, barbecue sauce and minced onions.</step>
+    <step number="3">Pour the sauce over the pork tenderloin.</step>
+    <step number="4">Cook on low for 6-8 hours or on high for 3-4 hours.</step>
+    <step number="5">Serve over rice or noodles or with a baked potato.</step>
+    <step number="6">Drizzle the sauce over your meat and make sure everyone gets some apples.</step>
+  </preparation>
+
+</recipe>
