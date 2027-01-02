@@ -1,0 +1,23 @@
+name: functional
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  functional:
+    name: functional
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: pwa/package-lock.json
+      - name: Install Python test deps
+        run: pip install -r requirements-dev.txt
+      - name: Run Gherkin functional scenario
+        run: pytest -q --gherkin-terminal-reporter tests/functional/
