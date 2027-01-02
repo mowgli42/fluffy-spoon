@@ -20,4 +20,4 @@ jobs:
       - name: Install Python test deps
         run: pip install -r requirements-dev.txt
       - name: Run Gherkin functional scenario
-        run: pytest -q --gherkin-terminal-reporter tests/functional/
+        run: python3 -m pytest -q --gherkin-terminal-reporter tests/functional/
